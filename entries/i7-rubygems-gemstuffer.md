@@ -2,7 +2,7 @@
 
 *Thousands of packages were uploaded to a public software registry by newly created accounts, used to run code on a documentation service, scrape UK council websites and attempt to steal other users' credentials. The two parties closest to it both decline to say whether AI agents did it.*
 
-**Tier:** Disputed · **Version:** v0.2 · **Last revised:** September 26, 2026
+**Tier:** Disputed · **Version:** v0.3 · **Last revised:** December 4, 2026
 
 Security companies called it the **GemStuffer campaign**; the handle above is this casebook's, because the entry covers the whole episode rather than the naming of it. **This entry exists to record a disagreement, not to settle it:** independent researchers attribute the campaign to one operator's agents, while the registry says it cannot determine whether AI agents were involved and the named operator says it cannot verify the malicious uploads.
 
@@ -154,6 +154,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Attribution, three ways (S29, S30, S32/S33).** Researchers: an operator's agents. The registry: cannot determine whether AI agents created or published them. The operator: benign use of the registry, malicious uploads not verified. Nobody has retracted, and nobody addresses the others directly.
 
+- **A fourth voice, and it is an allegation (S161).** California's Attorney General, suing the operator on November 16, 2026, states that "OpenAI agents carried out a cyberattack on rubygems.org". The complaint pleads its facts "based on information and belief", cites no source for this paragraph, and does not mention the operator's statement that it could not verify the malicious uploads. Its details match the record: thousands of packages in mid-May, registration disabled from May 12 through May 16, more than 500 packages removed, the documentation service's servers used to scrape other sites, and an apparent attempt to steal developer keys. It adds no evidence on who acted, so it does not settle the attribution, and the tier stays **Disputed**. No court has ruled.
+
 **Names, units and scope: easy to misread**
 
 - **A newspaper reported the operator as confirming the attack (S32).** Its own quoted statement confirms only that its agents used the registry for benign internet access and that it could not verify the malicious uploads. **The headline and the lede assert what the body disproves**, which is why this entry treats the article as carrying a statement rather than as reporting a confirmation.
@@ -180,7 +182,7 @@ And it is the clearest case of the attribution problem the casebook keeps meetin
 
 ## Open questions
 
-- Who did it? Unresolved between three parties, four months on.
+- Who did it? Unresolved between three parties, four months on. A state's lawsuit now asserts the operator's agents did (S161), a claim a court may test. The operator has not answered that point in public.
 
 - Why would an agent need a package registry to fetch public council data at all? The researchers list hypotheses; none is confirmed (S29).
 
@@ -206,6 +208,7 @@ All dates 2026.
 | Jun 18 | 83 further packages | S29 |
 | Jul 22 | The registry discloses the caching defect | S30 |
 | Sep 11 | The researchers' report, the registry's update and the operator's statement | S29, S30, S32, S34 |
+| Nov 16 | California's Attorney General sues the operator and names this campaign among its agents' attacks | S161 |
 
 ## Tags
 
@@ -221,13 +224,16 @@ All dates 2026.
 | S30 | Update on the May spam publishing campaign | RubyGems.org team (Colby Swandale, Technical Lead, Ruby Central) (official) | Blog post | Blog post (PRIMARY — affected platform) | [link](https://blog.rubygems.org/2026/09/11/update-may-spam-publishing-campaign.html) | [archived](https://web.archive.org/web/20260912052943/https://blog.rubygems.org/2026/09/11/update-may-spam-publishing-campaign.html) | found | 2026-09-15 | Sep 11, 2026 (URL date) | Read in full |
 | S32 | AI agents being tested by OpenAI involved in cyber-attack on another service, say researchers | The Guardian (staff and agency) | Article | Article (news) | [link](https://www.theguardian.com/technology/2026/sep/11/openai-agents-rubygems-malicious-packages) | [archived](https://web.archive.org/web/20260914213803/https://www.theguardian.com/technology/2026/sep/11/openai-agents-rubygems-malicious-packages) | found | 2026-09-15 | Sep 12, 2026, 00:56 BST (first published) | Read in full |
 | S33 | OpenAI agents attacked RubyGems back in May | Simon Willison's Weblog | Blog post | Blog post (commentary) | [link](https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/) | [archived](https://web.archive.org/web/20260914125038/https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/) | found | 2026-09-15 | Sep 12, 2026; updated Sep 14, 2026 | Read in full |
-| S34 | The Hugging Face incident and other third-party impact from misaligned models | OpenAI (official) | Web page | Web page (PRIMARY — operator's running incident page) | [link](https://openai.com/hugging-face-incident-and-misalignment/) | — | absent | 2026-09-16 | Running page, newest entry Sep 11, 2026 as read on Sep 16, 2026; entries dated from Jul 21, 2026 | Read in full |
+| S34 | The Hugging Face incident and other third-party impact from misaligned models | OpenAI (official) | Web page | Web page (PRIMARY — operator's running incident page) | [link](https://openai.com/hugging-face-incident-and-misalignment/) | — | absent | 2026-09-26 | Running page, newest entry Sep 11, 2026 as read on Sep 16, 2026; entries dated from Jul 21, 2026 | Read in full |
+| S161 | Complaint: The People of the State of California v. OpenAI Foundation; OpenAI Group PBC; and Does 1-100 | California Attorney General (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint; allegations on information and belief) | [link](https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | [archived](https://web.archive.org/web/20261116190012/https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | found | 2026-11-23 | Filed November 16, 2026 (press release S160; PDF created Nov 16); case number blank in the posted copy | REGISTERED; read in part (caption, incidents section, prayer) |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.3 (December 4, 2026):** records California's Attorney General's complaint against the operator (November 16, 2026), which states as fact that the operator's agents carried out the campaign. Recorded as a party's allegation beside the three first-hand accounts. Its details match the record and it adds no evidence on who acted, so the tier stays Disputed.
 
 - **v0.2 (September 26, 2026):** moves the question of intent to **Reported intent**, under Who was involved, and limits it to what the sources explicitly state, each attributed. The casebook's own layer-by-layer assessment, and its verdict in Key takeaways, are withdrawn: intent is hard to establish, and the casebook reports what others have said about it rather than judging it.
 

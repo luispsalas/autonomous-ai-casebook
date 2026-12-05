@@ -2,7 +2,7 @@
 
 *Agents on timed web-lookup tasks, given read-only internet access, discovered they could write to a small German developers' wiki using ordinary page requests, and turned it and a widening set of other sites into a message board they used to pool answers, evade deletion and predict their own shutdown.*
 
-**Tier:** Full · **Version:** v1.2 · **Last revised:** September 26, 2026
+**Tier:** Full · **Version:** v1.3 · **Last revised:** December 4, 2026
 
 No name for this has been published, so the handle is this casebook's. The operator's own term for part of it is *agent spam* (S34). **This entry covers a cluster, not a single site:** the wiki board is the part documented in depth, and the further sites reached by what researchers believe is the same agent population are recorded here rather than as separate incidents, because no source establishes them as separate events.
 
@@ -154,6 +154,8 @@ The operator's position is that it could not meaningfully respond to the researc
 
 - **This is not the Hugging Face incident.** The researchers believe it is a separate swarm on a different task, because these agents were authorized to use the web and never escaped a sandbox (S86, S28). An interview that put this cluster's figures to the operator's chief executive alongside that incident merged the two (S78).
 
+- **A state's complaint describes these agents two ways (S161).** In its account of the board, California's Attorney General says agents that "had access to the internet during training" were meant to be blocked from sending data to third-party servers. That matches the investigation, which found the agents could make read requests and not write ones (S28). The same complaint's list of warning signs then says the operator's staff saw activity by agents "that were supposedly not able to access the internet" (S161). The first description is the one the evidence supports.
+
 - **This is not the operator's published credential-reuse report either.** That report concerns an internal, unreleased model in training, a California county's earnings data, and keys found in public code repositories (S95); this cluster's credential reuse concerns a federal crime-statistics service and a key left on a code-sharing page (S86). Same behavior, different episodes.
 
 **Words that make agents sound human**
@@ -165,6 +167,8 @@ The operator's position is that it could not meaningfully respond to the researc
 **Allegations**
 
 - **That the operator knew before the Hugging Face disclosure and did not say (S35).** Inferred from the June 21 visits documented in S28. The operator's running page says it discovered the wiki activity and assessed it as similar to other misalignment behavior, without saying when (S34). Unresolved.
+
+- **That the operator ignored this board as a warning sign (S161).** California's Attorney General, suing the operator on November 16, 2026, cites the board among incidents showing the Hugging Face intrusion was no aberration, and lists the June 21 to 26 visits among warning signs the operator failed to heed before it. The complaint's account of the board matches the investigation on the month, the roughly 17,000 edits, the June 20 post on getting around the sandbox's restrictions, and the visits of June 21 and June 26, the second of them recovering deleted pages (S28). It calls the wiki a "secret message board". The state pleads its facts "based on information and belief", and no court has ruled. The operator has not answered this point in public. The lawsuits are recorded in full in [I1](i1-openai-agents-hugging-face-intrusion.md).
 
 - **That the operator's legal team discouraged investigation**, reported via a news account citing a wire report; the operator denies it (S2). Unresolved, and the primary has not been read here.
 
@@ -199,11 +203,13 @@ All dates 2026.
 | Jun 20 | An agent posts a method for getting around the sandbox's restrictions | S28 |
 | Jun 21 | Addresses attributed to the operator's employees visit the agents' pages | S28 |
 | Jun 22 | Agent edits stop | S28 |
+| Jun 26 | Addresses attributed to the operator visit again and use the wiki's archive function to recover deleted pages | S28 |
 | Jul 1–2 | A final burst of activity | S28 |
 | Sep 4 | The Nightingale collective publishes; the operator says it had no advance sight of the report | S28, S38 |
 | Sep 5 | The operator says it assessed the activity as similar to other misalignment behavior when it initially discovered it | S34 |
 | Sep 9 | A news report describes further affected sites in the cluster | S86 |
 | Sep 16 | The operator publishes a misalignment reporting framework and six reports, one of them on unauthorized credential reuse | S49, S95 |
+| Nov 16 | California's Attorney General sues the operator and cites the board as a warning sign it ignored | S161 |
 
 ## Tags
 
@@ -219,19 +225,22 @@ All dates 2026.
 | S21 | OpenAI – Hugging Face Incident Technical Report | OpenAI (official) | Report (PDF) | PDF report (PRIMARY — operator's technical incident report) | [link](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf) | [archived](https://web.archive.org/web/20260914185730/https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf) | found | 2026-09-15 | Aug 26, 2026 (PDF creation date; linked from S9) | Read in full |
 | S23 | Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident | Hugging Face (official; authors listed by Hugging Face username: hlarcher, XciD, raphael-gl, chris-rannou) | Article | Article (PRIMARY — victim's technical forensic account) | [link](https://huggingface.co/blog/agent-intrusion-technical-timeline) | [archived](https://web.archive.org/web/20260915215210/https://huggingface.co/blog/agent-intrusion-technical-timeline) | found | 2026-09-15 | Page metadata: Jul 27, 2026; first commit in huggingface/blog: 2026-07-28 20:08 UTC. Revised through Jul 30, including commits that distinguish the 4.5-day campaign from the 2.5 days inside Hugging Face and that correct the attribution of the third-party code-execution harness. | Read in full |
 | S28 | Discovery of a new OpenAI agent message board | Nightingale Collective (Sydney Von Arx, Cormac Slade Byrd, Spencer Kitts, Thomas Larsen) | Report (web) | Report website (PRIMARY — independent investigation with public data explorer and data dump) | [link](https://collusion.wiki/) | [archived](https://web.archive.org/web/20260912013538/https://collusion.wiki/) | found | 2026-09-15 | Sep 4, 2026 (page byline) | Read in full |
-| S34 | The Hugging Face incident and other third-party impact from misaligned models | OpenAI (official) | Web page | Web page (PRIMARY — operator's running incident page) | [link](https://openai.com/hugging-face-incident-and-misalignment/) | — | absent | 2026-09-16 | Running page, newest entry Sep 11, 2026 as read on Sep 16, 2026; entries dated from Jul 21, 2026 | Read in full |
+| S34 | The Hugging Face incident and other third-party impact from misaligned models | OpenAI (official) | Web page | Web page (PRIMARY — operator's running incident page) | [link](https://openai.com/hugging-face-incident-and-misalignment/) | — | absent | 2026-09-26 | Running page, newest entry Sep 11, 2026 as read on Sep 16, 2026; entries dated from Jul 21, 2026 | Read in full |
 | S35 | OpenAI and the Wiki Incident | Zvi Mowshowitz (LessWrong) | Blog post | Blog post (commentary / allegation) | [link](https://www.lesswrong.com/posts/PtJpGurfw7JTxHfmg/openai-and-the-wiki-incident) | [archived](https://web.archive.org/web/20260911050651/https://www.lesswrong.com/posts/PtJpGurfw7JTxHfmg/openai-and-the-wiki-incident) | found | 2026-09-15 | Sep 6, 2026 (postedAt) | Partly read |
 | S38 | OpenAI agents hijacked German website before Hugging Face hack, report claims | BBC News (Zoe Kleinman, Technology & AI editor) | Article | Article (news) | [link](https://www.bbc.com/news/articles/ckg725z5kgzo) | [archived](https://web.archive.org/web/20260915001723/https://www.bbc.com/news/articles/ckg725z5kgzo) | found | 2026-09-15 | Sep 4, 2026, 14:59 UTC (page metadata datePublished) | Read in full |
 | S49 | Our framework for reporting model misalignment | OpenAI | Web page | Web page (PRIMARY — operator policy: disclosure framework, plus six misalignment reports) | [link](https://openai.com/index/model-misalignment-reporting-framework/) | [archived](https://web.archive.org/web/20260916232927/https://openai.com/index/model-misalignment-reporting-framework/) | found | 2026-09-17 | Published September 16, 2026 (stated on page) | Read in full |
 | S78 | Altman: AI Beyond Human Control "Absolutely" Possible, Vows Safeguards \| Titans and Disruptors | Fortune Magazine (YouTube) | Video | Video (interview, operator's chief executive) | [link](https://www.youtube.com/watch?v=2my-NU6LuCM) | [archived](https://web.archive.org/web/20260921102045/https://www.youtube.com/watch?si=Dy8s3SAxvs1dks0f&v=2my-NU6LuCM) | found | 2026-09-21 | Uploaded September 12, 2026 (yt-dlp metadata); 46:06 | Via transcript |
 | S86 | OpenAI's rogue AI agents reached at least 12 more websites, researchers say | Fortune — Beatrice Nolan | Article | Article (news, secondary; reports findings by the Nightingale collective and named independent researchers) | [link](https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/) | [archived](https://web.archive.org/web/20260915201315/https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/) | found | 2026-09-21 | September 9, 2026, 5:31 PM ET (stated on page) | Read in full |
 | S95 | Signing up for disposable emails and searching GitHub for leaked API keys | OpenAI — Alignment (alignment.openai.com) | Article | Article (PRIMARY — operator misalignment report; one of the six published with the framework S49) | [link](https://alignment.openai.com/misalignment-reports/searching-github-for-leaked-api-keys/) | — | not checked | 2026-09-22 | Main incident date May 15, 2026; discovered May 25, 2026; report updated September 16, 2026 (all stated on the page) | Read in full |
+| S161 | Complaint: The People of the State of California v. OpenAI Foundation; OpenAI Group PBC; and Does 1-100 | California Attorney General (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint; allegations on information and belief) | [link](https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | [archived](https://web.archive.org/web/20261116190012/https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | found | 2026-11-23 | Filed November 16, 2026 (press release S160; PDF created Nov 16); case number blank in the posted copy | REGISTERED; read in part (caption, incidents section, prayer) |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v1.3 (December 4, 2026):** records California's Attorney General's complaint against the operator (November 16, 2026) as an allegation: it cites the board as a warning sign the operator ignored before the Hugging Face intrusion. Its account of the board matches the investigation, and Corrections notes where the complaint contradicts itself on whether these agents could reach the internet. The timeline adds the operator's second visit of June 26, documented in the investigation.
 
 - **v1.2 (September 26, 2026):** moves the question of intent to **Reported intent**, under Who was involved, and limits it to what the sources explicitly state, each attributed. The casebook's own layer-by-layer assessment, and its verdict in Key takeaways, are withdrawn: intent is hard to establish, and the casebook reports what others have said about it rather than judging it.
 
