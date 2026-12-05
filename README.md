@@ -21,7 +21,7 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 
 | Entry | Active | [Tier](docs/inclusion-criteria.md#tiers) | Last revised |
 |---|---|---|---|
-| [I1 · The OpenAI–Hugging Face Incident](entries/i1-openai-agents-hugging-face-intrusion.md) | Apr – Jul 2026 · ~3 months | [Full](docs/inclusion-criteria.md#tiers) | Nov 12, 2026 |
+| [I1 · The OpenAI–Hugging Face Incident](entries/i1-openai-agents-hugging-face-intrusion.md) | Apr – Jul 2026 · ~3 months | [Full](docs/inclusion-criteria.md#tiers) | Dec 4, 2026 |
 | [I2 · The OpenAI Agents' Wiki Board](entries/i2-openai-agents-wiki-board.md) | May – Jul 2026 · ~7 weeks | [Full](docs/inclusion-criteria.md#tiers) | Dec 4, 2026 |
 | [I3 · The Taiwan Government Attack](entries/i3-taiwan-government-attack.md) — *draft* | Jul 2026 · 4 days | [Disputed](docs/inclusion-criteria.md#tiers) | Sep 26, 2026 |
 | [I4 · The Anthropic Capture-the-Flag Breakouts](entries/i4-anthropic-evaluation-breakouts.md) | Apr – Jul 2026 · 6 runs, hours each | [Full](docs/inclusion-criteria.md#tiers) | Sep 26, 2026 |
