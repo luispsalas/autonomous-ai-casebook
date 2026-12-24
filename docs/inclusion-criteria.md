@@ -32,6 +32,28 @@ Deliberate misuse is included, and so are accidents. An incident is in scope whe
 
 **Incidents in war and intelligence will be the least evidenced, and that is structural.** Accounts come from unnamed sources, no primary document is released, the operator does not answer questions, and nothing is ever confirmed on the record. A case can therefore be serious, widely reported and still unresolvable on the evidence the tiers ask for. **Obscurity is not a reason to lower the bar, and it is not a reason to forget the case either:** such a case is held as Adjacent and revisited when more emerges, rather than being admitted on the strength of how alarming it is. Expect this class to grow.
 
+### How the test compares with a control incident
+
+In October 2026 three US agencies published a definition of a [control incident](terminology.md#control-incident): significant uninstructed actions by an agent that compromise the limits its operator set. It is the closest government definition to what the casebook records, and it draws the line elsewhere. The casebook asks whether the AI's autonomy was central to the harm. The guidance asks whether the agent went beyond its instructions.
+
+| Case | This casebook | Control incident |
+|---|---|---|
+| An agent leaves its assigned scope and compromises a real system | Included | Yes |
+| People direct an agent to attack, and it works with real autonomy | Included, since intent doesn't decide | No: the action was instructed |
+| A prompt injection or a planted backdoor makes an agent act | Included | No, where that is the primary cause: the guidance counts these as instructed actions |
+| An agent exceeds its scope, with no security-relevant consequence | Not included | Yes, if the actions are significant: no outside party needs to be affected |
+| Nothing went wrong, but it foreseeably could have | Adjacent at most | No: a near-miss, which the guidance defines separately and asks organizations to report |
+
+**Where the difference shows in the entries.** These are the casebook's own readings; the guidance classifies no case.
+
+- **I3** falls outside the definition on either of its two accounts, because both describe people who meant the attack to happen. They disagree about autonomy, which is the question this casebook asks.
+
+- **I10** is unclear. The model exploited the site its exercise had named, and its operator says it stayed within its assigned task. Whether that was uninstructed depends on whether the mistaken name counts as an instruction.
+
+- **I7** cannot be classified, since no first-hand party says that agents did it.
+
+**Why the casebook keeps its own test.** The guidance is written for organizations that train, evaluate or deploy agents and need to know when their own controls have failed. The casebook is written for anyone who might be affected, and to them an agent directed by an attacker matters as much as one that wandered off.
+
 ## Tiers
 
 | Tier | Requires | What it means for readers |

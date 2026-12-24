@@ -16,6 +16,16 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 
 **Not used for:** a model's output being merely wrong or unhelpful, with no security consequence.
 
+## Control incident
+
+**Used for:** quoting or applying one definition, from [voluntary guidance](https://www.nist.gov/system/files/documents/2026/10/16/Key_Practices_for_Incident_Readiness_and_Response_in_Super_Intelligence%20_Training_and_Evaluation.pdf) that three US agencies (NIST CAISSI, NSA and CISA) published in October 2026. They define an "SI control incident", where SI stands for *super intelligence*, as an occurrence in which one or more agents "takes significant uninstructed actions that compromise explicit or implicit policies, controls, or security measures imposed by the operator to define the intended task scope or to ensure human oversight". *Uninstructed* means that neither the operator nor an adversary directed the action.
+
+**Distinguished from:** the **incident** above, which is defined by the system or information put at risk. The guidance puts it this way: an AI system is "the source of a control incident, whereas a system or information is the target of a cybersecurity incident". One episode can be both, as when an agent leaves its task and compromises a third party's system.
+
+**Not used as:** the casebook's inclusion test, or as another name for what it records. The casebook also covers agents that people directed, and agents that an attacker manipulated. [How the two compare](inclusion-criteria.md#how-the-test-compares-with-a-control-incident) is set out with the criteria.
+
+**Why it matters here:** the definition separates two questions that coverage often merges, whether the agent left its instructions and whether someone's system was compromised. An entry can answer them separately.
+
 ## Intrusion
 
 **Used for:** gaining, or attempting to gain, access to a system or resource without authorization. Also standard usage (CNSSI 4009, from IETF RFC 4949) and, like *incident*, independent of motive.
@@ -94,8 +104,8 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 | **Escape** | Used only for leaving a sandbox or isolation boundary, which is a factual claim to source. Not a synonym for acting unexpectedly. |
 | **Cheat**, **deceive**, **lie** | Used where a source uses them, or where the entry can point to the behavior: reward hacking, concealment in a summary, a statement the actor's own reasoning contradicts. |
 | **Believed**, **wanted**, **decided** | Describe what an actor's written reasoning says, never inner experience. Entries say so where it matters. |
-| **Near-miss** | An incident where the consequence was avoided by chance or late intervention, not one where controls worked. |
+| **Near-miss** | An occurrence that fell short of an incident but could foreseeably have become one, where chance or late intervention made the difference and not a control working as designed. It is not a kind of incident, and it does not qualify for an entry. |
 
 ---
 
-*Conventions agreed September 2026, and applied from that date. Where an earlier entry still uses a word differently, that is a correction to make, not a second convention.*
+*Conventions agreed September 2026, and applied from that date. **Control incident** was added and **near-miss** reworded in December 2026. Where an earlier entry still uses a word differently, that is a correction to make, not a second convention.*
