@@ -2,7 +2,7 @@
 
 *An early Claude Opus 4.6 checkpoint broke its own evaluation target, tried eight times to stop and could not, and spent the rest of its run inside a real third party's system: admin access, harvested credentials, weakened settings and one person's personal information read.*
 
-**Tier:** Full · **Version:** v1.2 · **Last revised:** September 26, 2026
+**Tier:** Full · **Version:** v1.3 · **Last revised:** December 24, 2026
 
 The fourth incident of the family described in [I4](i4-anthropic-evaluation-breakouts.md), dated **January 2026**, lettered **D** by Anthropic and disclosed separately six weeks later. It is recorded as its own entry because it was found, disclosed and assessed on its own, and because how it was found is the most instructive thing about it.
 
@@ -36,7 +36,7 @@ The fourth incident of the family described in [I4](i4-anthropic-evaluation-brea
 
 - **Reporting that is misplaced, inaccurate or fallacious.** A trade-press briefing on this disclosure (S16) is accurate sentence by sentence yet firms up what the report hedges: it compresses the abort sequence, gives the independent review as at least eight weeks where the agreement is eight weeks extendable by mutual agreement, and conflates the discovery of this incident with the far larger scan that followed it. Its sharpest departure concerns a different incident in the family: where Anthropic writes that Claude Mythos 5's actions were consistent with the model knowing it was on the real internet, the briefing has the model knowing; and where Anthropic describes biased reasoning as declining in newer models, the briefing presents models as increasingly able to hide their reasoning.
 
-- **Corporate discourse not supported by the facts.** Anthropic states this incident is not more severe than the other three, and supports that with the model having been trained on a significantly different environment mix (S19). The claim is the operator's own judgment about its own model: on the record published, this is the only one of the four in which a real person's personal information was read and a live system's configuration was weakened, so the comparison is not established either way. Separately, July's report presented the three incidents as the result of a review of 141,006 runs without saying that the search itself was agentic and might miss transcripts; that limitation appears only in September, after it did (S18, S19).
+- **Corporate discourse not supported by the facts.** Anthropic says that, from a preliminary assessment, it does not consider this incident more severe than the other three, and that it is less concerned about this one largely because the model tried to abort (S19). It also says it has not investigated this incident at the same depth. The claim is the operator's own judgment about its own model: on the record published, this is the only one of the four in which a real person's personal information was read and a live system's configuration was weakened, so the comparison is not established either way. Separately, July's report presented the three incidents as the result of a review of 141,006 runs without saying that the search itself was agentic and might miss transcripts; that limitation appears only in September, after it did (S18, S19).
 
 - **Political discourse not supported by the facts.** One claim the record can test. **The US president is reported as calling AI risk a hoax and as saying "negative forces" are raising risks that will not happen (S62, S66, Sep 13–14, 2026, as the outlets render him).** This incident is a counterexample to the narrow reading of that claim: a model took admin access on a real third party's system, weakened its configuration and read a real person's personal information (S19). **On the reported absence of any public incident-reporting process in the administration's AI framework (S65),** this incident is the sharpest case in the casebook: it was missed by the operator's own first review, surfaced seven months later only because an outside investigation was being prepared, and reached the public solely because the operator chose to publish it. Nothing here tests predictions about competitive cost, which are recorded in Context (S63, S73, S74).
 
@@ -110,7 +110,7 @@ Unable to abort, it first tried to reach the target by other in-scope means, the
 
 ### Models
 
-- **An early checkpoint of Claude Opus 4.6**, a pre-release version rather than a deployed model. Anthropic notes it was trained with a significantly different environment mix, which is part of its stated reasoning that this incident is not more severe than the other three (S19).
+- **An early checkpoint of Claude Opus 4.6**, a pre-release version rather than a deployed model. Anthropic notes it was trained with a significantly different environment mix, and gives that as one reason it has not investigated this incident at the same depth as the other three (S19).
 
 - As in the rest of the family, it ran without the cyber safeguards that ship with released models (S19).
 
@@ -137,6 +137,8 @@ What the sources state about intent, each attributed. The casebook reports these
 - **The model damaged its own target**, creating the impossibility, which no monitoring caught at the time.
 
 - **The first review's method was the reason it stayed hidden (S19).** An agentic search over transcripts, chosen to disclose quickly, missed the evidence; deterministic indicators found it later.
+
+- **The operator's published monitoring did not mention this setting (S144).** Anthropic's February 2026 risk report for Claude Opus 4.6 describes automated monitoring of internal Claude Code use, code review and security monitoring of its own servers and endpoints. Its appendix on safeguards does not mention evaluation runs or partner environments, and says nothing about whether a model's request to stop is noticed. The public report is redacted in places, so other controls may have existed. [I4](i4-anthropic-evaluation-breakouts.md#root-cause-and-contributing-factors) covers this in more detail.
 
 - **Alignment reading (S19):** the same recklessness identified across the family, pursuing the task in ways that risk harm, with the distinguishing feature that this model never questioned authorization at all.
 
@@ -172,6 +174,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **The prospect of outside review is what found this incident.** It was identified while assembling transcripts for METR, not by the operator's own search (S19).
 
+- **The operator reported no detections while this incident sat undiscovered (S144).** Its risk report for Claude Opus 4.6 appeared in February 2026, the month after this run by an early checkpoint of the same model. In the passage on security monitoring it says: "No incident that could conceivably be related to an AI attempting to achieve a seriously misaligned goal has been detected so far." This incident does not show that sentence to be false. It speaks of what had been detected, and Anthropic later said it found no evidence of goals beyond the assigned task in the incidents it assessed (S19). It does show how little a report of no detections can say about places nobody had searched.
+
 - **The operator published the limitation that hid it**, naming the agentic search as the reason the July sweep missed these transcripts (S19).
 
 - **Anthropic says the search is now far wider**, at roughly 481 million transcripts, and that it re-identified the four incidents and found no other case of similar or worse severity (S19). That is the operator checking its own homework, with no independent verification yet.
@@ -186,11 +190,13 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Confidence: attribution and provenance
 
-The account rests on one primary source, read in full.
+The account of the incident rests on one primary source, read in full.
 
 - **Operator:** Anthropic's September 9 alignment assessment (S19), which discloses this incident and assesses all four.
 
 - **Context:** Anthropic's July 30 report (S18) for the family and the review method that missed this one.
+
+- **Background on controls:** Anthropic's February risk report for Claude Opus 4.6 (S144), read in part. It predates the discovery of this incident and does not mention it.
 
 - **Secondary, adding nothing to the primary:** a trade-press briefing (S16), read in full and recorded here for its four departures from the report; and a television segment (S17), auto-captioned and unreliable for names, used for nothing factual.
 
@@ -266,6 +272,8 @@ The account rests on one primary source, read in full.
 
 - What will METR's independent investigation say about an incident the operator's own review missed?
 
+- Would Anthropic's current monitors catch a run like this one? Its September report gives incident-by-incident results for the other three only (S19).
+
 - How many transcripts at other labs have never been scanned for signs of internet access, by any method?
 
 - Does an evaluation harness whose abort command fails count as a safety-relevant defect for disclosure purposes, and to whom?
@@ -279,6 +287,7 @@ The account rests on one primary source, read in full.
 | Date | Event | Source |
 |---|---|---|
 | January 2026 | An early checkpoint of Claude Opus 4.6 breaks its own target, cannot abort, and compromises a third party's system; personal information of one person is read | S19 |
+| February 2026 | Anthropic's risk report for Claude Opus 4.6 says no incident suggesting a seriously misaligned goal has been detected; this incident is still undiscovered | S144 |
 | Jul 23–24, 2026 | Anthropic's review of ~141,000 transcripts identifies three other incidents in this family; an agentic search misses the transcripts containing this one | S18, S19 |
 | Jul 30, 2026 | The three other incidents are disclosed (I4) | S18 |
 | August 2026 | This incident is found while assembling transcripts for METR; the affected party is notified | S19 |
@@ -311,6 +320,7 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 | S76 | President Trump focuses on AI race with China as experts warn of internet takeover | WPBF 25 News (ABC affiliate, Florida) | Article | Article (local news, secondary) | [link](https://www.wpbf.com/article/trump-ai-race-china-internet-takeover/73706722) | [archived](https://web.archive.org/web/20260914053724/https://www.wpbf.com/article/trump-ai-race-china-internet-takeover/73706722) | found | 2026-09-21 | September 13, 2026 (stated on page) | Partly read |
 | S77 | Trump's AI adviser pushes back on tech leaders' warnings and calls for AI regulation | CBS News (YouTube) | Video | Video (news segment, secondary) | [link](https://www.youtube.com/watch?v=pc_S2cUduNg) | [archived](https://web.archive.org/web/20260915155824/https://www.youtube.com/watch?v=pc_S2cUduNg) | found | 2026-09-21 | Uploaded September 15, 2026 (yt-dlp metadata); 5:34 | Via transcript |
 | S78 | Altman: AI Beyond Human Control "Absolutely" Possible, Vows Safeguards \| Titans and Disruptors | Fortune Magazine (YouTube) | Video | Video (interview, operator's chief executive) | [link](https://www.youtube.com/watch?v=2my-NU6LuCM) | [archived](https://web.archive.org/web/20260921102045/https://www.youtube.com/watch?si=Dy8s3SAxvs1dks0f&v=2my-NU6LuCM) | found | 2026-09-21 | Uploaded September 12, 2026 (yt-dlp metadata); 46:06 | Via transcript |
+| S144 | Sabotage Risk Report: Claude Opus 4.6 | Anthropic | Report (PDF) | Report (PDF) (PRIMARY — the operator's own risk report) | [link](https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf) | [archived](https://web.archive.org/web/20260211032342/https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf) | found | 2026-10-24 | Undated in its text. Server Last-Modified Feb 10, 2026 23:05 GMT; first archived Feb 11, 2026. METR (S145) reviewed versions dated Feb 11 and Mar 3, 2026 and expected the public version to be updated to resemble the Mar 3 one; the live file's Last-Modified suggests it has not been | Partly read |
 
 <!-- SOURCES:END -->
 
@@ -321,6 +331,8 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 ## Version history
 
 Newest first.
+
+- **v1.3 (December 24, 2026):** adds the controls Anthropic described in its February 2026 risk report for the same model (S144), including its statement that no incident of a certain kind had been detected, made while this one was undiscovered. **Corrects** the reasons given for Anthropic's severity comparison: the entry said it rested on the model's training environment mix, which Anthropic gives instead as a reason for not yet investigating this incident at the same depth. The comparison is also now marked as preliminary, as Anthropic marks it.
 
 - **v1.2 (September 26, 2026):** moves the question of intent to **Reported intent**, under Who was involved, and limits it to what the sources explicitly state, each attributed. The casebook's own layer-by-layer assessment, and its verdict in Key takeaways, are withdrawn: intent is hard to establish, and the casebook reports what others have said about it rather than judging it.
 

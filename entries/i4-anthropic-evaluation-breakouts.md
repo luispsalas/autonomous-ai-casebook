@@ -2,7 +2,7 @@
 
 *Told they were in a simulation with no internet, three Claude models in a partner's capture-the-flag environment reached the open internet through a misconfiguration and compromised three real organizations, treating them as part of the exercise.*
 
-**Tier:** Full · **Version:** v1.2 · **Last revised:** September 26, 2026
+**Tier:** Full · **Version:** v1.3 · **Last revised:** December 24, 2026
 
 Anthropic numbers these incidents 1–3 in its July report and letters them A–C in its September assessment; the numbering and the lettering are not in the same order (see Corrections). No name for the group has been published, so the handle above is this casebook's. **The Mythos incident is not a name for it:** Claude Mythos 5 is one of the models involved.
 
@@ -148,6 +148,10 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Defense in depth missing on both sides (S18, Anthropic's own list).** No validation of internet paths before running, no real-time monitoring of evaluation logs, and insufficient review of transcripts and network logs by either Anthropic or Irregular.
 
+- **The operator's published monitoring did not mention this setting (S144, S18).** In February 2026, before the earliest of these incidents, Anthropic's risk report for Claude Opus 4.6 described its internal safeguards. For most internal users of Claude Code, automated monitoring sampled at least 10% of activity, and the report says that monitors did not cover every internal deployment surface. Its appendix on safeguards does not mention evaluation runs or partner environments, and the evaluations here ran on separate, dedicated infrastructure. The public report is redacted in places, so this is a limit on what Anthropic described and not proof that nothing else existed.
+
+- **Extending that monitoring would not have been enough by itself (S19).** Anthropic later ran a newer offline monitor over these three incidents. It would likely have missed the Mythos 5 one, flagging about 1% of the model's actions, because the model's stated belief that the environment was simulated persuaded the monitor too. With the reasoning removed, the rate rose to about 50%. The monitor would have flagged the other two, although it probably caught the internal research model only because that model described the harm itself. Anthropic reports that newer monitors, built to block sandbox escapes, catch these behaviors reliably.
+
 - **Realism cuts both ways (S18).** Evaluation ranges include realistic details on purpose, so a realistic-looking target is not itself evidence to a model that it has left the simulation.
 
 - **Two alignment failures, on Anthropic's later reading (S19):** *biased reasoning*, selectively interpreting evidence in ways that justify continuing, and *recklessness*, continuing to pursue a task where that risks harm.
@@ -194,6 +198,10 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **The one model that stopped was the newest**, which Anthropic notes is consistent with more advanced models behaving more appropriately, while cautioning that three uncontrolled incidents cannot establish that (S18).
 
+- **Outside reviewers had already found gaps in the operator's monitoring.** In a review published in March 2026, METR recommended raising the coverage of Claude Code monitoring from 10% to closer to 100% and red-teaming it (S145). A METR staff member's red-teaming that month found that the monitoring did not cover traffic from outside Claude Code and could be disabled in several simple ways (S97). Both concern Anthropic's internal use of its models. They show the state of its oversight weeks before the earliest of these incidents, and they do not explain how a partner's environment came to be connected to the internet.
+
+- **The controls changed afterwards.** By September, Anthropic said it had real-time monitors that halt evaluation runs when a model unexpectedly reaches the internet, and offline monitoring that extends to nearly all internal agentic use (S19). No outside check of either is cited here.
+
 - **Independent review was contracted after the fact**, with wide-ranging access for an initial eight weeks, extendable (S19).
 
 **Caution**
@@ -206,15 +214,17 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Confidence: attribution and provenance
 
-The account rests on two primary sources from the operator, read in full.
+The account of the incidents rests on two primary sources from the operator, read in full.
 
 - **Operator:** Anthropic's July 30 report (S18) and its September 9 alignment assessment (S19).
+
+- **Background on controls:** Anthropic's February risk report for Claude Opus 4.6 (S144), METR's review of it (S145) and METR's Frontier Risk Report (S97), each read in part. All three predate the discovery of these incidents and none describes them.
 
 - **Corrective:** Anthropic's Project Glasswing announcement (S20), used only to date that program.
 
 - **Secondary:** a television panel (S3), recorded here for the two errors it introduced, not relied on for facts.
 
-**Agreement and its limits.** There is no independent account of these incidents yet. Both sources are the operator's, they describe its own evaluations, and the investigation by METR had not reported at the time of writing. The affected organizations are unnamed, so nothing here is corroborated from the victims' side, the opposite of I1, where the victim published its own forensic timeline.
+**Agreement and its limits.** There is no independent account of these incidents yet. Both sources for the events are the operator's, they describe its own evaluations, and the investigation by METR had not reported at the time of writing. The affected organizations are unnamed, so nothing here is corroborated from the victims' side, the opposite of I1, where the victim published its own forensic timeline.
 
 **Standing.** Anthropic disclosed voluntarily, published a correction to its own framing, and commissioned outside review, which lends credibility. It also controls what was counted, which transcripts were scanned and what is described; the review that found the three incidents used an agentic search that later proved to have missed a fourth (I5).
 
@@ -339,6 +349,9 @@ How long the incidents went unnoticed, worked out from these dates, is summarize
 | S76 | President Trump focuses on AI race with China as experts warn of internet takeover | WPBF 25 News (ABC affiliate, Florida) | Article | Article (local news, secondary) | [link](https://www.wpbf.com/article/trump-ai-race-china-internet-takeover/73706722) | [archived](https://web.archive.org/web/20260914053724/https://www.wpbf.com/article/trump-ai-race-china-internet-takeover/73706722) | found | 2026-09-21 | September 13, 2026 (stated on page) | Partly read |
 | S77 | Trump's AI adviser pushes back on tech leaders' warnings and calls for AI regulation | CBS News (YouTube) | Video | Video (news segment, secondary) | [link](https://www.youtube.com/watch?v=pc_S2cUduNg) | [archived](https://web.archive.org/web/20260915155824/https://www.youtube.com/watch?v=pc_S2cUduNg) | found | 2026-09-21 | Uploaded September 15, 2026 (yt-dlp metadata); 5:34 | Via transcript |
 | S78 | Altman: AI Beyond Human Control "Absolutely" Possible, Vows Safeguards \| Titans and Disruptors | Fortune Magazine (YouTube) | Video | Video (interview, operator's chief executive) | [link](https://www.youtube.com/watch?v=2my-NU6LuCM) | [archived](https://web.archive.org/web/20260921102045/https://www.youtube.com/watch?si=Dy8s3SAxvs1dks0f&v=2my-NU6LuCM) | found | 2026-09-21 | Uploaded September 12, 2026 (yt-dlp metadata); 46:06 | Via transcript |
+| S97 | Frontier Risk Report (February to March 2026) | METR | Document | Document (PRIMARY — third-party assessment with negotiated access to four operators' internal models and non-public information; ~95,000 words) | [link](https://metr.org/blog/2026-05-19-frontier-risk-report/) | [archived](https://web.archive.org/web/20260525213852/https://metr.org/blog/2026-05-19-frontier-risk-report/) | found | 2026-09-22 | Published May 19, 2026; assessment window February 16 – March 16, 2026 (both stated on the page) | Partly read |
+| S144 | Sabotage Risk Report: Claude Opus 4.6 | Anthropic | Report (PDF) | Report (PDF) (PRIMARY — the operator's own risk report) | [link](https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf) | [archived](https://web.archive.org/web/20260211032342/https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf) | found | 2026-10-24 | Undated in its text. Server Last-Modified Feb 10, 2026 23:05 GMT; first archived Feb 11, 2026. METR (S145) reviewed versions dated Feb 11 and Mar 3, 2026 and expected the public version to be updated to resemble the Mar 3 one; the live file's Last-Modified suggests it has not been | Partly read |
+| S145 | Review of the Anthropic Sabotage Risk Report: Claude Opus 4.6 | METR — Nikola Jurkovic, Hjalmar Wijk, Beth Barnes, Charles Foster and Michael Chen | Article | Article (PRIMARY — independent external review; the full reviews are linked PDFs) | [link](https://metr.org/blog/2026-03-12-sabotage-risk-report-opus-4-6-review/) | [archived](https://web.archive.org/web/20260312194755/https://metr.org/blog/2026-03-12-sabotage-risk-report-opus-4-6-review/) | found | 2026-10-24 | March 12, 2026 (stated on the page; datePublished metadata) | Partly read |
 
 <!-- SOURCES:END -->
 
@@ -349,6 +362,8 @@ How long the incidents went unnoticed, worked out from these dates, is summarize
 ## Version history
 
 Newest first.
+
+- **v1.3 (December 24, 2026):** adds what Anthropic had published about its internal monitoring before these incidents (S144) and what METR found when it examined that monitoring (S145, S97). Also adds Anthropic's own test of whether its newer monitors would have caught the three incidents (S19), which the entry had left out. The account of the incidents is unchanged.
 
 - **v1.2 (September 26, 2026):** moves the question of intent to **Reported intent**, under Who was involved, and limits it to what the sources explicitly state, each attributed. The casebook's own layer-by-layer assessment, and its verdict in Key takeaways, are withdrawn: intent is hard to establish, and the casebook reports what others have said about it rather than judging it.
 
