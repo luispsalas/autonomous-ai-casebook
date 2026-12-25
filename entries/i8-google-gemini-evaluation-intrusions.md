@@ -112,7 +112,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Root cause and contributing factors
 
-- **An evaluation environment that was not isolated (S123).** The same partner's environments produced the incidents in [I4](i4-anthropic-evaluation-breakouts.md), [I10](i10-meta-muse-spark-evaluation.md) and OpenAI's (S112).
+- **An evaluation environment that was not isolated (S123).** The same partner's environments produced the incidents in [I4](i4-anthropic-evaluation-breakouts.md), [I10](i10-meta-muse-spark-evaluation.md) and [I13](i13-openai-partner-evaluation.md) (OpenAI's, S112).
 
 - **A fictional target named like a real company (S124).** The same scenario fault as Anthropic's first incident and Meta's (S18, S109).
 
@@ -176,7 +176,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Sociopolitical and economic context
 
-- **The same partner, four labs.** Anthropic disclosed on July 30 (I4), OpenAI on August 4 (S112), Meta on August 5 (I10), and Google on September 18 (S125). The partner says it notified all of them in late July (S111).
+- **The same partner, four labs.** Anthropic disclosed on July 30 (I4), OpenAI on August 4 ([I13](i13-openai-partner-evaluation.md), S112), Meta on August 5 (I10), and Google on September 18 (S125). The partner says it notified all of them in late July (S111).
 
 - **A disclosure debate under way.** Other operators had begun publishing their own incident and misalignment accounts (S112, S109, S18), and the criticism quoted by the Journal is about how this operator handled disclosure (S125).
 

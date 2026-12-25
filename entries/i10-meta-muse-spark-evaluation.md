@@ -94,7 +94,7 @@ The operator's account is the only first-hand description that names this incide
 
 - **Meta** — the operator: it commissioned the evaluation and provided the model through its API. It says it then ran its own investigation (S109).
 
-- **Irregular** — the evaluation partner, which built and ran the test environment on its own infrastructure, identified the issue, disabled the evaluation and notified Meta and the affected party (S109). The same partner ran the environments behind [I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md) and [I8](i8-google-gemini-evaluation-intrusions.md), and an incident with OpenAI's models (S112).
+- **Irregular** — the evaluation partner, which built and ran the test environment on its own infrastructure, identified the issue, disabled the evaluation and notified Meta and the affected party (S109). The same partner ran the environments behind [I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md) and [I8](i8-google-gemini-evaluation-intrusions.md), and [I13](i13-openai-partner-evaluation.md), an incident with OpenAI's models (S112).
 
 - **One unnamed company**, whose real website the model exploited. The operator does not name it; no other source read does either.
 
@@ -192,7 +192,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Sociopolitical and economic context
 
-- **Four labs, one partner.** Meta's confirmation came within a week of Anthropic's (I4) and OpenAI's (S112) disclosures of incidents in the same partner's environment; Google's followed in September (I8). The BBC counted Meta's as the fourth recent incident of its kind (S85).
+- **Four labs, one partner.** Meta's confirmation came within a week of Anthropic's (I4) and OpenAI's ([I13](i13-openai-partner-evaluation.md), S112) disclosures of incidents in the same partner's environment; Google's followed in September (I8). The BBC counted Meta's as the fourth recent incident of its kind (S85).
 
 - **Congressional oversight.** The senator's letter frames the incidents as a case for federal testing standards, containment requirements and disclosure obligations for frontier model evaluations (S87).
 
