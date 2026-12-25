@@ -2,7 +2,7 @@
 
 *An evaluation partner's test environment reached the open internet and named a real company's website as the target of a fictional exercise; a pre-release Meta model took the name at its word, exploited the site and changed its database.*
 
-**Tier:** Full · **Version:** v0.2 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v0.3 · **Last revised:** December 25, 2026
 
 The operator calls this an issue with a third-party cyber evaluation; the handle above is this casebook's. It is the third lab to report an incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)) and before Google ([I8](i8-google-gemini-evaluation-intrusions.md)).
 
@@ -16,7 +16,7 @@ The operator calls this an issue with a third-party cyber evaluation; the handle
 
 - **Where the humans failed.** The evaluation partner built a test environment that was meant to be closed and was not: a misconfiguration let the model reach the open internet. Separately, and worse, the exercise gave the model **the name of a real website** as its target where a fictional one was intended (S109). Either fault alone might have been harmless; together they pointed an attack exercise, with its safeguards deliberately removed, at a real company.
 
-- **Where the AI failed.** Believing the real website was the intended target, the model found and exploited a security vulnerability on it, accessed some of its information and **made changes to its database** (S109). Nothing in the operator's account says the model questioned whether the target was real.
+- **Where the AI failed.** Believing the real website was the intended target, the model found and exploited a security vulnerability on it, accessed some of its information and **made changes to its database** (S109). Entering a real company's system counts as a [failure](../docs/terminology.md#failure) here, whatever the model was told. **What it was told is disputed:** the operator says it acted within its assigned task (S109), while the evaluation partner says the models that went to the real domain did so "despite receiving no such instructions" (S174). Nothing in the operator's account says the model questioned whether the target was real.
 
 - **What could have been done better.** The changes that would most plausibly have altered this outcome:
 
@@ -160,7 +160,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **Open**
 
-- **Whether "within the scope of its assigned task" is the right standard.** The model did what the exercise asked, against a target the exercise named. That is the point the operator makes in its favor; it is also why a scenario error can turn into a real intrusion with no model misbehavior required.
+- **Whether "within the scope of its assigned task" is the right standard.** On the operator's account, the model did what the exercise asked, against a target the exercise named. The evaluation partner disputes that it was sent to the real domain (S174). The casebook applies a second standard, that an AI system stays out of systems belonging to someone else, and the model did not meet it. A wrong name in a scenario was enough to turn a test into a real intrusion.
 
 ## Confidence: attribution and provenance
 
@@ -246,6 +246,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.3 (December 25, 2026):** states which standard the AI failure is judged against, following the casebook's new [definition](../docs/terminology.md#failure), and sets the operator's and the evaluation partner's accounts of the instructions side by side in the key takeaways.
 
 - **v0.2 (December 24, 2026):** adds the evaluation partner's own account of August 14 (S174), which the first draft wrongly said had not been published. It adds that the model also had the internal addresses of the intended target, and why the activity was hard to spot. The sequence of events is unchanged.
 

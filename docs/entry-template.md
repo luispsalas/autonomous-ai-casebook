@@ -17,7 +17,7 @@ long bullets for reading, and the pre-push check flags adjacent items.
 
 ## Key takeaways
 
-<!-- Required. Six items, each summarizing something the entry establishes below. Write "Nothing recorded" where nothing qualifies. -->
+<!-- Required. Six items, each summarizing something the entry establishes below. Write "Nothing recorded" where nothing qualifies. For the two "failed" items, make clear which standard was not met: see Failure in docs/terminology.md. -->
 
 **What went wrong, and what would have helped**
 

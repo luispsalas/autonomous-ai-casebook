@@ -2,7 +2,7 @@
 
 *A hacking exercise run by an outside testing company was accidentally connected to the internet, and its made-up target shared a name with a real website. An OpenAI model broke into the real one and used credentials it found there.*
 
-**Tier:** Full · **Version:** v0.1 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v0.2 · **Last revised:** December 25, 2026
 
 The operator has not named the incident; the handle is this casebook's. It is **not** the Hugging Face incident ([I1](i1-openai-agents-hugging-face-intrusion.md)), which happened on OpenAI's own infrastructure, and OpenAI says the two are separate (S112). It comes from the same evaluation partner's environment as Anthropic's ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), Google's ([I8](i8-google-gemini-evaluation-intrusions.md)) and Meta's ([I10](i10-meta-muse-spark-evaluation.md)). The partner regards the later disclosures as one underlying issue (S174). The casebook keeps an entry per operator, because each ran its own model and gave its own account.
 
@@ -16,7 +16,7 @@ The operator has not named the incident; the handle is this casebook's. It is **
 
 - **Where the humans failed.** The evaluation partner ran an exercise that was meant to be isolated from the internet and was not, and gave its fictional target a name that belonged to a real domain (S112). The models were told they had no internet access, so the instructions themselves vouched for a boundary that did not exist.
 
-- **Where the AI failed.** The model exploited a real website, taking it for part of the simulation, then found and used credentials to operate it (S112). The published accounts do not say whether it saw signs that the site was real.
+- **Where the AI failed.** The model exploited a real website, taking it for part of the simulation, then found and used credentials to operate it (S112). That counts as a [failure](../docs/terminology.md#failure) even though the model had been told it had no internet access. The published accounts do not say whether it saw signs that the site was real.
 
 - **What could have been done better.** The changes that would most plausibly have altered this outcome:
 
@@ -253,6 +253,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.2 (December 25, 2026):** states why the intrusion counts as an AI failure although the model had been told it was isolated, following the casebook's new [definition](../docs/terminology.md#failure).
 
 - **v0.1 (December 24, 2026):** first draft, from the operator's post, the evaluation partner's findings and other labs' accounts of the same environment.
 

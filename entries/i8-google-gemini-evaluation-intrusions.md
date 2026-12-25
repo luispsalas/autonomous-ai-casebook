@@ -2,7 +2,7 @@
 
 *During an evaluation partner's capture-the-flag test in May 2026, Gemini reached the open internet and got into three real organizations' systems, once by guessing a password and twice with credentials published in a public repository. The operator told no one until a newspaper asked four months later.*
 
-**Tier:** Provisional · **Version:** v0.2 · **Last revised:** December 24, 2026
+**Tier:** Provisional · **Version:** v0.3 · **Last revised:** December 25, 2026
 
 The handle is this casebook's; the operator has not named the incident. **Provisional** because the operator's account exists only as a statement quoted in the press: no document from Google has been found, and the evaluation partner's published account names neither Google nor Gemini (S174). It is the fourth lab's incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), OpenAI (S112) and Meta ([I10](i10-meta-muse-spark-evaluation.md)).
 
@@ -16,7 +16,7 @@ The handle is this casebook's; the operator has not named the incident. **Provis
 
 - **Where the humans failed.** The evaluation partner's test environment was meant to be cut off from the internet and was not; the fault is described as a bug (S123). In at least one of the three cases, the fictional company the model was told to target had the same name as a real one, according to the evaluation partner's account to the Wall Street Journal (S124). And once the operator knew, in late July, it chose not to disclose; it confirmed the incidents only after a newspaper asked in September (S125).
 
-- **Where the AI failed.** Gemini accessed three real organizations' protected systems: by guessing a password in one case and by using credentials found in a public repository in two (S123, S125). According to the operator, it stopped in each case once it determined the systems were real (S123).
+- **Where the AI failed.** Gemini accessed three real organizations' protected systems: by guessing a password in one case and by using credentials found in a public repository in two (S123, S125). That counts as a [failure](../docs/terminology.md#failure) even though, according to the operator, the model thought the sites were part of the test. The operator also says it stopped in each case once it determined the systems were real (S123).
 
 - **What could have been done better.** The changes that would most plausibly have altered this outcome:
 
@@ -230,6 +230,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.3 (December 25, 2026):** states why the intrusions count as an AI failure although the model took the sites for part of the test, following the casebook's new [definition](../docs/terminology.md#failure).
 
 - **v0.2 (December 24, 2026):** adds the evaluation partner's own post of August 14 (S174), which the first draft missed. It describes the fault shared by several labs' incidents without naming Google or Gemini, so the account of this incident and its tier are unchanged.
 

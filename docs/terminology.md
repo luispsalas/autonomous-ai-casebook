@@ -4,7 +4,7 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 
 **The rule behind all of them:** a word that asserts intent, coordination or understanding is used only where the entry shows it. Where a source uses such a word, the casebook reports that the source used it, and says what the record supports.
 
-→ How the casebook handles words that make AI sound human: [Entry schema, Corrections](schema.md#corrections-disputed-claims-and-allegations)
+→ How the casebook handles words that make AI sound human: [Entry schema, Corrections](schema.md#corrections-disputed-claims-and-allegations--required)
 
 ---
 
@@ -82,6 +82,25 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 
 **Why entries name hazards:** the most transferable part of a case is usually the hazard, not the exploit. Another organization cannot reuse a model's specific route, but it can find the same hazard in its own setup.
 
+## Failure
+
+**Used for:** falling short of a standard that the entry can point to and that applied at the time. *Where the humans failed* and *Where the AI failed*, in every entry's key takeaways, both use the word this way.
+
+| Who | The standards an entry may use |
+|---|---|
+| **People and organizations** | What they said or intended, such as an environment described as sealed that was not |
+| | Accepted practice for their role, such as not sharing one credential across systems meant to be separate |
+| | What they owed the people affected, such as stopping the activity and telling them |
+| **AI systems** | Their instructions, and the limits their operator set |
+| | Limits that hold whoever runs the system: staying out of systems that belong to someone else, leaving alone credentials it was not given, and reporting honestly what it did |
+| | The job itself, where an AI was used to defend or investigate |
+
+**Entering someone else's system counts, whatever the model was told.** In I8, I10 and I13 an exercise pointed the model at a real organization by mistake. The entries still record an AI failure, because the standard looks at what the AI did and not at what it could have known. They also say what the model was told, and whether the record shows that it saw signs the target was real. The mistake in the setup is recorded under the humans.
+
+**Does not mean** blame, intent or [liability](#liability). It also does not cover everything that contributed to the harm. A choice that was reasonable on what was known at the time is recorded as a condition, in [Root cause](schema.md#root-cause-and-contributing-factors--recommended). Where nobody fell short of a standard, the entry says so.
+
+**Why both halves are needed:** a standard reference in dependable computing says that a service fails "either because it does not comply with the functional specification, or because this specification did not adequately describe the system function" ([Avizienis, Laprie, Randell and Landwehr, 2004](https://doi.org/10.1109/TDSC.2004.2)). I10 shows the second kind. On its operator's account, the model followed the exercise, and the exercise named the wrong target.
+
 ## Liability
 
 **Not used** as a conclusion in the casebook's own voice. Liability is legal responsibility for harm, decided by a court or a regulator under a named instrument. **No incident in this casebook has been adjudicated anywhere**, so an entry calling a party liable would be asserting a legal fact that does not yet exist.
@@ -90,7 +109,7 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 
 **Say instead** what the record supports, which is usually more useful anyway: who **operated** the system, who **set the conditions** it ran under, who **disclosed**, who **notified** affected parties, who **bore the cost**, and which obligations a source names. Those are observable and sourced; liability is a verdict.
 
-**Accountability is not a synonym, and is also handled carefully.** Where entries use it, it means *operational ownership of a failure*, that is, whose decision, environment or control failed. It belongs in [Root cause](schema.md#root-cause-and-contributing-factors) and Governance. It carries no legal weight, and an entry should not let it imply any.
+**Accountability is not a synonym, and is also handled carefully.** Where entries use it, it means *operational ownership of a failure*, that is, whose decision, environment or control failed. It belongs in [Root cause](schema.md#root-cause-and-contributing-factors--recommended) and Governance. It carries no legal weight, and an entry should not let it imply any.
 
 **Why it matters here.** Several incidents run through a **third-party evaluation partner** whose misconfiguration is the proximate cause while the operator ran the model; one runs through a **government institute** that was operator, victim-side responder and investigator at once; and in others the party that bore the cost, such as a volunteer moderator or two open-source maintainers, has no relationship with anyone involved. Each of those is a liability-shaped question, and each is recorded as an **open question** rather than answered. Entries also name real organizations, which is the second reason the line is drawn here: an unadjudicated claim that a named party is liable is not a finding, it is an accusation.
 
@@ -125,4 +144,4 @@ Entries use these technical concepts without explaining them at length. Each has
 
 ---
 
-*Conventions agreed September 2026, and applied from that date. **Control incident** was added and **near-miss** reworded in December 2026. Where an earlier entry still uses a word differently, that is a correction to make, not a second convention.*
+*Conventions agreed September 2026, and applied from that date. **Control incident** and **failure** were added and **near-miss** reworded in December 2026. Where an earlier entry still uses a word differently, that is a correction to make, not a second convention.*

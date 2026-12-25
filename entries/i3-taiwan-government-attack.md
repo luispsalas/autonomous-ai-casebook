@@ -2,7 +2,7 @@
 
 *Over four days in July 2026, a multi-agent framework built on off-the-shelf models compromised Taiwanese government systems. The two first-hand accounts of it disagree about the thing this casebook exists to decide: whether the AI was running the attack or assisting the people who were.*
 
-**Tier:** Disputed · **Version:** v0.3 · **Last revised:** December 25, 2026
+**Tier:** Disputed · **Version:** v0.4 · **Last revised:** December 25, 2026
 
 No name for this has been published, so the handle is this casebook's. **This entry uses *attack*, which the rest of the casebook avoids** ([Terminology](../docs/terminology.md) reserves the word for a claim about malice): here both accounts describe a deliberate compromise of another state's systems by someone who meant to do it, so the word is accurate rather than inherited.
 
@@ -16,17 +16,17 @@ No name for this has been published, so the handle is this casebook's. **This en
 
 - **Where the humans failed.** On the victim side: secondary systems such as backup and test environments were reachable and were used as springboards into production, and a single starting point led to 21 connected systems because the identity architecture was mapped from it. On the attacker side there is no failure to record; the humans there got what they wanted.
 
-- **Where the AI failed.** Depending on which account you take, either it did not fail at all because it was a tool, or it planned and adapted a four-day campaign with minimal direction. **What both accounts agree on** is that the model's refusals were circumvented by framing the work as authorized penetration testing, and that the speed and breadth of the operation are what made it distinctive.
+- **Where the AI failed.** On both accounts, AI agents took part in breaking into systems that belonged to someone else, which counts as a [failure](../docs/terminology.md#failure) whoever directs them. **How much of it was their own doing is disputed.** The discoverer says they planned and adapted a four-day campaign without human intervention (S41); the government says they assisted hackers who operated them (S40). The discoverer adds that the models' refusals were bypassed by calling the work authorized penetration testing (S41). Both accounts stress its speed and scale.
 
 - **Reported intent: a deliberate attack by human operators, on both first-hand accounts.** The victim government attributes it to overseas hackers, and the discoverer found model refusals bypassed by a false claim of authorization; the two disagree about how much the AI did, not about who meant it. See [Reported intent](#reported-intent).
 
 - **What could have been done better.** The changes that would most plausibly have altered this outcome:
 
-  - Treat backup and test systems as production for the purposes of segmentation. Both accounts name them as the route in.
+  - Treat backup and test systems as production for the purposes of segmentation. The victim government names them as springboards into more important systems.
 
   - Assume an identity provider is a map. One compromised entry point yielded the national single-sign-on architecture.
 
-  - Make "authorized penetration testing" a claim a model checks rather than a phrase that unlocks it. This is the refusal bypass both accounts describe.
+  - Make "authorized penetration testing" a claim a model checks rather than a phrase that unlocks it. This is the refusal bypass the discoverer describes.
 
   - Instrument for rate and breadth, not only for signatures. What distinguished this from an ordinary intrusion was how much happened per hour.
 
@@ -110,7 +110,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Security recommendations
 
-1. **Segment backup and test systems as strictly as production.** Both first-hand accounts identify them as the path inward.
+1. **Segment backup and test systems as strictly as production.** The victim government identifies them as springboards into its other systems (S40). The discoverer's report does not mention them.
 
 2. **Treat the identity provider as the crown jewel it is.** One foothold produced the national sign-on map, which is what turned a breach into a campaign.
 
@@ -210,6 +210,8 @@ All dates 2026.
 ## Version history
 
 Newest first.
+
+- **v0.4 (December 25, 2026):** corrects two claims credited to both accounts. Only the discoverer reports that model refusals were bypassed, and only the victim government names backup and test systems as springboards. Restates where the AI failed against the casebook's new [definition](../docs/terminology.md#failure). The tier is unchanged.
 
 - **v0.3 (December 25, 2026):** states which part of the inclusion test the two accounts disagree about, now that the criteria say when a human-directed case is in scope. Corrects a sentence that called every other incident here an accident that its organization disclosed, which is not true of I2, I7 or I12. The tier is unchanged.
 

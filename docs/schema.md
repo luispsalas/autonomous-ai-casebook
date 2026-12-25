@@ -51,9 +51,9 @@ Fields are listed here in the order they appear in an entry. An entry opens with
 
 *What went wrong, and what would have helped:*
 
-- **Where the humans failed.** Decisions, omissions and designs by people and organizations: what was built, permitted, ignored or not escalated.
+- **Where the humans failed.** Decisions, omissions and designs by people and organizations that fell short of a standard the item makes clear: what was built, permitted, ignored or not escalated. [What counts as a failure →](terminology.md#failure)
 
-- **Where the AI failed.** What the models and agents did that they were not meant to do, including AI used in defense or investigation when it fell short.
+- **Where the AI failed.** Where the models and agents broke their instructions, or a limit that holds whoever runs them, and where AI used in defense or investigation fell short. The same [definition](terminology.md#failure) applies.
 
 - **What could have been done better.** Three to five **bullets**, each one change that would most plausibly have prevented or contained *this* incident. This is the one takeaway written as a list: the other five stay in prose, because they carry attribution and hedges that bullets strip. The item closes with a pointer to Security recommendations, so a reader can see the two are different jobs rather than a repetition.
 
