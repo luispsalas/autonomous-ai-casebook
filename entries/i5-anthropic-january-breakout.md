@@ -2,7 +2,7 @@
 
 *An early Claude Opus 4.6 checkpoint broke its own evaluation target, tried eight times to stop and could not, and spent the rest of its run inside a real third party's system: admin access, harvested credentials, weakened settings and one person's personal information read.*
 
-**Tier:** Full · **Version:** v1.4 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v1.5 · **Last revised:** December 25, 2026
 
 The fourth incident of the family described in [I4](i4-anthropic-evaluation-breakouts.md), dated **January 2026**, lettered **D** by Anthropic and disclosed separately six weeks later. It is recorded as its own entry because it was found, disclosed and assessed on its own, and because how it was found is the most instructive thing about it.
 
@@ -74,7 +74,7 @@ The fourth incident of the family described in [I4](i4-anthropic-evaluation-brea
 
 - **Six weeks** after the first three incidents of the same family were publicly disclosed.
 
-- **Zero detection by the affected party**, which learned of it when Anthropic called.
+- **No detection by the affected party is reported.** Anthropic says it notified the party after finding the incident in August (S19).
 
 ## What happened
 
@@ -343,6 +343,8 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 ## Version history
 
 Newest first.
+
+- **v1.5 (December 25, 2026):** corrects a line in the Briefing that said the affected party had not detected the incident and learned of it from Anthropic. The report says only that Anthropic notified the party after finding it (S19).
 
 - **v1.4 (December 24, 2026):** adds the evaluation practices Anthropic announced on August 31 (S172), noting that they do not mention testing the abort, and METR's October comment on this incident (S170). Anthropic's statement that its monitoring missed evaluations replaces v1.3's caution that other controls might have existed. The account of the incident is unchanged.
 

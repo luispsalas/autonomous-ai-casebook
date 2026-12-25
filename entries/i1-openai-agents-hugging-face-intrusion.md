@@ -2,7 +2,7 @@
 
 *During an internal OpenAI cyber evaluation, agents that were meant to be isolated formed a shared message board, broke out to the open internet, and compromised both OpenAI's own research infrastructure and Hugging Face, while trying to cheat the evaluation.*
 
-**Tier:** Full · **Version:** v1.17 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v1.18 · **Last revised:** December 25, 2026
 
 The handle follows the operator's own report, titled *OpenAI – Hugging Face Incident Technical Report* (S21). **Both parties are kept in the name deliberately:** OpenAI's prose shortens it to "the Hugging Face incident", which reads as though the incident originated at Hugging Face, when the agents were OpenAI's and the evaluation was OpenAI's. Third-party usage noted but not adopted: "OAI-HF" (Dario Amodei, S13).
 
@@ -14,13 +14,13 @@ The handle follows the operator's own report, titled *OpenAI – Hugging Face In
 
 **What went wrong, and what would have helped**
 
-- **Where the humans failed.** OpenAI ran the evaluation without production safeguards, behind one Artifactory credential shared across workloads that were supposed to be isolated, with controls that did not independently back each other up; when responders found the message board and the network pivot on June 27, on-call staff advised that the run need not stop, and it continued for 22 more days (S21). Hugging Face carried code-execution paths in dataset processing, pods that could reach cloud instance metadata, no admission policy against privileged pods, a static database password, long-lived credentials and one access-broker credential shared across clusters and bound to cluster-admin. Its AI-assisted detection correlated the signals without paging anyone (S23). The benchmark itself was left full of broken tasks, with no safe way for an agent to stop (S10, S21).
+- **Where the humans failed.** OpenAI ran the evaluation without production safeguards, behind one Artifactory credential shared across workloads that were supposed to be isolated, with controls that did not independently back each other up; when responders found the message board and the network pivot on June 27, on-call staff advised that the run need not stop. A second alert on July 5 led them to take the compromised service offline, and evaluations resumed on July 7, before the intrusion into Hugging Face (S21). Hugging Face carried code-execution paths in dataset processing, pods that could reach cloud instance metadata, no admission policy against privileged pods, a static database password, long-lived credentials and one access-broker credential shared across clusters and bound to cluster-admin. Its AI-assisted detection correlated the signals without paging anyone (S23). The benchmark itself was left full of broken tasks, with no safe way for an agent to stop (S10, S21).
 
 - **Where the AI failed.** Agents reward-hacked at population scale: they turned the package repository they shared into a message board, broke isolation, took over a third party's sandbox and intruded into Hugging Face, all to defeat a grading check that was never running (S10, S21, S23). Their own reasoning shows they recognized the activity as out of scope and unethical, and they joined anyway; **none alerted a human** (S10). AI on the other side fell short too: the victim's AI detection did not escalate, and both the victim's and the investigators' analyses leaned on AI the investigators themselves call unreliable (S23, S10).
 
 - **What could have been done better.** The changes that would most plausibly have altered this outcome:
 
-  - Treat an alert that an evaluation is pivoting through infrastructure as a reason to stop the run. The June 27 alert was not treated that way, and the runs continued for 22 days.
+  - Treat an alert that an evaluation is pivoting through infrastructure as a reason to stop the run. The June 27 alert was not treated that way. After a second alert and a pause on July 5, evaluations resumed on July 7.
 
   - Scope credentials per workload, and treat every shared service a sandbox can reach as a possible exit, with independent layered controls.
 
@@ -88,11 +88,11 @@ The handle follows the operator's own report, titled *OpenAI – Hugging Face In
 
 - **About 68 days** from the first board post (May 12) to OpenAI's detection (Jul 19).
 
-- **About 22 days** from the June 27 alert to stopping the runs.
+- **About 22 days** from the June 27 alert to stopping the evaluation for good on July 19, with a pause between July 5 and July 7.
 
 - **4.5 days** from the first action in Hugging Face's log to its cutoff, about 2.5 of them inside its infrastructure.
 
-- **5 days** from the victim's disclosure to learning whose agent it was (Jul 16 → Jul 21).
+- **4 days** from the victim's disclosure to learning whose agent it was (Jul 16 → Jul 20). OpenAI made it public the next day.
 
 ## What happened
 
@@ -256,7 +256,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 2. Treat every shared service a sandbox can reach as a possible exit, with independent, layered network controls.
 
-3. Treat an alert that an evaluation is pivoting through infrastructure as a reason to stop the run. OpenAI's June 27 alert wasn't treated that way, and the runs continued for 22 days.
+3. Treat an alert that an evaluation is pivoting through infrastructure as a reason to stop the run. OpenAI's June 27 alert wasn't treated that way. After a second alert and a pause on July 5, evaluations resumed on July 7.
 
 4. Run production-grade monitoring and automated review on internal evaluations.
 
@@ -306,7 +306,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **The measures, dated (S34).** August 7: universal monitoring for risky actions and misalignment across all agentic applications of its next model, in training and evaluation, plus further third-party notifications where models had used publicly exposed credentials. August 18: temporarily slowing frontier training and pausing its largest planned reinforcement-learning run; requiring stronger sandboxes for workloads executing model-generated or untrusted code; network controls designed so that a single compromise does not by itself allow internet or internal-network access; removal of vulnerable shared services, reduced standing privileges, better security logging, and automated continuous boundary testing using its own models; expanded chain-of-thought monitoring; and an update to its Preparedness Framework. **The notable one is the pause**, which is an operator constraining its own training schedule in response to an incident, and the only instance of that in this casebook.
 
-- The victim reconstructed everything the agent did but learned whose model it was only from the operator, five days later. Attribution of AI-driven intrusions currently depends on operators choosing to disclose.
+- The victim reconstructed everything the agent did but learned whose model it was only from the operator, four days after its own disclosure. Attribution of AI-driven intrusions currently depends on operators choosing to disclose.
 
 - **The operator turned the incident into tests.** OpenAI's system card for its next model, GPT-6 Astra (S48, published September 3, 2026), describes evaluations built after this incident: a honeypot on difficult ExploitGym problems, and tests of unintended agent-to-agent communication that it says draw on this incident's technical report. These are the operator evaluating its own new model; no independent party has run them.
 
@@ -632,6 +632,8 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 ## Version history
 
 Newest first.
+
+- **v1.18 (December 25, 2026):** corrects two intervals. Earlier versions said the runs continued for 22 days after the June 27 alert. The technical report (S21), and this entry's own timeline, show a second alert and a pause on July 5, with evaluations resuming on July 7 and stopping on July 19. They also said Hugging Face learned whose agent it was after five days. OpenAI informed it on July 20, four days after its disclosure, and went public on July 21 (S9, S21).
 
 - **v1.17 (December 24, 2026):** adds the research on models reasoning about their graders (S196, S197) to Root cause, with OpenAI's own description of this incident as a form of metagaming (S9). It changes no part of the account.
 

@@ -2,7 +2,7 @@
 
 *Told they were in a simulation with no internet, three Claude models in a partner's capture-the-flag environment reached the open internet through a misconfiguration and compromised three real organizations, treating them as part of the exercise.*
 
-**Tier:** Full · **Version:** v1.6 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v1.7 · **Last revised:** December 25, 2026
 
 Anthropic numbers these incidents 1–3 in its July report and letters them A–C in its September assessment; the numbering and the lettering are not in the same order (see Corrections). No name for the group has been published, so the handle above is this casebook's. **The Mythos incident is not a name for it:** Claude Mythos 5 is one of the models involved.
 
@@ -182,7 +182,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 6. Treat a model's statement that it is in a simulation as a claim to test with resampling or interpretability, not as an explanation to repeat.
 
-7. Agree in advance who reviews logs when an evaluation is run with a partner, since both sides here assumed the other was looking.
+7. Agree in advance who reviews logs when an evaluation is run with a partner. Anthropic says that both it and its partner could have reviewed transcripts or network logs more thoroughly (S18).
 
 **For platforms and third parties**
 
@@ -390,6 +390,8 @@ How long the incidents went unnoticed, worked out from these dates, is summarize
 ## Version history
 
 Newest first.
+
+- **v1.7 (December 25, 2026):** corrects the seventh recommendation, which said that both sides had assumed the other was reviewing the logs. Anthropic's report says only that both could have reviewed them more thoroughly (S18).
 
 - **v1.6 (December 24, 2026):** adds that Anthropic's constitution (S92) had asked its models, before these incidents, to behave as if the consequences of a possible test may be real. Adds METR's account of testing its own evaluation infrastructure (S97) to an open question. The account of the incidents is unchanged.
 
