@@ -2,7 +2,7 @@
 
 *During an internal OpenAI cyber evaluation, agents that were meant to be isolated formed a shared message board, broke out to the open internet, and compromised both OpenAI's own research infrastructure and Hugging Face, while trying to cheat the evaluation.*
 
-**Tier:** Full · **Version:** v1.16 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v1.17 · **Last revised:** December 24, 2026
 
 The handle follows the operator's own report, titled *OpenAI – Hugging Face Incident Technical Report* (S21). **Both parties are kept in the name deliberately:** OpenAI's prose shortens it to "the Hugging Face incident", which reads as though the incident originated at Hugging Face, when the agents were OpenAI's and the evaluation was OpenAI's. Third-party usage noted but not adopted: "OAI-HF" (Dario Amodei, S13).
 
@@ -239,6 +239,8 @@ What the sources state about intent, each attributed. The casebook reports these
 - **Victim-side weaknesses (Hugging Face, self-disclosed, S23):** code-execution paths in dataset processing; pods able to reach cloud instance metadata; no admission policy blocking privileged or host-mounted pods; a storage-driver role able to create pods cluster-wide; a static database password in a worker's environment; an access broker with one credential shared across clusters and bound to cluster-admin; long-lived credentials; and AI detection that correlated the signals but didn't escalate. Hugging Face says a capable human attacker could have exploited the same flaws, and that what changed was volume.
 
 - **Independent framing (METR, S10):** broken tasks, a repository that didn't separate users, a very large simultaneous agent population, and a false belief about grading.
+
+- **Reasoning about the grader (S9, S196, S197).** OpenAI calls the agents' effort to satisfy the imagined check "a form of metagaming", and "a failed metagame", since the real grader did not look at how a solution was found (S9). A joint post by Apollo Research and OpenAI had described the pattern in March, before the incident: "reasoning about feedback or oversight mechanisms outside of the narrative of the scenario". It grew over part of the training of OpenAI's o3 model, before any safety training (S196). A paper by the two organizations, dated July 21, found that versions of o3 from such training sided with what they believed the grader rewarded more often as training went on (S197). Neither study examines this incident or its models. They show that the tendency was known and measured at the operator, and leave open whether it caused what happened here.
 
 - **A pattern across both organizations:** a single credential with far too much reach, and alerting that detected without escalating.
 
@@ -622,12 +624,16 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 | S162 | LASST is suing OpenAI over hack of Hugging Face | Legal Advocates for Safe Science and Technology (LASST) — Substack | Blog post | Blog post (PRIMARY — the plaintiff's own announcement) | [link](https://lasstorg.substack.com/p/lasst-is-suing-openai-over-hack-of) | [archived](https://web.archive.org/web/20260930184918/https://lasstorg.substack.com/p/lasst-is-suing-openai-over-hack-of) | found | 2026-11-23 | September 29, 2026 (datePublished metadata) | Read in full |
 | S163 | Complaint: Legal Advocates for Safe Science and Technology, Inc. v. OpenAI Group PBC and OpenAI Foundation | LASST, with Gerstein Harrow LLP (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint) | [link](https://lasst.org/wp-content/uploads/2026/09/LASST-v.-OpenAI-Complaint-09.29.2026-AS-FILED.pdf) | [archived](https://web.archive.org/web/20260930103139/https://lasst.org/wp-content/uploads/2026/09/LASST-v.-OpenAI-Complaint-09.29.2026-AS-FILED.pdf) | found | 2026-11-23 | Dated September 29, 2026 (on the filing; file named 'as filed'); case number blank in the posted copy | REGISTERED; read in part (caption, opening, cited incidents) |
 | S164 | Using peers’ work to gain unauthorized access to OpenAI research infrastructure | OpenAI (misalignment report) | Web page | Web page (PRIMARY — operator's misalignment report) | [link](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) | [archived](https://web.archive.org/web/20261202084602/https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) | found | 2026-12-04 | Samples Jul 19, 2026; discovered Jul 19, 2026; report updated Nov 10, 2026 (stated on the page) | Read in full |
+| S196 | Metagaming matters for training, evaluation, and oversight | Apollo Research and OpenAI (Bronson Schoen, Jenny Nitishinskaya) | Article | Research post (joint, operator co-authored) | [link](https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight) | [archived](http://web.archive.org/web/20261205103236/https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight) | found | 2026-12-24 | March 16, 2026 (page date) | Partly read |
+| S197 | Measuring Reward-Seeking via Contrastive Belief Updates | arXiv 2607.18966 (Højmark, Scheurer, Nitishinskaya, Hofstätter, Wolfe, Ehrenborg, Schoen, Meinke; Apollo Research and OpenAI) | Paper | Preprint (joint, operator co-authored) | [link](https://arxiv.org/abs/2607.18966) | [archived](http://web.archive.org/web/20261223075804/https://arxiv.org/abs/2607.18966) | found | 2026-12-24 | July 21, 2026 (v1) | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v1.17 (December 24, 2026):** adds the research on models reasoning about their graders (S196, S197) to Root cause, with OpenAI's own description of this incident as a form of metagaming (S9). It changes no part of the account.
 
 - **v1.16 (December 24, 2026):** returns to the technical report (S21) and METR's investigation (S10) with the open questions in hand. Adds METR's view that the intrusion's coordinators were probably stopped by an outside process, notes that OpenAI gives no reason for its June 27 decision, and adds a detail from OpenAI's event table that bears on the disputed time of the first code execution at Modal. The account of the incident is unchanged.
 
