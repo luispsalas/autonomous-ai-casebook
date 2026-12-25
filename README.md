@@ -34,6 +34,7 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 | [I11 · The ROME Agent's Tunnel and Mining](entries/i11-alibaba-rome-agent.md) — *draft* | Before Dec 31, 2025 · undated, several runs | [Full](docs/inclusion-criteria.md#tiers) | Sep 27, 2026 |
 | [I12 · The UNCTADstat API Scans](entries/i12-openai-agents-unctadstat-api.md) — *draft* | Apr – Jun 2026 · ~10 weeks, ~16,500 scans | [Provisional](docs/inclusion-criteria.md#tiers) | Oct 24, 2026 |
 | [I13 · The OpenAI Partner-Evaluation Intrusion](entries/i13-openai-partner-evaluation.md) — *draft* | Undated · reported Jul 29, 2026, one test | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
+| [I14 · The Public-Statistics Intrusions](entries/i14-openai-public-statistics-intrusions.md) — *draft* | May – Jun 2026 · four episodes | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
 
 *Entries are added as they are finished, and each shows when it was last revised.* **Active** is the period the record establishes, from the earliest known action to the point the activity stopped, whether by intervention, by exhausting a budget, or by the run simply ending. It is **not** when anyone noticed: most of these were found long afterwards, and several were found by someone other than the operator. Where the activity was not continuous the cell says so, because a span of months made of a few runs of hours is a different thing from months of running agents. Each entry's timeline gives the exact dates.
 

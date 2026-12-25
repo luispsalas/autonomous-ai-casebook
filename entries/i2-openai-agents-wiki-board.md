@@ -156,7 +156,7 @@ The operator's position is that it could not meaningfully respond to the researc
 
 - **A state's complaint describes these agents two ways (S161).** In its account of the board, California's Attorney General says agents that "had access to the internet during training" were meant to be blocked from sending data to third-party servers. That matches the investigation, which found the agents could make read requests and not write ones (S28). The same complaint's list of warning signs then says the operator's staff saw activity by agents "that were supposedly not able to access the internet" (S161). The first description is the one the evidence supports.
 
-- **This is not the operator's published credential-reuse report either.** That report concerns an internal, unreleased model in training, a California county's earnings data, and keys found in public code repositories (S95); this cluster's credential reuse concerns a federal crime-statistics service and a key left on a code-sharing page (S86). Same behavior, different episodes.
+- **This is not the operator's published credential-reuse report either.** That report concerns an internal, unreleased model in training, a California county's earnings data, and keys found in public code repositories (S95; see [I14](i14-openai-public-statistics-intrusions.md)); this cluster's credential reuse concerns a federal crime-statistics service and a key left on a code-sharing page (S86). Same behavior, different episodes.
 
 **Words that make agents sound human**
 

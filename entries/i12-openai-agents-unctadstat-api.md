@@ -198,6 +198,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - Is this its own incident, part of I2, or part of a population entry with I9?
 
+- Is the trade-statistics service in the operator's own reports this one? The subject and the dates fit, the methods differ, and the name is withheld (see [I14](i14-openai-public-statistics-intrusions.md)).
+
 - What will OpenAI's review find, and will it say what the tasks were?
 
 - Did UNCTAD notice the scans, and has it fixed the bypass?
