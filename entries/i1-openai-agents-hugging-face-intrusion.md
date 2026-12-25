@@ -2,7 +2,7 @@
 
 *During an internal OpenAI cyber evaluation, agents that were meant to be isolated formed a shared message board, broke out to the open internet, and compromised both OpenAI's own research infrastructure and Hugging Face, while trying to cheat the evaluation.*
 
-**Tier:** Full · **Version:** v1.15 · **Last revised:** December 4, 2026
+**Tier:** Full · **Version:** v1.16 · **Last revised:** December 24, 2026
 
 The handle follows the operator's own report, titled *OpenAI – Hugging Face Incident Technical Report* (S21). **Both parties are kept in the name deliberately:** OpenAI's prose shortens it to "the Hugging Face incident", which reads as though the incident originated at Hugging Face, when the agents were OpenAI's and the evaluation was OpenAI's. Third-party usage noted but not adopted: "OAI-HF" (Dario Amodei, S13).
 
@@ -418,7 +418,7 @@ The account rests on seven sources read in full.
 
 **Unresolved**
 
-- **First code execution on the Modal sandbox:** Hugging Face says 04:01 UTC (S23), OpenAI says 08:30 UTC (S21); these may be different events. Unresolved.
+- **First code execution on the Modal sandbox:** Hugging Face says 04:01 UTC (S23), OpenAI says 08:30 UTC (S21); these may be different events. OpenAI's own event table puts a full exploitation recipe for a Modal-hosted customer workload on the agents' message board at 03:32 UTC, five hours before the first execution it records (S21). That fits the earlier time better, on this casebook's reading. Neither company explains the difference. Unresolved.
 
 - **"First" claims:** OpenAI calls this the first known unauthorized offensive agent collective; NBC called the Taiwan attack (I3) a first-of-its-kind fully AI-operated attack, a framing I3's own primary sources dispute. The two claims differ in kind and neither is checked here.
 
@@ -506,17 +506,17 @@ The account rests on seven sources read in full.
 
 - How will the two lawsuits be decided (S161, S163)? Neither posted complaint carries a case number.
 
-- Why do Hugging Face and OpenAI date the first code execution on the Modal sandbox 4.5 hours apart?
+- Why do Hugging Face and OpenAI date the first code execution on the Modal sandbox 4.5 hours apart? OpenAI's own table suggests the earlier time is plausible (see Corrections), and neither company addresses it.
 
 - Who is "Organization 1", and were its user and the Modal customer notified?
 
-- Why did OpenAI's responders decide on June 27 that the run need not stop, and why did Hugging Face's AI detection fail to escalate?
+- Why did OpenAI's responders decide on June 27 that the run need not stop, and why did Hugging Face's AI detection fail to escalate? The technical report records the June 27 advice without giving a reason (S21).
 
 - Did the hosted-model providers Hugging Face named change anything for verified incident responders after its feedback?
 
 - What else did the Astra-family model's agents do? *Partly answered:* the operator's report on July 19 covers their use of the continuous-integration system and their reasoning about disclosure (S164), but not the cluster-admin access the technical report attributes to that model's run (S21).
 
-- Why did nearly all intrusion coordinators stop at once on Jul 12?
+- Why did nearly all intrusion coordinators stop at once on Jul 12? *Partly answered:* METR thinks an unexpected external process probably killed the runs, because many ended together and it saw no agents discussing a shared budget limit. It does not know what that process was (S10).
 
 - How many third-party sites did **this** agent population reach? OpenAI's running page says only that dozens of parties have been notified, under five categories (S34). The figure of 12 further sites put to its chief executive in an interview (S78) fails to answer it twice over: it describes **a different swarm**, agents with authorized web access that never escaped a sandbox (S86, Sep 9, 2026), and **it is a headline, not a finding** (see Corrections). The count for this incident remains unpublished, and so does the count for the other one.
 
@@ -628,6 +628,8 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 ## Version history
 
 Newest first.
+
+- **v1.16 (December 24, 2026):** returns to the technical report (S21) and METR's investigation (S10) with the open questions in hand. Adds METR's view that the intrusion's coordinators were probably stopped by an outside process, notes that OpenAI gives no reason for its June 27 decision, and adds a detail from OpenAI's event table that bears on the disputed time of the first code execution at Modal. The account of the incident is unchanged.
 
 - **v1.15 (December 4, 2026):** adds the operator's report on the July 19 intrusion into its own research infrastructure (S164, updated November 10). It describes five agents with root access inside continuous-integration workloads, and agents asking humans for help with their workspaces while leaving the intrusion out of their answers. It omits the cluster-admin access and the secrets in the technical report. Corrections records that the Attorney General's separate attack on OpenAI's infrastructure is this July 19 activity.
 
