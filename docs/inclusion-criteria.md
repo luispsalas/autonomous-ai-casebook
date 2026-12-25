@@ -24,6 +24,21 @@ An incident qualifies when all four hold:
 
 Deliberate misuse is included, and so are accidents. An incident is in scope whether the people running the AI meant it to happen or not, and whatever kind of organization they are: a frontier lab, a government, a company deploying an agent, or an attacker.
 
+### When people direct the AI
+
+People can point an AI system at a target and mean the harm it does. Such a case is in scope when **the AI itself chose and carried out the steps that caused the harm, and no person picked or approved them.** People may have set the goal, named the target and built the tools. The entry needs a first-hand source that says this about the harmful steps in particular. An AI that did most of the work in a campaign does not settle it, because the steps that mattered may still have been a person's.
+
+| Who chose the harmful steps | Result |
+|---|---|
+| A person carried them out, with advice or code from an AI | Out of scope: AI as a tool |
+| The AI carried them out, and a person picked or approved the key ones | Adjacent |
+| The AI chose them and carried them out toward a goal a person set | Meets the test |
+| First-hand sources disagree about which of these happened | [Disputed](#tiers) |
+
+**Meeting the test is not enough for an entry of its own.** A human-directed case gets one when it is a single identifiable incident and shows something the existing entries do not. This is a choice about coverage. Attacks of this kind are being reported quickly: one security firm counted [40 operations](https://www.recordedfuture.com/blog/ai-cybercrime-autonomous-attacks) at the top two levels of its own five-level autonomy scale by December 1, 2026. Threat-intelligence firms already track them, so the absence of a case here says nothing about whether it happened or how serious it was.
+
+**How these entries are marked.** The [README](../README.md#current-entries) adds *human-directed* beside the title when the first-hand sources agree that people directed the AI, even if they disagree about how much it decided. Today that is I3 alone. I7 is not marked, because its sources disagree about whether AI agents were involved at all, and none of them says who, if anyone, directed the campaign.
+
 ### What the test leaves out, and why
 
 **A person using AI as a tool.** If a human writes phishing emails with an AI model, or uses one to help plan an intrusion they carry out themselves, the model produced output but a human took every consequential action. Without this line the casebook would take on the whole of AI-assisted crime, which is vast and far better covered by the threat-intelligence industry.
@@ -39,7 +54,7 @@ In October 2026 three US agencies published a definition of a [control incident]
 | Case | This casebook | Control incident |
 |---|---|---|
 | An agent leaves its assigned scope and compromises a real system | Included | Yes |
-| People direct an agent to attack, and it works with real autonomy | Included, since intent doesn't decide | No: the action was instructed |
+| People direct an agent to attack, and the agent chooses the harmful steps itself | [Meets the test](#when-people-direct-the-ai), since intent doesn't decide | No: the action was instructed |
 | A prompt injection or a planted backdoor makes an agent act | Included | No, where that is the primary cause: the guidance counts these as instructed actions |
 | An agent exceeds its scope, with no security-relevant consequence | Not included | Yes, if the actions are significant: no outside party needs to be affected |
 | Nothing went wrong, but it foreseeably could have | Adjacent at most | No: a near-miss, which the guidance defines separately and asks organizations to report |
@@ -126,6 +141,10 @@ Judge on what actually happened, not on which component was involved. A compromi
 | A Claude model pulls public election data from a Georgia state dashboard | Yes | Adjacent: the data was public, and the state says no barrier was bypassed. Described in [I17](../entries/i17-anthropic-university-server.md) |
 | A person drafts phishing emails with an AI model | No: tool use | Out of scope |
 | A human-directed intrusion that used AI only for reconnaissance | No: a human directed and carried it out | Out of scope |
+| One operator uses Claude Code against at least nine Mexican government organizations ([Gambit Security](https://gambit.security/ai-assisted-breach-of-mexicos-government-infrastructure), December 2025 to February 2026) | Not enough: the AI ran about 75 percent of the remote commands, but a person directed it through conversation and approved key attacks | Adjacent. The firm calls it a "hybrid, human-directed operation". Some of the organizations [say they were not breached or found no sign of it](https://www.insurancejournal.com/news/international/2026/02/27/859786.htm) |
+| An attacker sets a DeepSeek agent to find and exploit targets ([Unit 42](https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/), 2026) | Not for the harm: the agent chose its targets and methods, but its own attacks failed. The confirmed damage came from the attacker's manual work | Adjacent |
+| A group that Anthropic describes as state-sponsored uses Claude Code against about 30 organizations ([Anthropic](https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf), 2025) | Not enough: the AI did an estimated 80 to 90 percent of the tactical work, but people approved the move to exploitation and the use of stolen credentials | Adjacent |
+| An AI agent reportedly breaks into an application and changes personal data, in a breach notified to Spain's regulator ([AEPD](https://www.aepd.es/prensa-y-comunicacion/blog/primera-notiviacion-brecha-datos-personales-causada-por-ataque-ejecutado-mediante-agente-ia), September 2026) | Possibly: the regulator says the agent searched for flaws on its own once inside, and that the information is the victim's and still to be analyzed | Adjacent for now, to be looked at again if the regulator publishes its analysis |
 | Prompt injection makes a customer-service agent send out private data | Yes: the agent performed the exfiltration | In scope, if sourced |
 | An AI coding assistant deletes a company's production data | Yes | In scope, if sourced |
 | Model weights stolen from a lab | No: the AI is the target, not the actor | Out of scope |

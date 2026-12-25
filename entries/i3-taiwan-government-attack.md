@@ -2,7 +2,7 @@
 
 *Over four days in July 2026, a multi-agent framework built on off-the-shelf models compromised Taiwanese government systems. The two first-hand accounts of it disagree about the thing this casebook exists to decide: whether the AI was running the attack or assisting the people who were.*
 
-**Tier:** Disputed · **Version:** v0.2 · **Last revised:** September 26, 2026
+**Tier:** Disputed · **Version:** v0.3 · **Last revised:** December 25, 2026
 
 No name for this has been published, so the handle is this casebook's. **This entry uses *attack*, which the rest of the casebook avoids** ([Terminology](../docs/terminology.md) reserves the word for a claim about malice): here both accounts describe a deliberate compromise of another state's systems by someone who meant to do it, so the word is accurate rather than inherited.
 
@@ -162,7 +162,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Sociopolitical and economic context
 
-This entry is where the casebook's inclusion test does its most visible work. Every other incident here is an accident inside an organization that then disclosed it. This one is a deliberate attack by an unnamed party on a government, and it is included on exactly the same test, because **the criteria turn on autonomy and deliberately ignore intent**.
+This entry is where the casebook's inclusion test does its most visible work. It is the only one here that both first-hand accounts describe as a deliberate attack by people, and it is included because **the criteria turn on autonomy and deliberately ignore intent**. For a case that people directed, the test asks whether [the AI itself chose the steps that caused the harm](../docs/inclusion-criteria.md#when-people-direct-the-ai). The two accounts part on that question: the discoverer says the framework adapted between waves without human intervention, and the government says hackers operated it with agents assisting. That is why the tier is Disputed.
 
 It is also the case that shows what the disagreement costs. Whether this was a near-autonomous attack or a fast, well-tooled human operation changes what a defender should prepare for, what a regulator should require, and whether the models' developers bear any responsibility. Two first-hand accounts, six weeks after the event, do not agree, and the reporting that reached most readers resolved the question by dropping the hedges.
 
@@ -210,6 +210,8 @@ All dates 2026.
 ## Version history
 
 Newest first.
+
+- **v0.3 (December 25, 2026):** states which part of the inclusion test the two accounts disagree about, now that the criteria say when a human-directed case is in scope. Corrects a sentence that called every other incident here an accident that its organization disclosed, which is not true of I2, I7 or I12. The tier is unchanged.
 
 - **v0.2 (September 26, 2026):** moves the question of intent to **Reported intent**, under Who was involved, and limits it to what the sources explicitly state, each attributed. The casebook's own layer-by-layer assessment, and its verdict in Key takeaways, are withdrawn: intent is hard to establish, and the casebook reports what others have said about it rather than judging it.
 

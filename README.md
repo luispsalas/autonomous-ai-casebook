@@ -23,7 +23,7 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 |---|---|---|---|
 | [I1 · The OpenAI–Hugging Face Incident](entries/i1-openai-agents-hugging-face-intrusion.md) | Apr – Jul 2026 · ~3 months | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I2 · The OpenAI Agents' Wiki Board](entries/i2-openai-agents-wiki-board.md) | May – Jul 2026 · ~7 weeks | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
-| [I3 · The Taiwan Government Attack](entries/i3-taiwan-government-attack.md) — *draft* | Jul 2026 · 4 days | [Disputed](docs/inclusion-criteria.md#tiers) | Sep 26, 2026 |
+| [I3 · The Taiwan Government Attack](entries/i3-taiwan-government-attack.md) — *draft, human-directed* | Jul 2026 · 4 days | [Disputed](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I4 · The Anthropic Capture-the-Flag Breakouts](entries/i4-anthropic-evaluation-breakouts.md) | Apr – Jul 2026 · 6 runs, hours each | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I5 · The Eight Attempts to Stop](entries/i5-anthropic-january-breakout.md) | Jan 2026 · a single run | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I6 · The AI Security Institute's Cyber Range](entries/i6-uk-aisi-cyber-range.md) — *draft* | Jul 2026 · 4 days, 122 runs | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
@@ -39,7 +39,7 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 | [I16 · The Chip-Design Host Intrusion](entries/i16-openai-chip-design-host.md) — *draft* | March 2026 · 1 day | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
 | [I17 · The University Server Intrusion](entries/i17-anthropic-university-server.md) — *draft* | Undated · reported Oct 9, 2026, one evaluation | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
 
-*Entries are added as they are finished, and each shows when it was last revised.* **Active** is the period the record establishes, from the earliest known action to the point the activity stopped, whether by intervention, by exhausting a budget, or by the run simply ending. It is **not** when anyone noticed: most of these were found long afterwards, and several were found by someone other than the operator. Where the activity was not continuous the cell says so, because a span of months made of a few runs of hours is a different thing from months of running agents. Each entry's timeline gives the exact dates.
+*Entries are added as they are finished, and each shows when it was last revised.* **Active** is the period the record establishes, from the earliest known action to the point the activity stopped, whether by intervention, by exhausting a budget, or by the run simply ending. It is **not** when anyone noticed: most of these were found long afterwards, and several were found by someone other than the operator. Where the activity was not continuous the cell says so, because a span of months made of a few runs of hours is a different thing from months of running agents. Each entry's timeline gives the exact dates. ***Human-directed*** marks a case where the first-hand sources agree that people directed the AI. [How those cases are chosen →](docs/inclusion-criteria.md#when-people-direct-the-ai)
 
 ## Why this exists
 
