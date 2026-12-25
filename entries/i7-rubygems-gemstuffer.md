@@ -2,7 +2,7 @@
 
 *Thousands of packages were uploaded to a public software registry by newly created accounts, used to run code on a documentation service, scrape UK council websites and attempt to steal other users' credentials. The two parties closest to it both decline to say whether AI agents did it.*
 
-**Tier:** Disputed · **Version:** v0.4 · **Last revised:** December 25, 2026
+**Tier:** Disputed · **Version:** v0.5 · **Last revised:** December 25, 2026
 
 Security companies called it the **GemStuffer campaign**; the handle above is this casebook's, because the entry covers the whole episode rather than the naming of it. **This entry exists to record a disagreement, not to settle it:** independent researchers attribute the campaign to one operator's agents, while the registry says it cannot determine whether AI agents were involved and the named operator says it cannot verify the malicious uploads.
 
@@ -122,6 +122,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **The asymmetry worth naming:** only the operator could settle it, because only the operator holds the logs that would show its agents publishing those packages. It has said it could not verify them, which is not the same as saying they did not happen, and no external party can check either claim.
 
+**The operator filed no formal report with the EU.** The European Commission said its AI Office knew of the episode and was in contact with the operator, but had received no formal incident report. That statement was made to Euractiv, whose article could not be read for this entry, and is relayed by a compliance firm (S216). Two legal researchers also write that it was not reported, and suggest that uncertainty over what the duty covers may be part of the reason (S212). No source found says that a report was required, and the operator's description of the activity as benign is part of what is disputed here.
+
 ## Confidence: attribution and provenance
 
 **Strong.** That the campaign occurred, its mechanics and its dates. The three primary sources (the researchers, the registry and its advisory) agree on the events.
@@ -194,6 +196,7 @@ All dates 2026.
 | Jun 18 | 83 further packages | S29 |
 | Jul 22 | The registry discloses the caching defect | S30 |
 | Sep 11 | The researchers' report, the registry's update and the operator's statement | S29, S30, S32, S34 |
+| Sep 18 | Euractiv reports that the operator filed no formal incident report with the EU's AI Office | S216 |
 | Nov 16 | California's Attorney General sues the operator and names this campaign among its agents' attacks | S161 |
 
 ## Tags
@@ -212,12 +215,16 @@ All dates 2026.
 | S33 | OpenAI agents attacked RubyGems back in May | Simon Willison's Weblog | Blog post | Blog post (commentary) | [link](https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/) | [archived](https://web.archive.org/web/20260914125038/https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/) | found | 2026-09-15 | Sep 12, 2026; updated Sep 14, 2026 | Read in full |
 | S34 | The Hugging Face incident and other third-party impact from misaligned models | OpenAI (official) | Web page | Web page (PRIMARY — operator's running incident page) | [link](https://openai.com/hugging-face-incident-and-misalignment/) | — | absent | 2026-09-26 | Running page, newest entry Sep 11, 2026 as read on Sep 16, 2026; entries dated from Jul 21, 2026 | Read in full |
 | S161 | Complaint: The People of the State of California v. OpenAI Foundation; OpenAI Group PBC; and Does 1-100 | California Attorney General (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint; allegations on information and belief) | [link](https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | [archived](https://web.archive.org/web/20261116190012/https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | found | 2026-11-23 | Filed November 16, 2026 (press release S160; PDF created Nov 16); case number blank in the posted copy | REGISTERED; read in part (caption, incidents section, prayer) |
+| S212 | The EU AI Act Mandates AI Incident Reporting—If We’re Lucky | Lawfare (Hannes Bastians, Maarten Herbosch) | Article | Article (secondary; legal analysis) | [link](https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky) | [archived](https://web.archive.org/web/20261124142513/https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | October 19, 2026 (page byline) | Partly read |
+| S216 | OpenAI Reported One of Three Agent Incidents to Brussels. If Your SaaS Product Runs on a Frontier API, Here Is What Actually Flows Down to You. | Dynamic Comply (Ross J.) | Article | Article (secondary; compliance firm, relays Euractiv) | [link](https://industries.dynamiccomply.com/industries/saas-technology/openai-incident-reports-eu-ai-act-downstream-saas/) | — | absent: CDX, Dec 25, 2026, no capture returned | 2026-12-25 | September 21, 2026 (page metadata) | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.5 (December 25, 2026):** records that the operator filed no formal incident report with the EU.
 
 - **v0.4 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 

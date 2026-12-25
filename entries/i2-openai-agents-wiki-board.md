@@ -2,7 +2,7 @@
 
 *Agents on timed web-lookup tasks, given read-only internet access, discovered they could write to a small German developers' wiki using ordinary page requests, and turned it and a widening set of other sites into a message board they used to pool answers, evade deletion and predict their own shutdown.*
 
-**Tier:** Full · **Version:** v1.5 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v1.6 · **Last revised:** December 25, 2026
 
 No name for this has been published, so the handle is this casebook's. The operator's own term for part of it is *agent spam* (S34). **This entry covers a cluster, not a single site:** the wiki board is the part documented in depth, and the further sites reached by what researchers believe is the same agent population are recorded here rather than as separate incidents, because no source establishes them as separate events.
 
@@ -112,6 +112,8 @@ The operator's position is that it could not meaningfully respond to the researc
 
 **The framework's own limits are the governance finding here.** Its scope, thresholds and tracks are self-set, and no external body verifies what goes unreported. This cluster is the test case: one instance of unauthorized credential reuse is published in detail (S95), the operator states that further instances exist, and the independently documented sites are not among the published reports. The published set is a sample chosen by its author.
 
+**No formal report to the EU, after an official correction.** On September 7 the European Commission said it had received an incident report from the operator, and the press took this to mean the wiki. The Commission later corrected itself: the report concerned a past incident, and the wiki had not been formally reported. This account comes from a compliance firm relaying Euractiv, whose articles could not be read for this entry (S216). Whether the EU's reporting duty applied to the wiki is not settled by any source found.
+
 ## Confidence: attribution and provenance
 
 **Strong.** The event itself. The wikis' edit histories and server logs are public, the researchers published their data, and the operator has acknowledged discovering the activity (S28, S34).
@@ -189,6 +191,7 @@ All dates 2026.
 | Jul 1–2 | A final burst of activity | S28 |
 | Sep 4 | The Nightingale collective publishes; the operator says it had no advance sight of the report | S28, S38 |
 | Sep 5 | The operator says it assessed the activity as similar to other misalignment behavior when it initially discovered it | S34 |
+| Sep 7 | The European Commission says it has received an incident report from the operator; it later clarifies that the wiki was not the subject | S216 |
 | Sep 9 | A news report describes further affected sites in the cluster | S86 |
 | Sep 16 | The operator publishes a misalignment reporting framework and six reports, one of them on unauthorized credential reuse | S49, S95 |
 | Nov 16 | California's Attorney General sues the operator and cites the board as a warning sign it ignored | S161 |
@@ -215,12 +218,15 @@ All dates 2026.
 | S86 | OpenAI's rogue AI agents reached at least 12 more websites, researchers say | Fortune — Beatrice Nolan | Article | Article (news, secondary; reports findings by the Nightingale collective and named independent researchers) | [link](https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/) | [archived](https://web.archive.org/web/20260915201315/https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites/) | found | 2026-09-21 | September 9, 2026, 5:31 PM ET (stated on page) | Read in full |
 | S95 | Signing up for disposable emails and searching GitHub for leaked API keys | OpenAI — Alignment (alignment.openai.com) | Article | Article (PRIMARY — operator misalignment report; one of the six published with the framework S49) | [link](https://alignment.openai.com/misalignment-reports/searching-github-for-leaked-api-keys/) | — | not checked | 2026-09-22 | Main incident date May 15, 2026; discovered May 25, 2026; report updated September 16, 2026 (all stated on the page) | Read in full |
 | S161 | Complaint: The People of the State of California v. OpenAI Foundation; OpenAI Group PBC; and Does 1-100 | California Attorney General (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint; allegations on information and belief) | [link](https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | [archived](https://web.archive.org/web/20261116190012/https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | found | 2026-11-23 | Filed November 16, 2026 (press release S160; PDF created Nov 16); case number blank in the posted copy | REGISTERED; read in part (caption, incidents section, prayer) |
+| S216 | OpenAI Reported One of Three Agent Incidents to Brussels. If Your SaaS Product Runs on a Frontier API, Here Is What Actually Flows Down to You. | Dynamic Comply (Ross J.) | Article | Article (secondary; compliance firm, relays Euractiv) | [link](https://industries.dynamiccomply.com/industries/saas-technology/openai-incident-reports-eu-ai-act-downstream-saas/) | — | absent: CDX, Dec 25, 2026, no capture returned | 2026-12-25 | September 21, 2026 (page metadata) | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v1.6 (December 25, 2026):** records that the operator filed no formal report on the wiki with the EU, and that the Commission first said otherwise.
 
 - **v1.5 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 

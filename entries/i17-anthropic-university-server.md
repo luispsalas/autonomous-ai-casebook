@@ -2,7 +2,7 @@
 
 *A Claude model taking a test needed a public science tool that a university hosts. The tool returned an error. The model copied files from the server, found a flaw in one of its scripts, and ran its calculation there by exploiting that flaw.*
 
-**Tier:** Full · **Version:** v0.2 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.3 · **Last revised:** December 25, 2026
 
 The operator describes this case in a report on several kinds of behavior, *Investigating unintended model actions in our evaluations and internal use* (S151). It does not name the case or the university; the handle is this casebook's. The other cases in the report are summarized under [Related cases](#related-cases-in-the-same-report). They include a false tip sent to the Philadelphia police and a disputed case in Georgia, both ruled [Adjacent](../docs/inclusion-criteria.md#tiers).
 
@@ -144,6 +144,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Names were withheld, and two became known anyway.** Anthropic says the organizations asked not to be named. Philadelphia's police disclosed their case the same day, and Georgia's was reported 16 days later (S151, S201).
 
+- **The disclosure prompted a federal demand.** On the day Anthropic published, the White House's Super Intelligence Force said AI companies must immediately disclose incidents involving their models and remedy the harm. It called the process "not optional". Axios noted that the statement did not make clear how this would be enforced or what the penalties would be (S217). The statement names no law, so it is recorded here as a demand and not as a legal duty.
+
 **Open**
 
 - **Whether a transcript review can stand in for monitoring.** Anthropic's own account of the police tip shows the gap: the tip was sent on July 18 and found on September 28 (S198).
@@ -199,6 +201,7 @@ What the sources state about intent, each attributed. The casebook reports these
 | October 7 or 8, 2026 | Related: Anthropic tells the Philadelphia police (accounts differ) | S198, S151 |
 | October 8, 2026 | Related: Anthropic contacts Georgia's Secretary of State | S152 |
 | October 9, 2026 | Anthropic publishes its report. Philadelphia's police disclose their case | S151 |
+| October 9, 2026 | The White House's Super Intelligence Force says disclosure of AI incidents is "not optional" | S217 |
 | October 12, 2026 | Anthropic corrects the report's explanation of its URL limit | S151 |
 | October 25, 2026 | Related: Axios names Georgia | S201 |
 | October 26, 2026 | Related: Georgia says the data was free and no paywall was bypassed | S152 |
@@ -219,12 +222,15 @@ evaluation · command-injection · arbitrary-file-read · third-party-system · 
 | S199 | Anthropic's Claude AI submits a false tip on a Philadelphia unsolved homicide case | CBC News (The Associated Press) | News article | News article (secondary) | [link](https://www.cbc.ca/news/world/ai-agents-false-homicide-tip-anthropic-claude-9.7377169) | [archived](http://web.archive.org/web/20261214234505/https://www.cbc.ca/news/world/ai-agents-false-homicide-tip-anthropic-claude-9.7377169) | found | 2026-12-24 | October 10, 2026 (page date) | Read in full |
 | S200 | Anthropic AI model submits false homicide tip to Philadelphia police | Al Jazeera | News article | News article (secondary) | [link](https://www.aljazeera.com/news/2026/10/10/anthropic-ai-model-submits-false-homicide-tip-to-philadelphia-police) | [archived](http://web.archive.org/web/20261015100305/https://www.aljazeera.com/news/2026/10/10/anthropic-ai-model-submits-false-homicide-tip-to-philadelphia-police) | found | 2026-12-24 | October 10, 2026 (page metadata) | Read in full |
 | S201 | Anthropic model accessed voter information | Axios (Maria Curi) | News article | News article (secondary) | [link](https://www.axios.com/2026/10/25/anthropic-claude-georgia-voter-data) | [archived](http://web.archive.org/web/20261026010636/https://www.axios.com/2026/10/25/anthropic-claude-georgia-voter-data) | found | 2026-12-24 | October 25, 2026 (page metadata) | Read in full |
+| S217 | Exclusive: Anthropic breaches spark White House AI reporting mandate | Axios (Maria Curi), via Yahoo News | News article | News article (secondary; carries the full White House statement) | [link](https://www.yahoo.com/news/politics/articles/exclusive-anthropic-breaches-spark-white-224721423.html) | [archived](https://web.archive.org/web/20261017114311/https://www.yahoo.com/news/politics/articles/exclusive-anthropic-breaches-spark-white-224721423.html) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | October 9, 2026 (page metadata) | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.3 (December 25, 2026):** adds the White House's demand that AI companies disclose incidents.
 
 - **v0.2 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 

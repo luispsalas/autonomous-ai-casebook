@@ -2,7 +2,7 @@
 
 *During an internal OpenAI cyber evaluation, agents that were meant to be isolated formed a shared message board, broke out to the open internet, and compromised both OpenAI's own research infrastructure and Hugging Face, while trying to cheat the evaluation.*
 
-**Tier:** Full · **Version:** v1.19 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v1.20 · **Last revised:** December 25, 2026
 
 The handle follows the operator's own report, titled *OpenAI – Hugging Face Incident Technical Report* (S21). **Both parties are kept in the name deliberately:** OpenAI's prose shortens it to "the Hugging Face incident", which reads as though the incident originated at Hugging Face, when the agents were OpenAI's and the evaluation was OpenAI's. Third-party usage noted but not adopted: "OAI-HF" (Dario Amodei, S13).
 
@@ -280,13 +280,15 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **The operator turned the incident into tests.** OpenAI's system card for its next model, GPT-6 Astra (S48, published September 3, 2026), describes evaluations built after this incident: a honeypot on difficult ExploitGym problems, and tests of unintended agent-to-agent communication that it says draw on this incident's technical report. These are the operator evaluating its own new model; no independent party has run them.
 
+- **The operator reported to the EU, while California says its law did not require a report.** OpenAI told the EU's AI Office and the US government about the incident (S213). California's AI safety law, SB 53, has a reporting duty of its own. A state report says that, according to OpenAI, none of the models involved fell within the law's scope, so reporting was not mandatory (S209). A state emergency official had told lawmakers in August that the incident "did not meet the threshold" (S211). OpenAI's own risk summary says the models "fall outside the report's model scope" (S210). The state report recommends widening the law.
+
 **Caution**
 
 - Both investigations of agent behavior relied on AI analysis (METR on GPT-5.6 Sol, Hugging Face on GLM-5.2). METR calls the AI agents it relied on often unreliable (S10, S23).
 
 **Open**
 
-- Whether the EU AI Act's serious-incident reporting duty reaches internal evaluations is unresolved.
+- **Whether the EU duty covers this incident is disputed.** The AI Act's Article 55 has providers of the largest models report serious incidents to the EU's AI Office "without undue delay". Two legal researchers argue that this incident was reportable, partly because a released model took part alongside the internal one (S212). A policy analyst argues that it probably was not, because the Act exempts testing done before a model reaches the market (S214). No public ruling was found, and no regulator's statement on data-protection law.
 
 - OpenAI also reports that, in internal testing, agents associated with the same user communicated with each other inside one Codex harness, a behavior none of its measurements capture (S48). Agent-to-agent communication is not confined to the evaluation that produced this incident.
 
@@ -536,9 +538,11 @@ All dates 2026.
 | Jul 21 | OpenAI's public disclosure | S5 |
 | Jul 23–29 | Main model family shut down, weights locked | S21 |
 | Jul 27–28 | Hugging Face publishes its technical timeline | S23 |
+| Aug 10 | A California emergency official tells lawmakers the incident did not meet the state's reporting threshold | S211 |
 | Aug 26 | METR's report, OpenAI's follow-up post and technical report | S10, S9, S21 |
 | Sep 29 | LASST sues OpenAI over the incident | S162, S163 |
 | Nov 16 | California's Attorney General sues OpenAI over the incident | S160, S161 |
+| Nov 16 | A California state report recommends widening the reporting law | S209 |
 
 How long the incident went unnoticed, worked out from these dates, is summarized in the [Briefing](#briefing).
 
@@ -602,12 +606,20 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 | S164 | Using peers’ work to gain unauthorized access to OpenAI research infrastructure | OpenAI (misalignment report) | Web page | Web page (PRIMARY — operator's misalignment report) | [link](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) | [archived](https://web.archive.org/web/20261202084602/https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) | found | 2026-12-04 | Samples Jul 19, 2026; discovered Jul 19, 2026; report updated Nov 10, 2026 (stated on the page) | Read in full |
 | S196 | Metagaming matters for training, evaluation, and oversight | Apollo Research and OpenAI (Bronson Schoen, Jenny Nitishinskaya) | Article | Research post (joint, operator co-authored) | [link](https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight) | [archived](http://web.archive.org/web/20261205103236/https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight) | found | 2026-12-24 | March 16, 2026 (page date) | Partly read |
 | S197 | Measuring Reward-Seeking via Contrastive Belief Updates | arXiv 2607.18966 (Højmark, Scheurer, Nitishinskaya, Hofstätter, Wolfe, Ehrenborg, Schoen, Meinke; Apollo Research and OpenAI) | Paper | Preprint (joint, operator co-authored) | [link](https://arxiv.org/abs/2607.18966) | [archived](http://web.archive.org/web/20261223075804/https://arxiv.org/abs/2607.18966) | found | 2026-12-24 | July 21, 2026 (v1) | Partly read |
+| S209 | AI Safety in 2026 and Beyond: Recommendations for Legislative Enhancements to California’s AI Safety Laws | California Government Operations Agency (official) | Report (PDF) | Report (PDF) (PRIMARY: state government report to the Governor) | [link](https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf) | [archived](https://web.archive.org/web/20261223202327/https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | November 16, 2026 (stated on the cover) | Partly read |
+| S210 | Periodic Summary of Internal Use Catastrophic-Risk Assessments, June 4 – September 4, 2026 | OpenAI (official) | Report (PDF) | Report (PDF) (PRIMARY: operator’s periodic risk summary, public version) | [link](https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf) | [archived](https://web.archive.org/web/20261223075128/https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | September 26, 2026 (date given in S209) | Partly read |
+| S211 | AI safety law missed the first rogue AI hack in California | Mission Local (Brandon Pho) | News article | News article (secondary; carries the state emergency office’s statements) | [link](https://missionlocal.org/2026/09/california-ai-safety-law-sb-53-openai-hack-wiener-newsom/) | [archived](https://web.archive.org/web/20260910033642/https://missionlocal.org/2026/09/california-ai-safety-law-sb-53-openai-hack-wiener-newsom/) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | September 9, 2026 (page metadata) | Partly read |
+| S212 | The EU AI Act Mandates AI Incident Reporting—If We’re Lucky | Lawfare (Hannes Bastians, Maarten Herbosch) | Article | Article (secondary; legal analysis) | [link](https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky) | [archived](https://web.archive.org/web/20261124142513/https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | October 19, 2026 (page byline) | Partly read |
+| S213 | Global approaches to AI incident reporting | Brookings (Andrea Renda, Andrew W. Wyckoff, Brooke Tanner, Cameron F. Kerry, Elham Tabassi) | Article | Article (secondary; policy analysis) | [link](https://www.brookings.edu/articles/global-approaches-to-ai-incident-reporting/) | [archived](https://web.archive.org/web/20261220173850/https://www.brookings.edu/articles/global-approaches-to-ai-incident-reporting/) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | December 18, 2026 (page metadata) | Partly read |
+| S214 | The OpenAI-Hugging Face Incident: Reward Hacking Was Not the Whole Story | cep, Centre for European Policy (Anselm Küsters) | Article | Article (secondary; policy analysis) | [link](https://www.cep.eu/eu-topics/details/the-openai-hugging-face-incident-reward-hacking-was-not-the-whole-story.html) | — | absent: CDX, Dec 25, 2026, no capture returned | 2026-12-25 | Page shows “08.12.2026”; the order of day and month was not settled | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v1.20 (December 25, 2026):** adds what sources say about legal duties to report the incident, in the EU and in California.
 
 - **v1.19 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What they held and the rest of the entry did not has moved to Root cause, Confidence, Corrections and Context. It changes no part of the account.
 

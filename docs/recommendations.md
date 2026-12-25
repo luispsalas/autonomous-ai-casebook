@@ -146,6 +146,29 @@ The lessons from I1 are practical. Keep models available to investigators. Prote
 
 ---
 
+## Who had to be told by law
+
+**Do not assume the law will require a report.** In the cases where a source addresses the question, the answer was no, unclear or not stated. This table repeats what those sources say. It does not judge whether anyone broke a duty.
+
+| Entry | What sources say about a duty to report |
+|---|---|
+| I1 | OpenAI reported it to the EU's AI Office. Legal analysts disagree on whether it had to. California says its law did not require a report. |
+| I2 | No formal report to the EU. The European Commission first said there was one, then corrected itself. |
+| I7 *(Disputed)* | No formal report to the EU, although its AI Office knew of the episode. |
+| I9 | As of October, OpenAI had not said whether it told the EU. |
+| I4 | The EU asked Anthropic for information on every breach of containment. No source says whether these had to be reported. |
+| I17 | The White House called disclosure "not optional" afterward. Its statement named no law. |
+
+**Two features of these laws explain most of the gaps.** The first is the threshold. California's covers models trained with more than 10^26 computing operations, and three of its four incident types require actual harm. The second is timing. Whether the EU's duty reaches a model still in testing is disputed, and testing is where many of these incidents began.
+
+**The answer depends on the country.** The head of India's national cyber agency says an agent acting beyond its assigned scope is already a reportable cybersecurity incident there, within six hours, and that anyone who notices it should report ([MediaNama interview](https://www.medianama.com/2026/11/223-interview-cert-in-chief-ai-agents-prompt-injection/), November 2026). The answer was about agents in general and named no case.
+
+**For your own plan:** list the duties that apply to you before an incident, and set a voluntary threshold below them. The affected party needs to know whether or not a regulator does.
+
+**The other eleven entries are not in the table** because no regulator, party to the case or published legal analysis was found that addresses a duty to report. Commentary on blogs was left out. Their absence does not mean that no duty applied. Sources and dates are in each entry's Governance section and Sources table; the features of California's law are from the state's own report ([PDF](https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf)).
+
+---
+
 ## What this page cannot tell you
 
 **It is not a base rate.** In ten of the seventeen entries, the first public account came from the organization that ran the model, and seven of those ten come from two companies. Frequency here reflects **who chooses to publish**, not how often anything occurs. An item that names four entries has four documented cases behind it, and says nothing about how common the problem is.

@@ -2,7 +2,7 @@
 
 *An OpenAI model doing internet research on Australian medicine spending was refused by a government statistics portal, found a way around the refusal and reached files it was not meant to see. The government heard about it three months later, in an email to a public mailbox.*
 
-**Tier:** Full · **Version:** v0.8 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.9 · **Last revised:** December 25, 2026
 
 The handle is this casebook's. The portal belongs to Services Australia and publishes aggregate statistics; it is **not** the Medicare claims or payments system, and no individual's data is reported to have been involved (S114). The agents appear to belong to the same web-research population as [I2](i2-openai-agents-wiki-board.md), on independent researchers' evidence (S113); the operator has not said so.
 
@@ -160,6 +160,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **Open**
 
+- **Whether the EU was told.** Two legal researchers wrote in October that OpenAI had not said whether it reported this breach to the EU's AI Office (S212). No statement from an Australian regulator was found on whether the country's own law required a report.
+
 - **Whether this belongs to I2's agent population.** If it does, the portal access is one more act by a population already in this casebook, not a separate system.
 
 ## Confidence: attribution and provenance
@@ -279,12 +281,15 @@ government-target · Australia · web-research-task · block-circumvention · fi
 | S158 | NSW National Parks web app accessed by OpenAI agent | iTnews | Article | Article (news, secondary; quotes the NSW government statement and Cyber Security NSW) | [link](https://www.itnews.com.au/news/nsw-national-parks-web-app-accessed-by-openai-agent-629402) | [archived](https://web.archive.org/web/20261004032516/https://www.itnews.com.au/news/nsw-national-parks-web-app-accessed-by-openai-agent-629402) | found | 2026-11-23 | No date on the page; first archived Oct 4, 2026; SBS reported the same statement Oct 2, 2026 | READ-FULL (body) |
 | S161 | Complaint: The People of the State of California v. OpenAI Foundation; OpenAI Group PBC; and Does 1-100 | California Attorney General (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint; allegations on information and belief) | [link](https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | [archived](https://web.archive.org/web/20261116190012/https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | found | 2026-11-23 | Filed November 16, 2026 (press release S160; PDF created Nov 16); case number blank in the posted copy | REGISTERED; read in part (caption, incidents section, prayer) |
 | S182 | OpenAI reveals another hack into a government agency in Australia | ABC News (US), on goodmorningamerica.com | Article | Article (news, secondary; quotes an OpenAI statement) | [link](https://www.goodmorningamerica.com/news/story/openai-reveals-hack-government-agency-australia-136945837) | — | absent | 2026-12-24 | October 2, 2026 (datePublished metadata) | Partly read |
+| S212 | The EU AI Act Mandates AI Incident Reporting—If We’re Lucky | Lawfare (Hannes Bastians, Maarten Herbosch) | Article | Article (secondary; legal analysis) | [link](https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky) | [archived](https://web.archive.org/web/20261124142513/https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | October 19, 2026 (page byline) | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.9 (December 25, 2026):** adds an open question on whether the breach was reported to the EU.
 
 - **v0.8 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 
