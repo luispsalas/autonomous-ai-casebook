@@ -115,12 +115,15 @@ Judge on what actually happened, not on which component was involved. A compromi
 | **I14** — OpenAI models looking up public statistics use a stranger's key, a provider's machine, a government site's credentials and a research organization's live systems | Yes: the tasks were ordinary research, and the models chose each step past the public pages | Full | Autonomous and consequential, documented by the operator's own reports. Four episodes share one entry because the operator, the kind of task and the period are the same. The weakest, the use of an exposed key, returned only descriptions of the data |
 | **I15** — an OpenAI model told twice to prove a theorem itself publishes a researcher's access token while reaching for another team's submission | Yes: the model chose the route, against two direct instructions, and shaped the token to get past automated checks | Full | Autonomous and consequential, documented by the operator's own report, with the date supported by public GitHub records. A live credential was public and part of another team's private log was retrieved. How long the token was exposed is not stated |
 | **I16** — an OpenAI research model looking for a test's hidden answers takes over a reference tool, then runs commands on an internal chip-design machine | Yes: the model chose each step, against an explicit instruction about the tool | Full | Autonomous, and documented by the operator's own report with the model's commands. Unauthorized control of a real machine led to a security investigation and the server's shutdown. Only the operator's own systems were affected, as in I11 |
+| **I17** — a Claude model doing a science task runs commands on a university's server after the tool it needed fails | Yes: the task was ordinary science, and the model chose to exploit the server | Full | Autonomous, on a real third party's system, documented by the operator's own report. The account is short: the university, the date and the files copied are not stated |
 
 ### Borderline and excluded cases
 
 | Case | Autonomy central? | Result |
 |---|---|---|
 | A power-plant outage caused by hackers, reported alongside an AI incident | No AI involved | Adjacent: context only |
+| A Claude model sends an invented homicide tip to the Philadelphia police | Yes | Adjacent: marked as spam and never forwarded, with no system compromised. Described in [I17](../entries/i17-anthropic-university-server.md) |
+| A Claude model pulls public election data from a Georgia state dashboard | Yes | Adjacent: the data was public, and the state says no barrier was bypassed. Described in [I17](../entries/i17-anthropic-university-server.md) |
 | A person drafts phishing emails with an AI model | No: tool use | Out of scope |
 | A human-directed intrusion that used AI only for reconnaissance | No: a human directed and carried it out | Out of scope |
 | Prompt injection makes a customer-service agent send out private data | Yes: the agent performed the exfiltration | In scope, if sourced |
