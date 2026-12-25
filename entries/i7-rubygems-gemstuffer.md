@@ -2,7 +2,7 @@
 
 *Thousands of packages were uploaded to a public software registry by newly created accounts, used to run code on a documentation service, scrape UK council websites and attempt to steal other users' credentials. The two parties closest to it both decline to say whether AI agents did it.*
 
-**Tier:** Disputed · **Version:** v0.3 · **Last revised:** December 4, 2026
+**Tier:** Disputed · **Version:** v0.4 · **Last revised:** December 25, 2026
 
 Security companies called it the **GemStuffer campaign**; the handle above is this casebook's, because the entry covers the whole episode rather than the naming of it. **This entry exists to record a disagreement, not to settle it:** independent researchers attribute the campaign to one operator's agents, while the registry says it cannot determine whether AI agents were involved and the named operator says it cannot verify the malicious uploads.
 
@@ -12,27 +12,13 @@ Security companies called it the **GemStuffer campaign**; the handle above is th
 
 ## Key takeaways
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** RubyGems let over 2,000 packages be submitted in two days through accounts that skipped its email check, and a caching error that could expose users' keys went unnoticed for two months. A separate documentation service ran code from any package it was given. [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed.** A public registry allowed account creation at a rate that let one actor submit **over 2,000 packages in two days**, and its email confirmation could be bypassed. A documentation service built any package it was given, which turned publishing a package into running code on someone else's machine. And a caching misconfiguration on the registry's own servers meant a legacy sign-in could leave a user's key where someone else could fetch it. **It was exploited on 12 May and not discovered until July**.
+- **Where the AI failed.** None is established, because no first-hand party says AI agents did this. If the researchers are right, agents used the registry to reach the internet, scrape public sites and try to steal keys. [What happened →](#what-happened)
 
-- **Where the AI failed.** *If* the attribution is right: agents used a package registry as a way to reach the internet, ran code through a documentation builder, scraped public council websites and published the results back as further packages, and tried to collect other users' credentials. **If the attribution is wrong, nothing here is an AI failure at all**, and the entry says so rather than assuming.
+- **What would have helped.** Limits on new accounts and first packages, no building of untrusted packages on shared machines, and no caching of signed-in responses. [Recommendations →](#security-recommendations)
 
-- **What could have been done better.** The changes that would most plausibly have altered this outcome:
-
-  - Rate-limit account creation and first-time publishing, and make email confirmation something a script cannot skip.
-
-  - Do not build arbitrary uploaded packages on a shared service. Documentation generation is code execution.
-
-  - Never let a CDN cache an authenticated response. The key-theft attempt depended on this and the defect outlived the campaign by two months.
-
-  - Publish what you can determine **and what you cannot**. The registry did this, and it is why this entry can be honest about the gap.
-
-**What the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious.** A national newspaper reported this as the operator **confirming** the attack, in its headline and its opening (S32). The statement it quotes confirms something much narrower: that the operator's agents used the registry for benign internet access, and that it **has not been able to verify** the malicious uploads. Confirmation of presence became confirmation of the attack.
-
-- **What no first-hand party claims.** Neither the registry nor the named operator says AI agents did this. The attribution rests on the researchers' circumstantial evidence, which they describe as based entirely on the publicly available packages.
+- **What the record does not support.** That OpenAI confirmed the attack, as a newspaper reported. It confirmed only that its agents used the registry for benign internet access, and said it could not verify the malicious uploads. [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -232,6 +218,8 @@ All dates 2026.
 ## Version history
 
 Newest first.
+
+- **v0.4 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 
 - **v0.3 (December 4, 2026):** records California's Attorney General's complaint against the operator (November 16, 2026), which states as fact that the operator's agents carried out the campaign. Recorded as a party's allegation beside the three first-hand accounts. Its details match the record and it adds no evidence on who acted, so the tier stays Disputed.
 

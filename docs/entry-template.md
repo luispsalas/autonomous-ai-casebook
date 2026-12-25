@@ -17,29 +17,15 @@ long bullets for reading, and the pre-push check flags adjacent items.
 
 ## Key takeaways
 
-<!-- Required. Six items, each summarizing something the entry establishes below. Write "Nothing recorded" where nothing qualifies. For the two "failed" items, make clear which standard was not met: see Failure in docs/terminology.md. -->
+<!-- Required. Four items, one or two sentences each, about 150 words in all. Each summarizes something the entry establishes below and links to it. Write "Nothing recorded" where nothing qualifies. For the two "failed" items, make clear which standard was not met: see Failure in docs/terminology.md. -->
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** <what fell short, of which standard> [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed:**
+- **Where the AI failed.** <what fell short, of which standard> [What happened →](#what-happened)
 
-- **Where the AI failed:**
+- **What would have helped.** <two or three changes specific to this incident> [Recommendations →](#security-recommendations)
 
-- **What could have been done better:** <3–5 bullets, one change each, each able to stand alone>
-
-  - 
-
-  - 
-
-*These are the changes that would most plausibly have altered this incident. The generalized controls, addressed to whoever owns each exposure, are in [Security recommendations](#security-recommendations).*
-
-**What has been said that the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious:**
-
-- **Corporate discourse not supported by the facts:**
-
-- **Political discourse not supported by the facts:**
+- **What the record does not support.** <the claim that most needs correcting, and what the record shows> [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -85,7 +71,7 @@ long bullets for reading, and the pre-push check flags adjacent items.
 
 <!-- Required. Only what sources explicitly state about intent, primaries first, each attributed
      ("Operator (S#): ..."). Quote verbatim, in the source's language. No assessment or verdict of the casebook's own.
-     If no cited source addresses intent, say so in one line. Add a Key takeaways bullet ONLY if a source
+     If no cited source addresses intent, say so in one line. Mention intent in Key takeaways ONLY if a source
      explicitly reports malicious intent. -->
 
 - **<Party> (S#):**

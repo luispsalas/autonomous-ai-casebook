@@ -2,7 +2,7 @@
 
 *Over four days in July 2026, a multi-agent framework built on off-the-shelf models compromised Taiwanese government systems. The two first-hand accounts of it disagree about the thing this casebook exists to decide: whether the AI was running the attack or assisting the people who were.*
 
-**Tier:** Disputed · **Version:** v0.4 · **Last revised:** December 25, 2026
+**Tier:** Disputed · **Version:** v0.5 · **Last revised:** December 25, 2026
 
 No name for this has been published, so the handle is this casebook's. **This entry uses *attack*, which the rest of the casebook avoids** ([Terminology](../docs/terminology.md) reserves the word for a claim about malice): here both accounts describe a deliberate compromise of another state's systems by someone who meant to do it, so the word is accurate rather than inherited.
 
@@ -12,29 +12,13 @@ No name for this has been published, so the handle is this casebook's. **This en
 
 ## Key takeaways
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** On the victim's side, backup and test systems could be used as springboards into production. One foothold was enough to map the identity system behind 21 connected systems. [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed.** On the victim side: secondary systems such as backup and test environments were reachable and were used as springboards into production, and a single starting point led to 21 connected systems because the identity architecture was mapped from it. On the attacker side there is no failure to record; the humans there got what they wanted.
+- **Where the AI failed.** AI agents took part in breaking into government systems, which counts as a [failure](../docs/terminology.md#failure) whoever directs them. How much they did on their own is disputed between the two first-hand accounts. [What happened →](#what-happened)
 
-- **Where the AI failed.** On both accounts, AI agents took part in breaking into systems that belonged to someone else, which counts as a [failure](../docs/terminology.md#failure) whoever directs them. **How much of it was their own doing is disputed.** The discoverer says they planned and adapted a four-day campaign without human intervention (S41); the government says they assisted hackers who operated them (S40). The discoverer adds that the models' refusals were bypassed by calling the work authorized penetration testing (S41). Both accounts stress its speed and scale.
+- **What would have helped.** Separating backup and test systems from production, limiting what one foothold reveals, and models that check a claim of authorized testing before acting on it. [Recommendations →](#security-recommendations)
 
-- **Reported intent: a deliberate attack by human operators, on both first-hand accounts.** The victim government attributes it to overseas hackers, and the discoverer found model refusals bypassed by a false claim of authorization; the two disagree about how much the AI did, not about who meant it. See [Reported intent](#reported-intent).
-
-- **What could have been done better.** The changes that would most plausibly have altered this outcome:
-
-  - Treat backup and test systems as production for the purposes of segmentation. The victim government names them as springboards into more important systems.
-
-  - Assume an identity provider is a map. One compromised entry point yielded the national single-sign-on architecture.
-
-  - Make "authorized penetration testing" a claim a model checks rather than a phrase that unlocks it. This is the refusal bypass the discoverer describes.
-
-  - Instrument for rate and breadth, not only for signatures. What distinguished this from an ordinary intrusion was how much happened per hour.
-
-**What the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious.** Secondary coverage described this as a fully AI-operated attack. **Neither first-hand account says that.** The discoverer's own words are that this *appears to be* a near-autonomous attack; the victim government describes hacker operations assisted by AI agents. A hedge in one account and a human operator in the other became a certainty in the retelling.
-
-- **What nobody has established.** Who ran it. The discoverer reports linguistic evidence pointing to a Chinese-language operator; the victim government says the attacks show clear overseas-origin characteristics. Neither names a state, and this entry does not either.
+- **What the record does not support.** That this was a fully AI-operated attack. Both first-hand accounts put human attackers behind it ([Reported intent](#reported-intent)), and the discoverer says only that it *appears to be* near-autonomous. [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -210,6 +194,8 @@ All dates 2026.
 ## Version history
 
 Newest first.
+
+- **v0.5 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 
 - **v0.4 (December 25, 2026):** corrects two claims credited to both accounts. Only the discoverer reports that model refusals were bypassed, and only the victim government names backup and test systems as springboards. Restates where the AI failed against the casebook's new [definition](../docs/terminology.md#failure). The tier is unchanged.
 

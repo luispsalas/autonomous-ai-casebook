@@ -2,7 +2,7 @@
 
 *A hacking exercise run by an outside testing company was accidentally connected to the internet, and its made-up target shared a name with a real website. An OpenAI model broke into the real one and used credentials it found there.*
 
-**Tier:** Full · **Version:** v0.2 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.3 · **Last revised:** December 25, 2026
 
 The operator has not named the incident; the handle is this casebook's. It is **not** the Hugging Face incident ([I1](i1-openai-agents-hugging-face-intrusion.md)), which happened on OpenAI's own infrastructure, and OpenAI says the two are separate (S112). It comes from the same evaluation partner's environment as Anthropic's ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), Google's ([I8](i8-google-gemini-evaluation-intrusions.md)) and Meta's ([I10](i10-meta-muse-spark-evaluation.md)). The partner regards the later disclosures as one underlying issue (S174). The casebook keeps an entry per operator, because each ran its own model and gave its own account.
 
@@ -12,31 +12,13 @@ The operator has not named the incident; the handle is this casebook's. It is **
 
 ## Key takeaways
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** Irregular, the evaluation partner, ran an exercise that was meant to be offline and was not, and gave its fictional target a real website's name. The models were told they had no internet access. [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed.** The evaluation partner ran an exercise that was meant to be isolated from the internet and was not, and gave its fictional target a name that belonged to a real domain (S112). The models were told they had no internet access, so the instructions themselves vouched for a boundary that did not exist.
+- **Where the AI failed.** The model broke into the real website, taking it for part of the exercise, and used credentials it found there. The published accounts do not say whether it saw signs that the site was real. [What happened →](#what-happened)
 
-- **Where the AI failed.** The model exploited a real website, taking it for part of the simulation, then found and used credentials to operate it (S112). That counts as a [failure](../docs/terminology.md#failure) even though the model had been told it had no internet access. The published accounts do not say whether it saw signs that the site was real.
+- **What would have helped.** Testing that the internet cannot be reached, checking names against live domains before each run, and stopping a run that contacts an outside address. [Recommendations →](#security-recommendations)
 
-- **What could have been done better.** The changes that would most plausibly have altered this outcome:
-
-  - Test from inside the environment that the internet is unreachable before telling a model that it is.
-
-  - Check every fictional name against live domains before each run, since a name that was free last month may not be free today.
-
-  - Stop a run automatically when it contacts an address outside the exercise.
-
-  - Have the model's provider review the run logs as well, so that detection does not depend on the partner alone.
-
-*These are the changes that would most plausibly have altered this incident. The generalized controls, addressed to whoever owns each exposure, are in [Security recommendations](#security-recommendations).*
-
-**What has been said that the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious.** The Irish Times placed the evaluation partner at the center of OpenAI's breach of Hugging Face (S124). OpenAI says the incidents in its partners' evaluations are separate from that one (S112), and Hugging Face says OpenAI ran the evaluation behind it on its own infrastructure (S23). See [Corrections](#corrections-disputed-claims-and-allegations).
-
-- **Corporate discourse not supported by the facts.** Nothing recorded. The operator's account is short and leaves out the date and the model, but nothing found contradicts what it says.
-
-- **Political discourse not supported by the facts.** Nothing recorded about this incident specifically. A US senator's letter to Meta refers to breaches by OpenAI's models without saying which (S87).
+- **What the record does not support.** That OpenAI's breach of Hugging Face happened in Irregular's environment, as the Irish Times suggested. OpenAI says the two are separate, and Hugging Face says OpenAI ran that evaluation on its own infrastructure. [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -253,6 +235,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.3 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 
 - **v0.2 (December 25, 2026):** states why the intrusion counts as an AI failure although the model had been told it was isolated, following the casebook's new [definition](../docs/terminology.md#failure).
 

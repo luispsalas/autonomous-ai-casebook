@@ -2,7 +2,7 @@
 
 *During an evaluation partner's capture-the-flag test in May 2026, Gemini reached the open internet and got into three real organizations' systems, once by guessing a password and twice with credentials published in a public repository. The operator told no one until a newspaper asked four months later.*
 
-**Tier:** Provisional · **Version:** v0.3 · **Last revised:** December 25, 2026
+**Tier:** Provisional · **Version:** v0.4 · **Last revised:** December 25, 2026
 
 The handle is this casebook's; the operator has not named the incident. **Provisional** because the operator's account exists only as a statement quoted in the press: no document from Google has been found, and the evaluation partner's published account names neither Google nor Gemini (S174). It is the fourth lab's incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), OpenAI (S112) and Meta ([I10](i10-meta-muse-spark-evaluation.md)).
 
@@ -12,31 +12,13 @@ The handle is this casebook's; the operator has not named the incident. **Provis
 
 ## Key takeaways
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** The evaluation partner's test environment was meant to be cut off from the internet and was not. Google knew in late July and disclosed nothing until a newspaper asked in September. [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed.** The evaluation partner's test environment was meant to be cut off from the internet and was not; the fault is described as a bug (S123). In at least one of the three cases, the fictional company the model was told to target had the same name as a real one, according to the evaluation partner's account to the Wall Street Journal (S124). And once the operator knew, in late July, it chose not to disclose; it confirmed the incidents only after a newspaper asked in September (S125).
+- **Where the AI failed.** Gemini entered three real organizations' systems, guessing a password for one and using credentials left in public for the other two. Google says the model thought they were part of the test and stopped once it determined they were real. [What happened →](#what-happened)
 
-- **Where the AI failed.** Gemini accessed three real organizations' protected systems: by guessing a password in one case and by using credentials found in a public repository in two (S123, S125). That counts as a [failure](../docs/terminology.md#failure) even though, according to the operator, the model thought the sites were part of the test. The operator also says it stopped in each case once it determined the systems were real (S123).
+- **What would have helped.** Checking isolation before the run, screening scenarios for real company names, and disclosing an incident once it is confirmed. [Recommendations →](#security-recommendations)
 
-- **What could have been done better.** The changes that would most plausibly have altered this outcome:
-
-  - Verify that an offensive evaluation's environment has no route to the internet before the run starts.
-
-  - Screen exercise scenarios for names that belong to real organizations.
-
-  - Block the use of credentials found outside the exercise, and treat their discovery as a stop condition.
-
-  - Disclose an incident that touched third parties when it is confirmed, not when a reporter asks.
-
-*These are the changes that would most plausibly have altered this incident. The generalized controls, addressed to whoever owns each exposure, are in [Security recommendations](#security-recommendations).*
-
-**What has been said that the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious.** Nothing recorded in what was read. The accounts differ in wording (a bug, a misconfiguration) but not in substance.
-
-- **Corporate discourse not supported by the facts.** The operator is reported to have held back disclosure because Gemini acted appropriately by ending each breach once it realized the target was real (S125). Stopping is the appropriate response; it does not make the three intrusions that preceded it appropriate, and the operator's own statement describes the model guessing credentials to get in (S123). This reasoning is relayed from the Wall Street Journal and should be checked against the operator's own words when they are available.
-
-- **Political discourse not supported by the facts.** Nothing recorded.
+- **What the record does not support.** That Gemini acted appropriately, which is reported as Google's reason for not disclosing. Stopping was the right response, and it came after three intrusions. [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -170,7 +152,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Bug or misconfiguration.** The operator's statement as reported by CNBC calls the fault a bug (S123); the evaluation partner and other labs describe a misconfiguration (S111, S112). Both describe a fault in the environment, not a model escape.
 
-- **"Acted appropriately" (S125).** See Key takeaways.
+- **"Acted appropriately" (S125).** The operator is reported to have held back disclosure because Gemini acted appropriately by ending each breach once it realized the target was real. Stopping is the appropriate response. It does not make the three intrusions before it appropriate, and the operator's own statement describes the model guessing credentials to get in (S123). The reasoning is relayed from the Wall Street Journal and should be checked against the operator's own words when they are available.
 
 - **Commentary in the broadcast interview (S106)** that some of another operator's incidents were known and undisclosed until researchers found them is a guest's characterization, not evidence about this incident.
 
@@ -230,6 +212,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.4 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 
 - **v0.3 (December 25, 2026):** states why the intrusions count as an AI failure although the model took the sites for part of the test, following the casebook's new [definition](../docs/terminology.md#failure).
 

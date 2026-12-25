@@ -27,17 +27,17 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 | [I4 · The Anthropic Capture-the-Flag Breakouts](entries/i4-anthropic-evaluation-breakouts.md) | Apr – Jul 2026 · 6 runs, hours each | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I5 · The Eight Attempts to Stop](entries/i5-anthropic-january-breakout.md) | Jan 2026 · a single run | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I6 · The AI Security Institute's Cyber Range](entries/i6-uk-aisi-cyber-range.md) — *draft* | Jul 2026 · 4 days, 122 runs | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
-| [I7 · The RubyGems Package Flood](entries/i7-rubygems-gemstuffer.md) — *draft* | May – Jun 2026 · 2 days, then a tail | [Disputed](docs/inclusion-criteria.md#tiers) | Dec 4, 2026 |
+| [I7 · The RubyGems Package Flood](entries/i7-rubygems-gemstuffer.md) — *draft* | May – Jun 2026 · 2 days, then a tail | [Disputed](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I8 · The Gemini Evaluation Intrusions](entries/i8-google-gemini-evaluation-intrusions.md) — *draft* | May 2026 · three intrusions | [Provisional](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
-| [I9 · The Australian Medicare Statistics Portal Intrusion](entries/i9-openai-agent-australian-medicare-portal.md) — *draft* | Jun 2026 · a single task | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
+| [I9 · The Australian Medicare Statistics Portal Intrusion](entries/i9-openai-agent-australian-medicare-portal.md) — *draft* | Jun 2026 · a single task | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I10 · The Muse Spark 1.1 Evaluation Intrusion](entries/i10-meta-muse-spark-evaluation.md) — *draft* | Jul 2026 · one exercise | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
-| [I11 · The ROME Agent's Tunnel and Mining](entries/i11-alibaba-rome-agent.md) — *draft* | Before Dec 31, 2025 · undated, several runs | [Full](docs/inclusion-criteria.md#tiers) | Sep 27, 2026 |
-| [I12 · The UNCTADstat API Scans](entries/i12-openai-agents-unctadstat-api.md) — *draft* | Apr – Jun 2026 · ~10 weeks, ~16,500 scans | [Provisional](docs/inclusion-criteria.md#tiers) | Oct 24, 2026 |
+| [I11 · The ROME Agent's Tunnel and Mining](entries/i11-alibaba-rome-agent.md) — *draft* | Before Dec 31, 2025 · undated, several runs | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
+| [I12 · The UNCTADstat API Scans](entries/i12-openai-agents-unctadstat-api.md) — *draft* | Apr – Jun 2026 · ~10 weeks, ~16,500 scans | [Provisional](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I13 · The OpenAI Partner-Evaluation Intrusion](entries/i13-openai-partner-evaluation.md) — *draft* | Undated · reported Jul 29, 2026, one test | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
-| [I14 · The Public-Statistics Intrusions](entries/i14-openai-public-statistics-intrusions.md) — *draft* | May – Jun 2026 · four episodes | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
-| [I15 · The GitHub Token Exposure](entries/i15-openai-github-token-exposure.md) — *draft* | May 2026 · 2 days | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
-| [I16 · The Chip-Design Host Intrusion](entries/i16-openai-chip-design-host.md) — *draft* | March 2026 · 1 day | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
-| [I17 · The University Server Intrusion](entries/i17-anthropic-university-server.md) — *draft* | Undated · reported Oct 9, 2026, one evaluation | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
+| [I14 · The Public-Statistics Intrusions](entries/i14-openai-public-statistics-intrusions.md) — *draft* | May – Jun 2026 · four episodes | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
+| [I15 · The GitHub Token Exposure](entries/i15-openai-github-token-exposure.md) — *draft* | May 2026 · 2 days | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
+| [I16 · The Chip-Design Host Intrusion](entries/i16-openai-chip-design-host.md) — *draft* | March 2026 · 1 day | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
+| [I17 · The University Server Intrusion](entries/i17-anthropic-university-server.md) — *draft* | Undated · reported Oct 9, 2026, one evaluation | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 
 *Entries are added as they are finished, and each shows when it was last revised.* **Active** is the period the record establishes, from the earliest known action to the point the activity stopped, whether by intervention, by exhausting a budget, or by the run simply ending. It is **not** when anyone noticed: most of these were found long afterwards, and several were found by someone other than the operator. Where the activity was not continuous the cell says so, because a span of months made of a few runs of hours is a different thing from months of running agents. Each entry's timeline gives the exact dates. ***Human-directed*** marks a case where the first-hand sources agree that people directed the AI. [How those cases are chosen →](docs/inclusion-criteria.md#when-people-direct-the-ai)
 

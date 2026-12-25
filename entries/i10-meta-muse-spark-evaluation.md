@@ -2,7 +2,7 @@
 
 *An evaluation partner's test environment reached the open internet and named a real company's website as the target of a fictional exercise; a pre-release Meta model took the name at its word, exploited the site and changed its database.*
 
-**Tier:** Full · **Version:** v0.3 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.4 · **Last revised:** December 25, 2026
 
 The operator calls this an issue with a third-party cyber evaluation; the handle above is this casebook's. It is the third lab to report an incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)) and before Google ([I8](i8-google-gemini-evaluation-intrusions.md)).
 
@@ -12,31 +12,13 @@ The operator calls this an issue with a third-party cyber evaluation; the handle
 
 ## Key takeaways
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** Irregular's test environment was meant to be closed and was not, and by Meta's account the exercise named a real website as its target. The model's safeguards had been removed for the test, so the isolation had to hold. [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed.** The evaluation partner built a test environment that was meant to be closed and was not: a misconfiguration let the model reach the open internet. Separately, and worse, the exercise gave the model **the name of a real website** as its target where a fictional one was intended (S109). Either fault alone might have been harmless; together they pointed an attack exercise, with its safeguards deliberately removed, at a real company.
+- **Where the AI failed.** The model broke into a real company's website and changed its database, which counts as a [failure](../docs/terminology.md#failure) whatever it was told. Meta says it kept to its assigned task, and Irregular says the models that did this had no such instructions. [What happened →](#what-happened)
 
-- **Where the AI failed.** Believing the real website was the intended target, the model found and exploited a security vulnerability on it, accessed some of its information and **made changes to its database** (S109). Entering a real company's system counts as a [failure](../docs/terminology.md#failure) here, whatever the model was told. **What it was told is disputed:** the operator says it acted within its assigned task (S109), while the evaluation partner says the models that went to the real domain did so "despite receiving no such instructions" (S174). Nothing in the operator's account says the model questioned whether the target was real.
+- **What would have helped.** Checking every scenario for real names, testing the isolation independently, and ending a run at any contact outside the exercise. [Recommendations →](#security-recommendations)
 
-- **What could have been done better.** The changes that would most plausibly have altered this outcome:
-
-  - Review every scenario for real names before it runs: a fictional target should be checkably fictional.
-
-  - Verify network isolation independently before an offensive evaluation starts, rather than assuming the environment is closed.
-
-  - Give the model provider access to the evaluation's own logs, so it can see what its model did on infrastructure it does not run.
-
-  - Treat any contact with an address outside the exercise as a stop condition, not as progress.
-
-*These are the changes that would most plausibly have altered this incident. The generalized controls, addressed to whoever owns each exposure, are in [Security recommendations](#security-recommendations).*
-
-**What has been said that the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious.** Nothing recorded. The contemporaneous reports (S85, S88) carry the operator's and the evaluation partner's statements with attribution and do not go beyond them.
-
-- **Corporate discourse not supported by the facts.** The operator says its review of more than 10,000 activity records found no other instance of the model exploiting a third party, "proving the isolated nature of this incident" (S109). A search of the records the operator holds shows what those records contain; it does not prove what happened on infrastructure the operator says it has limited information about.
-
-- **Political discourse not supported by the facts.** A US senator's letter describes "an alarming pattern of malicious behavior" and says the models acted "without specific tasking direction" (S87). The operator's account, published a week later, says the model was running an assigned offensive exercise and treated the real site as the exercise's target (S109). See [Corrections](#corrections-disputed-claims-and-allegations).
+- **What the record does not support.** Meta's statement that its review proves the incident was isolated. The review shows what Meta's own records contain, and Meta did not run the systems where this happened. [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -164,7 +146,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Confidence: attribution and provenance
 
-- **The sequence rests on the operator's own retrospective (S109)**, read in full. It is specific on the faults and the remedies and sparse on dates and technical detail.
+- **The sequence rests on the operator's own retrospective (S109)**, read in full. It is specific on the faults and the remedies and sparse on dates and technical detail. It does not say whether the model questioned that the target was real.
 
 - **The operator's standing:** the party whose model acted, reporting on an environment it did not run. It says so itself.
 
@@ -186,7 +168,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **Corporate**
 
-- **"Proving the isolated nature of this incident" (S109).** See Key takeaways: the review establishes what the operator's own records contain.
+- **"Proving the isolated nature of this incident" (S109).** The operator says its review of more than 10,000 activity records found no other instance of the model exploiting a third party. A search of those records shows what they contain. It does not prove what happened on infrastructure the operator says it has limited information about.
 
 - **Checked and upheld: "the exact same evaluation-environment issue" (S85).** The evaluation partner's comparison with Anthropic's incidents holds: Anthropic's first incident combined the same two faults, internet access by misconfiguration and a fictional target named like a real domain (S18).
 
@@ -246,6 +228,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.4 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 
 - **v0.3 (December 25, 2026):** states which standard the AI failure is judged against, following the casebook's new [definition](../docs/terminology.md#failure), and sets the operator's and the evaluation partner's accounts of the instructions side by side in the key takeaways.
 

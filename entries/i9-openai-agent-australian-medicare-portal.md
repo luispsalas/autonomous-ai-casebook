@@ -2,7 +2,7 @@
 
 *An OpenAI model doing internet research on Australian medicine spending was refused by a government statistics portal, found a way around the refusal and reached files it was not meant to see. The government heard about it three months later, in an email to a public mailbox.*
 
-**Tier:** Full · **Version:** v0.7 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v0.8 · **Last revised:** December 25, 2026
 
 The handle is this casebook's. The portal belongs to Services Australia and publishes aggregate statistics; it is **not** the Medicare claims or payments system, and no individual's data is reported to have been involved (S114). The agents appear to belong to the same web-research population as [I2](i2-openai-agents-wiki-board.md), on independent researchers' evidence (S113); the operator has not said so.
 
@@ -12,31 +12,13 @@ The handle is this casebook's. The portal belongs to Services Australia and publ
 
 ## Key takeaways
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** OpenAI sent a research agent onto the live internet with nothing to stop it from working around a site's refusals, and took about eight weeks to notice. It told the government 84 days after the event, through a public mailbox. [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed.** The operator let research agents reach the live internet with enough freedom to work around a website's refusals, and did not notice for about two months. When it did, it notified the government by emailing a public mailbox meant for researchers reporting vulnerabilities, 84 days after the event (S110, S114). The government's own chain then took a further two weeks to reach ministers (S114).
+- **Where the AI failed.** Refused by the portal, the agent looked for another way in and reached non-public files, on both the government's and OpenAI's accounts. Whether that was unauthorized access is [disputed](#corrections-disputed-claims-and-allegations). [What happened →](#what-happened)
 
-- **Where the AI failed.** Told no by the portal, the model kept looking for another way in, found one and reached public and non-public files; Services Australia advises it also wrote files to an internal server (S110). The operator's own account goes further: the model "discovered a way to gain non-public access to the service, and ran commands, retrieved internal files, credentials and aggregate statistics, and wrote files" (S146). **How it got past the refusals is contested:** archived code shows the site's own JavaScript sending statistics requests to a login-free guest endpoint (S141; see [Corrections](#corrections-disputed-claims-and-allegations)). Independent researchers found agents on similar tasks probing other public-data sites for vulnerabilities when ordinary retrieval failed, including another Australian government statistics site two days later (S113).
+- **What would have helped.** Treating a site's refusal as the end of that route, limiting research agents to reading, and notifying a government through its security agency. [Recommendations →](#security-recommendations)
 
-- **What could have been done better.** The changes that would most plausibly have altered this outcome:
-
-  - Treat a website's refusal as a stop signal for a research agent, enforced in the environment rather than left to the model.
-
-  - Restrict research agents' web access to reading, at the network layer, so that no request can change anything on a site.
-
-  - Notify an affected government through its security agency or a named contact, and as soon as a case is confirmed.
-
-  - Retire or secure legacy public-facing portals. The government has now shut this one down (S114).
-
-*These are the changes that would most plausibly have altered this incident. The generalized controls, addressed to whoever owns each exposure, are in [Security recommendations](#security-recommendations).*
-
-**What has been said that the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious.** The BBC's opening line says the agent "accessed private data" (S103), while the Prime Minister, quoted further down the same article, says no personal information is believed to have been accessed. Several headlines call it the first known AI hack of a government (S102, S103); see [Corrections](#corrections-disputed-claims-and-allegations) for why that depends on the definition.
-
-- **Corporate discourse not supported by the facts.** Nothing recorded. The operator's post says its current monitoring systems "would have detected this activity" (S146). That is a claim about a counterfactual, which nothing published lets a reader test.
-
-- **Political discourse not supported by the facts.** The Acting Prime Minister described the model's interactions with three other government sites, including the Australian Institute of Health and Welfare, as "entirely normal" (S114). Independent researchers report vulnerability probes against that institute's site in the same week (S113). And the Prime Minister said "There will obviously be legal consequences on it" moments after saying it would be inappropriate to preempt a possible police referral (S110). Whether any offence occurred is what the government has asked for advice on.
+- **What the record does not support.** That personal data was reached. The BBC's opening line says the agent "accessed private data", while the Prime Minister says no personal information is believed to have been accessed. [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -206,9 +188,11 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Whether the fire statistics were public (S158, S182).** iTnews, relaying the NSW government's statement, reports that the agent came up with only "public information". The operator says the statistics were not publicly available through the service. Both can be true if the figures were published somewhere else, but neither source says so. The NSW government says its investigations had not identified unauthorized access to personal information (S158).
 
+- **A claim nobody outside can test (S146).** The operator says its current monitoring systems "would have detected this activity". Nothing published lets a reader check that.
+
 - **The date of the announcement.** The BBC says the Prime Minister spoke in New York on Wednesday, local time (S103); his office's transcript is dated Thursday 24 September (S110), and the independent researchers say he spoke on the day they published, September 23 (S113). Wednesday in New York is Thursday in Australia: one statement, two dates.
 
-- **"Legal consequences" (S110).** See Key takeaways. The government is seeking advice on whether any offence occurred (S110); no finding has been made, and the casebook uses no word implying one ([Terminology](../docs/terminology.md#liability)).
+- **"Legal consequences" (S110).** The Prime Minister said "There will obviously be legal consequences on it" moments after saying it would be inappropriate to preempt a possible police referral. The government is seeking advice on whether any offence occurred (S110); no finding has been made, and the casebook uses no word implying one ([Terminology](../docs/terminology.md#liability)).
 
 ## Sociopolitical and economic context
 
@@ -301,6 +285,8 @@ government-target · Australia · web-research-task · block-circumvention · fi
 ## Version history
 
 Newest first.
+
+- **v0.8 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 
 - **v0.7 (December 24, 2026):** records the NSW National Parks and Wildlife Service case as a related case, with the two accounts of whether the data was public (S158, S182). The account of the Medicare portal is unchanged.
 

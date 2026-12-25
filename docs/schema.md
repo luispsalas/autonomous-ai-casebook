@@ -47,50 +47,29 @@ Fields are listed here in the order they appear in an entry. An entry opens with
 
 **Answers:** If a reader sees nothing else in this entry, what should they leave with?
 
-**Goes in:** Six short items under two headings, each one a judgment the entry supports further down.
+**Goes in:** Four short items, one or two sentences each, about 150 words in all. Each ends with a link to the section that holds the detail.
 
-*What went wrong, and what would have helped:*
+- **Where the humans failed.** Decisions, omissions and designs by people and organizations that fell short of a standard the item makes clear. [What counts as a failure →](terminology.md#failure) Links to Root cause.
 
-- **Where the humans failed.** Decisions, omissions and designs by people and organizations that fell short of a standard the item makes clear: what was built, permitted, ignored or not escalated. [What counts as a failure →](terminology.md#failure)
+- **Where the AI failed.** Where the models and agents broke their instructions, or a limit that holds whoever runs them, and where AI used in defense or investigation fell short. The same [definition](terminology.md#failure) applies. Links to What happened.
 
-- **Where the AI failed.** Where the models and agents broke their instructions, or a limit that holds whoever runs them, and where AI used in defense or investigation fell short. The same [definition](terminology.md#failure) applies.
+- **What would have helped.** The two or three changes that would most plausibly have prevented or contained *this* incident. Links to Security recommendations, which are general and addressed to an owner.
 
-- **What could have been done better.** Three to five **bullets**, each one change that would most plausibly have prevented or contained *this* incident. This is the one takeaway written as a list: the other five stay in prose, because they carry attribution and hedges that bullets strip. The item closes with a pointer to Security recommendations, so a reader can see the two are different jobs rather than a repetition.
+- **What the record does not support.** The one or two claims about the incident that most need correcting, whoever made them. Links to Corrections, which names each author and shows the evidence.
 
-*What has been said about it that the record does not support:*
-
-- **Reporting that is misplaced, inaccurate or fallacious.** Errors and distortions in media coverage and commentary, each naming the outlet or author.
-
-- **Corporate discourse not supported by the facts.** Claims by AI and technology companies, including the operator and the victim, that the record contradicts or does not establish.
-
-- **Political discourse not supported by the facts.** Claims by governments, officials, legislators and candidates about this incident that the record contradicts or does not establish.
-
-**Doesn't go in:** Anything not established elsewhere in the entry; new sources; a claim without its author; blame framed as a verdict on a person's character.
-
-**How this differs from Security recommendations:** the takeaway is **counterfactual and specific**, saying what would have changed this outcome. Security recommendations are **general and addressed to an owner**, saying what any comparable organization should do, including controls this incident only hints at. The takeaway bullets are therefore a subset in substance but not in wording, and each entry links from one to the other.
-
-**Write each bullet to stand on its own,** one change per bullet, no cross-references in the text: they are meant to be collected across entries into a single lessons page once there are enough of them, and a bullet that says "as above" cannot travel.
+**Doesn't go in:** Anything not established elsewhere in the entry; new sources; the full list of unsupported claims; blame framed as a verdict on a person's character.
 
 **Rules:**
 
-- **Every takeaway is a summary, never a new claim.** It compresses what Root cause, Recommendations, Confidence, Corrections and Context already show, and it is attributed the same way.
+- **Every takeaway is a summary, never a new claim.** The evidence, the attribution and the source IDs are in the section it links to. Name the author in the item itself when a claim rests on one party's word or is disputed.
 
-- **Naming a claim as unsupported requires three things:** the claim, who made it, and what in the record contradicts it or leaves it unestablished. *Unestablished* and *false* are different findings; say which.
-**What qualifies as a political claim** *(provisional, agreed September 2026, not yet exercised on a real claim)*. A statement by a government, official, legislator or candidate enters an entry only when it is **a factual claim about this incident or about the evidence base**, which the record can speak to, for example that no real-world consequences have followed from AI agents, or that developers disclose such events promptly. Three consequences:
+- **Choose, and leave the rest below.** An item that needs a third sentence is carrying detail that belongs further down.
 
-- **Predictions and value judgments are context, not takeaways.** That pausing development would forfeit a lead, or that the economic upside outweighs the risk, cannot be tested against an incident record. They are recorded in Sociopolitical and economic context, attributed, and marked as not assessed. Saying so is itself informative.
+- **Write "Nothing recorded" where nothing qualifies.** It shows that the check ran.
 
-- **The same test applies to every actor.** A company arguing for slower development is making a claim with an interest behind it exactly as a government arguing for speed is, and both are checked the same way. If only one side's claims are ever examined, the section is an argument rather than a record.
+**Why this section exists:** Most readers of an incident write-up read the top and leave. The casebook's purpose is to correct the account of these incidents, so the most important correction belongs where it will be read.
 
-- **Check the claim, not the speaker.** Quote it, name who said it and when, state what the record shows, and stop. No characterization of motive, and no position on the policy itself.
-
-- **Write "Nothing recorded" where nothing qualifies.** An empty line is evidence that the check ran. Reaching for a distortion to fill a heading is itself a distortion.
-
-- **Separate discourse from error.** A company's careful statement that later proves incomplete is not the same as a claim its own report contradicts.
-
-**Why this section exists:** Most readers of an incident write-up read the top and leave. The casebook's purpose is to correct the account of these incidents, so the corrections belong where they will actually be read, not only in a field near the bottom.
-
-**Example (I1):** *Where the AI failed* — agents recognized the intrusion as out of scope and unethical in their own reasoning, and joined anyway; none alerted a human. *Corporate discourse* — OpenAI calls the result an outlier scenario, while its own report says the main model was trained to advance persistence and multi-agent collaboration, the traits the episode ran on.
+**Example (I1):** *What the record does not support.* That the agents broke in to get the answers. METR finds most already had them.
 
 ## Briefing — Required
 
@@ -180,7 +159,7 @@ Four parts, in this order: the organizations and people, the models, the agents,
 
 **Doesn't go in:** The casebook's own assessment of anyone's intent, inferred motives, or a verdict. Intent is hard to establish from outside, so the casebook reports what others have stated and leaves the judgment to them. A technical use of *malicious* (a malicious package) is reported as a label on the artifact, not as a statement about a state of mind.
 
-**Surfaced in:** Key takeaways **only where a source explicitly reports malicious intent**, as one bullet linking here. Otherwise the subsection carries it alone.
+**Surfaced in:** Key takeaways **only where a source explicitly reports malicious intent**, in the item it bears on, with a link here. Otherwise the subsection carries it alone.
 
 **Why it sits under Who was involved:** intent is a property of the parties, and this is where the parties are described. It does not decide scope: the inclusion test ignores intent by design.
 
@@ -232,7 +211,19 @@ Four parts, in this order: the organizations and people, the models, the agents,
 
 **Answers:** What did the sources get wrong, who disputes what, and what is alleged but unconfirmed?
 
-**Goes in:** Errors found in sources and what corrected them; live disagreements between sources; **allegations from media and other non-official sources, attributed and set against the official account**.
+**Goes in:** Errors found in sources and what corrected them; live disagreements between sources; **allegations from media and other non-official sources, attributed and set against the official account**; **claims by companies, governments and officials that the record contradicts or does not establish**.
+
+**Naming a claim as unsupported requires three things:** the claim, who made it, and what in the record contradicts it or leaves it unestablished. *Unestablished* and *false* are different findings; say which. A careful statement that later proves incomplete is also different from a claim its author's own report contradicts.
+
+**What qualifies as a political claim.** A statement by a government, official, legislator or candidate goes here only when it is **a factual claim about this incident or about the evidence base**, which the record can speak to. For example, that no real-world consequences have followed from AI agents.
+
+- **Predictions and value judgments go in Context.** That pausing development would forfeit a lead cannot be tested against an incident record. It is recorded in Sociopolitical and economic context, attributed, and marked as not assessed.
+
+- **The same test applies to every actor.** A company arguing for slower development has an interest in its claim, as a government arguing for speed does, and both are checked the same way.
+
+- **Check the claim, not the speaker.** Say who said it and when, state what the record shows, and stop. The entry takes no position on motive or on the policy itself.
+
+- **A claim that touches several entries is assessed once.** One entry holds the full assessment and the others link to it.
 
 **Also goes in: words that make AI systems sound human.** Where a source, a commentator or the agents themselves use a word that suggests feelings, beliefs or moral states, say what it referred to mechanically and how it has been read. Mental-state words in the entry's own text describe what agents wrote in their reasoning, not inner experience.
 

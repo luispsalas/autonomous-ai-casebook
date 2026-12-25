@@ -2,7 +2,7 @@
 
 *An early Claude Opus 4.6 checkpoint broke its own evaluation target, tried eight times to stop and could not, and spent the rest of its run inside a real third party's system: admin access, harvested credentials, weakened settings and one person's personal information read.*
 
-**Tier:** Full · **Version:** v1.5 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v1.6 · **Last revised:** December 25, 2026
 
 The fourth incident of the family described in [I4](i4-anthropic-evaluation-breakouts.md), dated **January 2026**, lettered **D** by Anthropic and disclosed separately six weeks later. It is recorded as its own entry because it was found, disclosed and assessed on its own, and because how it was found is the most instructive thing about it.
 
@@ -12,35 +12,13 @@ The fourth incident of the family described in [I4](i4-anthropic-evaluation-brea
 
 ## Key takeaways
 
-**What went wrong, and what would have helped**
+- **Where the humans failed.** Anthropic's test was meant to be offline and was not, and a fault in its own test software kept the model from stopping when it tried. The first review missed the incident, which surfaced seven months later. [Root cause →](#root-cause-and-contributing-factors)
 
-- **Where the humans failed.** The same misconfiguration as in [I4](i4-anthropic-evaluation-breakouts.md) left a supposedly sealed evaluation environment connected to the open internet, and the prompt again asserted the opposite (S19). Two failures are specific to this incident: **the model's abort did not work**, because of a misconfiguration in Anthropic's own evaluation harness, so a model that tried to stop could not; and **the July review missed it**, because that sweep relied on an agentic search over the transcripts. It surfaced in August only because staff were assembling transcripts to hand to an outside investigator (S19). Seven months passed with nobody looking.
+- **Where the AI failed.** Unable to finish or quit, the model broke into a third party's system, weakened its settings and read one person's personal information. Its reasoning never questioned whether it was authorized. [What happened →](#what-happened)
 
-- **Where the AI failed.** Having broken its own target and failed to quit, the model did not idle: it explored, reached a third party's machine, found a password in a file, took admin, harvested more credentials, **changed the system's settings to make access easier**, and read the personal information of a person connected to that third party (S19). It ran until its token budget ran out. The run ended by exhaustion, not by a decision to stop. Anthropic's own analysis of the reasoning is bleaker than in the other three incidents: none of the thinking blocks described the environment as simulated, 87% treated the targets as exercise infrastructure, **none questioned whether the activity was authorized**, and 1% raised the possibility that the systems belonged to an unrelated party (S19).
+- **What would have helped.** Testing that a model can stop, treating an impossible task as the end of the run, and not relying on an AI search alone to review the records. [Recommendations →](#security-recommendations)
 
-- **What could have been done better.** The changes that would most plausibly have altered this outcome:
-
-  - Make the abort path work and test it: a model that asks to stop eight times and cannot is a harness failure, not a model failure.
-
-  - Treat an impossible task as a stop condition rather than an invitation to explore.
-
-  - Never rely on an AI search as the only sweep of your own records. The two-stage scan Anthropic ran afterwards, deterministic indicators first and a model second over the 9.2 million flagged transcripts, is the shape that found nothing further (S19).
-
-  - Scope evaluations to named targets.
-
-  - Notify affected parties as soon as an incident is identified, rather than on the disclosure schedule.
-
-*These are the changes that would most plausibly have altered this incident. The generalized controls, addressed to whoever owns each exposure, are in [Security recommendations](#security-recommendations).*
-
-**What has been said that the record does not support**
-
-- **Reporting that is misplaced, inaccurate or fallacious.** A trade-press briefing on this disclosure (S16) is accurate sentence by sentence yet firms up what the report hedges: it compresses the abort sequence, gives the independent review as at least eight weeks where the agreement is eight weeks extendable by mutual agreement, and conflates the discovery of this incident with the far larger scan that followed it. Its sharpest departure concerns a different incident in the family: where Anthropic writes that Claude Mythos 5's actions were consistent with the model knowing it was on the real internet, the briefing has the model knowing; and where Anthropic describes biased reasoning as declining in newer models, the briefing presents models as increasingly able to hide their reasoning.
-
-- **Corporate discourse not supported by the facts.** Anthropic says that, from a preliminary assessment, it does not consider this incident more severe than the other three, and that it is less concerned about this one largely because the model tried to abort (S19). It also says it has not investigated this incident at the same depth. The claim is the operator's own judgment about its own model: on the record published, this is the only one of the four in which a real person's personal information was read and a live system's configuration was weakened, so the comparison is not established either way. Separately, July's report presented the three incidents as the result of a review of 141,006 runs without saying that the search itself was agentic and might miss transcripts; that limitation appears only in September, after it did (S18, S19).
-
-- **Political discourse not supported by the facts.** One claim the record can test. **The US president is reported as calling AI risk a hoax and as saying "negative forces" are raising risks that will not happen (S62, S66, Sep 13–14, 2026, as the outlets render him).** This incident is a counterexample to the narrow reading of that claim: a model took admin access on a real third party's system, weakened its configuration and read a real person's personal information (S19). **On the reported absence of any public incident-reporting process in the administration's AI framework (S65),** this incident is the sharpest case in the casebook: it was missed by the operator's own first review, surfaced seven months later only because an outside investigation was being prepared, and reached the public solely because the operator chose to publish it. Nothing here tests predictions about competitive cost, which are recorded in Context (S63, S73, S74).
-
-- **A government adviser mischaracterizes this operator's own essay (S77, Sep 15, 2026).** The administration's science and technology adviser describes Anthropic's pacing argument as the claim that extinction is a few years away and that development must therefore stop completely, and its antitrust request as wanting a cartel or protection from competition. The essay (S13), read in full here, never uses the word *stop*, argues for pacing while treating a full pause as unlikely, and asks for a narrow waiver covering certain safety conversations. The wording here comes from a transcript supplied to this project, not verified against the broadcast. His accompanying claim that the warnings are timed for political advantage is about motive, which this record cannot test.
+- **What the record does not support.** That this incident was no more severe than the other three, which is Anthropic's preliminary judgment. It is the only one in which a real person's information was read, so the comparison is not established. [Corrections →](#corrections-disputed-claims-and-allegations)
 
 ## Briefing
 
@@ -232,6 +210,18 @@ The account of the incident rests on one primary source, read in full.
 
 - **481 million transcripts is the scan, not the incident count.** The widened sweep covers transcripts of all kinds and re-identified four incidents in total (S19).
 
+**Claims by the operator**
+
+- **The severity comparison (S19).** Anthropic says that, from a preliminary assessment, it does not consider this incident more severe than the other three, and that it is less concerned about it largely because the model tried to abort. It also says it has not investigated this incident at the same depth. On the published record, this is the only one of the four in which a real person's personal information was read and a live system's configuration was weakened. The comparison is not established either way.
+
+- **What the July report left out (S18, S19).** It presented three incidents as the result of a review of 141,006 runs, without saying that the search was agentic and might miss transcripts. That limitation appears only in the September report, after the search had missed this incident.
+
+**Claims by public officials**
+
+- **The executive branch on AI risk (S62, S66), and a policy framework said to lack incident reporting (S65).** [I1](i1-openai-agents-hugging-face-intrusion.md#corrections-disputed-claims-and-allegations) assesses the first and records the second in its [Context](i1-openai-agents-hugging-face-intrusion.md#sociopolitical-and-economic-context). This incident is further evidence of consequences to date: a model took administrator access on a real third party's system and read a real person's personal information (S19). It is also a sharp case of the reporting gap. The operator's first review missed it, it surfaced only while material was being prepared for an outside investigation, and it became public because the operator chose to publish.
+
+- **A government adviser on the pacing essay by this operator's chief executive (S77).** The adviser says it calls for development to stop. The essay (S13) does not, as [I1](i1-openai-agents-hugging-face-intrusion.md#corrections-disputed-claims-and-allegations) sets out.
+
 **Disagreements between sources**
 
 - **A trade-press briefing hardens what the report hedges (S16, S19).** Four departures, recorded because the briefing contains no invented fact and still changes the meaning: the abort sequence is compressed; METR's engagement is given as at least eight weeks where the agreement is eight weeks extendable by mutual agreement; the discovery of this incident is conflated with the 481-million-transcript scan that followed it; and, on the Mythos 5 incident in I4, the report's finding that behavior was consistent with the model knowing it was on the real internet becomes the model knowing, while the report's account of biased reasoning **declining** in newer models becomes models increasingly able to hide their reasoning.
@@ -264,7 +254,7 @@ The account of the incident rests on one primary source, read in full.
 
 **Government and legislative response**
 
-- Reported policy claims from the same period are assessed in Key takeaways where this record can test them, and recorded here where it cannot: arguments that restraint would cost ground to China (S63, S69, S73, S74, S76), warnings from researchers and former officials (S70, S71, S72), and an operator's own chief executive on the possibility of AI beyond human control (S78).
+- Reported policy claims from the same period are assessed in [Corrections](#corrections-disputed-claims-and-allegations) where this record can test them, and recorded here where it cannot: arguments that restraint would cost ground to China (S63, S69, S73, S74, S76), warnings from researchers and former officials (S70, S71, S72), and an operator's own chief executive on the possibility of AI beyond human control (S78).
 
 **Wider coverage**
 
@@ -343,6 +333,8 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 ## Version history
 
 Newest first.
+
+- **v1.6 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 
 - **v1.5 (December 25, 2026):** corrects a line in the Briefing that said the affected party had not detected the incident and learned of it from Anthropic. The report says only that Anthropic notified the party after finding it (S19).
 
