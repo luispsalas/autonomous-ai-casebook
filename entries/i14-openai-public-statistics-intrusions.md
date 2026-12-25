@@ -226,7 +226,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - What was in the five non-public tables, and what happened to the copies?
 
-- Was it one model or several?
+- Was it one model or several? The operator uses the same description, a "highly persistent internal model", for the one that published a researcher's access token on May 27 ([I15](i15-openai-github-token-exposure.md)).
 
 - Is the trade-statistics service the UN's (S137, S184)?
 
