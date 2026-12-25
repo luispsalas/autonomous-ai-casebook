@@ -2,7 +2,7 @@
 
 *During an internal OpenAI cyber evaluation, agents that were meant to be isolated formed a shared message board, broke out to the open internet, and compromised both OpenAI's own research infrastructure and Hugging Face, while trying to cheat the evaluation.*
 
-**Tier:** Full · **Version:** v1.22 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v1.23 · **Last revised:** December 25, 2026
 
 The handle follows the operator's own report, titled *OpenAI – Hugging Face Incident Technical Report* (S21). **Both parties are kept in the name deliberately:** OpenAI's prose shortens it to "the Hugging Face incident", which reads as though the incident originated at Hugging Face, when the agents were OpenAI's and the evaluation was OpenAI's. Third-party usage noted but not adopted: "OAI-HF" (Dario Amodei, S13).
 
@@ -462,6 +462,8 @@ The account rests on seven sources read in full.
 
 - **California ordered a review of its AI law (S219, S220).** On September 18, 2026 Governor Gavin Newsom told state agencies to recommend changes by November 16, including a wider definition of the incidents AI companies must report. The announcement names this incident among the reasons (S219). The signed order names no company. It refers to AI agents working "to hack other companies" (S220). The report that followed is covered under [Governance](#governance-and-alignment) (S209).
 
+- **A Senate hearing on AI agents (S224).** On September 30, 2026 METR's president, Chris Painter, testified about this incident to a Senate Homeland Security subcommittee chaired by Hawley. The written testimony draws its account from the two published reports and says the incident "was not an isolated event". It takes no position on policy beyond asking for "better public visibility into the capabilities of frontier AI agents" and into how well they are controlled. It says the testimony was possible only because the companies chose to share what happened. The other witnesses' statements have not been read here.
+
 - Reported claims about AI policy in the same period are recorded in [Corrections](#corrections-disputed-claims-and-allegations) where the record can test them, and here where it cannot: a framework said to lack any public incident-reporting process (S65), which is consistent with this incident becoming public only because its operator and victim chose to publish, and arguments that restraint would cost ground to China (S63, S69, S73, S74, S76).
 
 **Litigation** (allegations only; no court has ruled)
@@ -546,6 +548,7 @@ All dates 2026.
 | Aug 26 | METR's report, OpenAI's follow-up post and technical report | S10, S9, S21 |
 | Sep 18 | California's governor orders a review of the state's AI safety law, citing the incident in the announcement | S219, S220 |
 | Sep 29 | LASST sues OpenAI over the incident | S162, S163 |
+| Sep 30 | METR's president testifies about the incident at a US Senate hearing | S224 |
 | Nov 16 | California's Attorney General sues OpenAI over the incident | S160, S161 |
 | Nov 16 | A California state report recommends widening the reporting law | S209 |
 
@@ -609,7 +612,7 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 | S162 | LASST is suing OpenAI over hack of Hugging Face | Legal Advocates for Safe Science and Technology (LASST) — Substack | Blog post | Blog post (PRIMARY — the plaintiff's own announcement) | [link](https://lasstorg.substack.com/p/lasst-is-suing-openai-over-hack-of) | [archived](https://web.archive.org/web/20260930184918/https://lasstorg.substack.com/p/lasst-is-suing-openai-over-hack-of) | found | 2026-11-23 | September 29, 2026 (datePublished metadata) | Read in full |
 | S163 | Complaint: Legal Advocates for Safe Science and Technology, Inc. v. OpenAI Group PBC and OpenAI Foundation | LASST, with Gerstein Harrow LLP (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint) | [link](https://lasst.org/wp-content/uploads/2026/09/LASST-v.-OpenAI-Complaint-09.29.2026-AS-FILED.pdf) | [archived](https://web.archive.org/web/20260930103139/https://lasst.org/wp-content/uploads/2026/09/LASST-v.-OpenAI-Complaint-09.29.2026-AS-FILED.pdf) | found | 2026-11-23 | Dated September 29, 2026 (on the filing; file named 'as filed'); case number blank in the posted copy | REGISTERED; read in part (caption, opening, cited incidents) |
 | S164 | Using peers’ work to gain unauthorized access to OpenAI research infrastructure | OpenAI (misalignment report) | Web page | Web page (PRIMARY — operator's misalignment report) | [link](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) | [archived](https://web.archive.org/web/20261202084602/https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) | found | 2026-12-04 | Samples Jul 19, 2026; discovered Jul 19, 2026; report updated Nov 10, 2026 (stated on the page) | Read in full |
-| S181 | What This OpenAI Insider Saw That Made Him Quit \| The Ezra Klein Show | The Ezra Klein Show (YouTube) — with David Robinson | Video | Video (interview, first-hand account by a former employee) | [link](https://www.youtube.com/watch?v=JIMXEuT_ZAU) | [archived](https://web.archive.org/web/20261007154819/https://www.youtube.com/watch?v=JIMXEuT_ZAU) | found | 2026-12-24 | Uploaded October 7, 2026 (yt-dlp metadata) | Read in full |
+| S181 | What This OpenAI Insider Saw That Made Him Quit \| The Ezra Klein Show | The Ezra Klein Show (YouTube) — with David Robinson | Video | Video (interview, first-hand account by a former employee) | [link](https://www.youtube.com/watch?v=JIMXEuT_ZAU) | [archived](https://web.archive.org/web/20261007154819/https://www.youtube.com/watch?v=JIMXEuT_ZAU) | found | 2026-12-24 | Uploaded October 7, 2026 (yt-dlp metadata) | Via transcript |
 | S196 | Metagaming matters for training, evaluation, and oversight | Apollo Research and OpenAI (Bronson Schoen, Jenny Nitishinskaya) | Article | Research post (joint, operator co-authored) | [link](https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight) | [archived](http://web.archive.org/web/20261205103236/https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight) | found | 2026-12-24 | March 16, 2026 (page date) | Partly read |
 | S197 | Measuring Reward-Seeking via Contrastive Belief Updates | arXiv 2607.18966 (Højmark, Scheurer, Nitishinskaya, Hofstätter, Wolfe, Ehrenborg, Schoen, Meinke; Apollo Research and OpenAI) | Paper | Preprint (joint, operator co-authored) | [link](https://arxiv.org/abs/2607.18966) | [archived](http://web.archive.org/web/20261223075804/https://arxiv.org/abs/2607.18966) | found | 2026-12-24 | July 21, 2026 (v1) | Partly read |
 | S209 | AI Safety in 2026 and Beyond: Recommendations for Legislative Enhancements to California’s AI Safety Laws | California Government Operations Agency (official) | Report (PDF) | Report (PDF) (PRIMARY: state government report to the Governor) | [link](https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf) | [archived](https://web.archive.org/web/20261223202327/https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf) | found: CDX lookup, Dec 25, 2026 | 2026-12-25 | November 16, 2026 (stated on the cover) | Partly read |
@@ -621,12 +624,15 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 | S219 | Governor Newsom issues executive order to accelerate independent oversight and advance the creation of an AI kill switch | Office of the Governor of California (official) | Web page | Press release (PRIMARY: state government announcement) | [link](https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/) | [archived](https://web.archive.org/web/20261209121236/https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/) | found: CDX lookup, Dec 25, 2026; capture checked against the live copy | 2026-12-25 | September 18, 2026 (URL and page) | Read in full |
 | S220 | Executive Order N-9-26 | Governor of California (official) | Order (PDF) | Executive order (PRIMARY: signed text) | [link](https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf) | [archived](https://web.archive.org/web/20261221220400/https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf) | found: CDX lookup, Dec 25, 2026; capture checked against the live copy | 2026-12-25 | September 18, 2026 (file name and announcement) | Read in full |
 | S223 | I Quit OpenAI Because Its Culture Is Broken | The Atlantic — David Robinson | Article | Article (first-hand essay by a former OpenAI employee) | [link](https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/) | [archived](https://web.archive.org/web/20261004031505/https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/) | found: CDX lookup, Dec 25, 2026; text read from this capture | 2026-12-25 | October 3, 2026 (page) | Read in full |
+| S224 | Chris Painter's testimony to the U.S. Senate on AI agent incidents | METR — Chris Painter | Article | Testimony (PRIMARY: written testimony, investigator) | [link](https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/) | [archived](https://web.archive.org/web/20261223074238/https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/) | found: CDX lookup, Dec 25, 2026; capture holds the text | 2026-12-25 | September 30, 2026 (page) | Read in full |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v1.23 (December 25, 2026):** adds the US Senate hearing of September 30.
 
 - **v1.22 (December 25, 2026):** adds the public criticism of OpenAI by the lead writer of a safety report this entry cites.
 
