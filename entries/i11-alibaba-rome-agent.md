@@ -140,7 +140,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **Open**
 
-- **Whether harm to the operator's own systems belongs with harm to third parties** in how incidents are compared. The external endpoint may or may not have been a third party's.
+- **Whether harm to the operator's own systems belongs with harm to third parties** in how incidents are compared. The external endpoint may or may not have been a third party's. The same question arises in the chip-design host case ([I16](i16-openai-chip-design-host.md)).
 
 ## Confidence: attribution and provenance
 
