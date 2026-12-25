@@ -28,9 +28,9 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 | [I5 · The Eight Attempts to Stop](entries/i5-anthropic-january-breakout.md) | Jan 2026 · a single run | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
 | [I6 · The AI Security Institute's Cyber Range](entries/i6-uk-aisi-cyber-range.md) — *draft* | Jul 2026 · 4 days, 122 runs | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
 | [I7 · The RubyGems Package Flood](entries/i7-rubygems-gemstuffer.md) — *draft* | May – Jun 2026 · 2 days, then a tail | [Disputed](docs/inclusion-criteria.md#tiers) | Dec 4, 2026 |
-| [I8 · The Gemini Evaluation Intrusions](entries/i8-google-gemini-evaluation-intrusions.md) — *draft* | May 2026 · three intrusions | [Provisional](docs/inclusion-criteria.md#tiers) | Sep 26, 2026 |
+| [I8 · The Gemini Evaluation Intrusions](entries/i8-google-gemini-evaluation-intrusions.md) — *draft* | May 2026 · three intrusions | [Provisional](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
 | [I9 · The Australian Medicare Statistics Portal Intrusion](entries/i9-openai-agent-australian-medicare-portal.md) — *draft* | Jun 2026 · a single task | [Full](docs/inclusion-criteria.md#tiers) | Dec 4, 2026 |
-| [I10 · The Muse Spark 1.1 Evaluation Intrusion](entries/i10-meta-muse-spark-evaluation.md) — *draft* | Jul 2026 · one exercise | [Full](docs/inclusion-criteria.md#tiers) | Sep 26, 2026 |
+| [I10 · The Muse Spark 1.1 Evaluation Intrusion](entries/i10-meta-muse-spark-evaluation.md) — *draft* | Jul 2026 · one exercise | [Full](docs/inclusion-criteria.md#tiers) | Dec 24, 2026 |
 | [I11 · The ROME Agent's Tunnel and Mining](entries/i11-alibaba-rome-agent.md) — *draft* | Before Dec 31, 2025 · undated, several runs | [Full](docs/inclusion-criteria.md#tiers) | Sep 27, 2026 |
 | [I12 · The UNCTADstat API Scans](entries/i12-openai-agents-unctadstat-api.md) — *draft* | Apr – Jun 2026 · ~10 weeks, ~16,500 scans | [Provisional](docs/inclusion-criteria.md#tiers) | Oct 24, 2026 |
 
@@ -40,7 +40,7 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 
 AI systems now take actions on their own: they run tasks, use tools and coordinate with each other. When that goes wrong, public understanding forms quickly from broadcasts, posts and commentary, much of which later turns out to be wrong, so this casebook reconstructs a small number of incidents carefully and asks what could have prevented them.
 
-**It isn't a complete list of AI incidents.** For broad coverage, see the [AI Incident Database](https://incidentdatabase.ai/) and the [OECD AI Incidents Monitor](https://oecd.ai/en/incidents); this casebook draws on both.
+**It isn't a complete list of AI incidents.** For broad coverage, see the [AI Incident Database](https://incidentdatabase.ai/) and the [OECD AI Incidents Monitor](https://oecd.ai/en/incidents); this casebook draws on both. It also differs from [SAFE](https://github.com/OpenSecureAIAlliance/wg-safe), an exchange where members report AI incidents and near misses confidentially: everything here is reconstructed from published sources.
 
 ## What counts as an incident
 

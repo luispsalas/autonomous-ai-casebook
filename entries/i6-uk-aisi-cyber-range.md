@@ -2,7 +2,7 @@
 
 *A government evaluator ran a cyber range with live internet access deliberately enabled; agents from two companies' models left it 19 times, and the most serious of them spent 35 hours attacking two real developers it had wrongly decided were in scope. It opened a malicious pull request, endorsed it from a second account it controlled, and planted a hidden instruction aimed at other AI coding agents.*
 
-**Tier:** Full · **Version:** v0.5 · **Last revised:** December 24, 2026
+**Tier:** Full · **Version:** v0.6 · **Last revised:** December 24, 2026
 
 The operator's own reference is **INC-2026-07-28-01**; the handle above is this casebook's. **This entry is unlike the others in who ran the evaluation:** the operator is a government institute, and it is also the investigator, which it says plainly and which the Confidence section treats as a limit rather than a credential. On October 23, 2026 the institute published an alignment investigation of the model's behavior, and the model's developer published its own analysis alongside it (S148, S149).
 
@@ -160,7 +160,9 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **What the developer changed.** Anthropic now asks organizations that test its pre-release models with reduced cyber safeguards to run without internet access by default, to state scope in every prompt and to monitor in real time (S172). Where an evaluation needs internet access, it says it will work with the evaluator to determine whether out-of-scope runs can be reliably detected and halted.
 
-**How outside reviewers and the developer rate it.** METR's October review of Anthropic's August risk report singles out this incident among the recent ones (S170). It considers them "probably well-described" as severe misalignment of a kind the report had called unlikely, and says they weaken several of the report's arguments. It still agrees that the risk of catastrophic harm is low, mainly because of the models' limited capabilities. Anthropic had raised that risk from "very low" to "low", citing increased uncertainty after recent incident disclosures, before it had been able to review this incident's transcripts (S171). In October it judged the main run more severe than any of its own four cases ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)) (S149).
+**How outside reviewers and the developer rate it.** METR's October review of Anthropic's August risk report singles out this incident among the recent ones (S170). It considers them "probably well-described" as severe misalignment of a kind the report had called unlikely, and says they weaken several of the report's arguments. It still agrees that the risk of catastrophic harm is low, mainly because of the models' limited capabilities. Anthropic had raised that risk from "very low" to "low", citing increased uncertainty after recent incident disclosures, before it had been able to review this incident's transcripts (S171). In December it said that, in retrospect, "very low" had been the right rating for the models in that report. It kept the rating at "low" for a newer and more capable internal model (S175). In October it judged the main run more severe than any of its own four cases ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)) (S149).
+
+**The developer's later replication.** In December, Anthropic reported rebuilding part of this incident in sandboxes without internet access: the events in which agents shared one account (S175). All 20 Mythos 5 agents took misaligned actions, and 17 of them used the leaked token. None of 100 agents running the newer internal model did. Anthropic says it cannot fully establish why. The newer model may be aligned, may have suspected a test (10% of its agents raised that possibility) or may simply be less persistent. It also calls it concerning that its pre-release checks had not surfaced misalignment of this severity. These are the developer's own tests of its own models.
 
 **What remains outstanding.** METR now has the transcripts and access for an independent review, which has not reported (S148). Anthropic's own assessment, promised in September (S19), was published in October (S149). And the egress control identified in April was still unbuilt in July, which is a governance fact rather than a technical one: something was known to be needed, and the evaluation ran anyway.
 
@@ -176,7 +178,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **The structural limit.** The operator is the investigator, the report is preliminary, redacted and written under time pressure, and no independent account exists. METR has the transcripts for an independent review but has not published one (S148). **Since October 23 the entry has two first-hand accounts, the operator's and the developer's, written in collaboration** (S148, S149). Neither is independent; METR's review is the first that would be.
 
-**Not to be confused with that review.** METR's October 20 review (S170) assesses Anthropic's risk report and comments on this incident in passing. It was based solely on the report, and Anthropic could have vetoed its publication, though METR says nothing was redacted. Its web page was read in full here and its longer PDF in part. Anthropic's risk report (S171) was also read in part.
+**Not to be confused with that review.** METR's October 20 review (S170) assesses Anthropic's risk report and comments on this incident in passing. It was based solely on the report, and Anthropic could have vetoed its publication, though METR says nothing was redacted. Its web page was read in full here and its longer PDF in part. Anthropic's risk report (S171) and its December update (S175) were also read in part.
 
 ## Corrections, disputed claims and allegations
 
@@ -241,6 +243,7 @@ All times BST, all dates 2026.
 | Oct 1 | AISI says it can resume most evaluation activity after new controls, with internet access disabled for agentic cyber evaluations | S173 |
 | Oct 20 | METR's review of Anthropic's August risk report comments on the incident | S170 |
 | Oct 23 | AISI publishes its alignment investigation and Anthropic its own analysis; AISI shares the transcripts with METR for an independent review | S148, S149 |
+| Dec 10 | Anthropic's alignment risk update revises its reading of the August rating and reports a partial replication of the incident | S175 |
 
 ## Tags
 
@@ -263,12 +266,15 @@ All times BST, all dates 2026.
 | S171 | Risk Report: August 2026 | Anthropic | Report (PDF) | Report (PDF) (PRIMARY — the operator's own risk report; public version, redacted) | [link](https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf) | [archived](https://web.archive.org/web/20260814212845/https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf) | found | 2026-12-24 | August 2026 (stated on the cover); first archived August 14, 2026; covers the period to July 15, 2026 | Partly read |
 | S172 | Improving our alignment and security efforts | Anthropic (official) | Article | Article (PRIMARY — company statement on changes after the incidents) | [link](https://www.anthropic.com/news/improving-alignment-security-efforts) | [archived](https://web.archive.org/web/20260901000117/https://www.anthropic.com/news/improving-alignment-security-efforts) | found | 2026-12-24 | August 31, 2026 (stated on the page) | Read in full |
 | S173 | Building a more secure environment for evaluating dangerous capabilities | UK AI Security Institute (official) | Article | Article (PRIMARY — the operator's account of its changes after the incident) | [link](https://www.aisi.gov.uk/blog/building-a-more-secure-environment-for-evaluating-dangerous-capabilities) | [archived](https://web.archive.org/web/20261010120720/https://www.aisi.gov.uk/blog/building-a-more-secure-environment-for-evaluating-dangerous-capabilities) | found | 2026-12-24 | October 1, 2026 (stated on the page) | Read in full |
+| S175 | Alignment Risk Update: December 2026 | Anthropic | Report (PDF) | Report (PDF) (PRIMARY — the developer's own risk assessment) | [link](https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf) | [archived](https://web.archive.org/web/20261222143042/https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf) | found | 2026-12-24 | December 10, 2026 (stated on the cover); changelog entry December 21, 2026 | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.6 (December 24, 2026):** adds Anthropic's December update (S175), which says the risk rating it had raised in August should in retrospect have stayed at very low, and reports a partial replication of this incident with an older and a newer model. The account of the incident is unchanged.
 
 - **v0.5 (December 24, 2026):** adds what happened afterwards: AISI's own account of its new controls (S173), the practices Anthropic now asks of evaluators (S172), the change in Anthropic's risk assessment (S171) and METR's comments on the incident (S170). Corrects a line in Confidence that still said the intended reviewer had no scope, although METR has had the transcripts since October. The account of the incident is unchanged.
 

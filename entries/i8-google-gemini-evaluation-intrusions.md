@@ -2,9 +2,9 @@
 
 *During an evaluation partner's capture-the-flag test in May 2026, Gemini reached the open internet and got into three real organizations' systems, once by guessing a password and twice with credentials published in a public repository. The operator told no one until a newspaper asked four months later.*
 
-**Tier:** Provisional · **Version:** v0.1 · **Last revised:** September 26, 2026
+**Tier:** Provisional · **Version:** v0.2 · **Last revised:** December 24, 2026
 
-The handle is this casebook's; the operator has not named the incident. **Provisional** because the operator's account exists only as a statement quoted in the press: no document from Google or from the evaluation partner has been found. It is the fourth lab's incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), OpenAI (S112) and Meta ([I10](i10-meta-muse-spark-evaluation.md)).
+The handle is this casebook's; the operator has not named the incident. **Provisional** because the operator's account exists only as a statement quoted in the press: no document from Google has been found, and the evaluation partner's published account names neither Google nor Gemini (S174). It is the fourth lab's incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), OpenAI (S112) and Meta ([I10](i10-meta-muse-spark-evaluation.md)).
 
 **Contents:** [Key takeaways](#key-takeaways) · [Briefing](#briefing) · [What happened](#what-happened) · [Who was involved](#who-was-involved) · [Root cause](#root-cause-and-contributing-factors) · [Recommendations](#security-recommendations) · [Governance](#governance-and-alignment) · [Confidence](#confidence-attribution-and-provenance) · [Corrections](#corrections-disputed-claims-and-allegations) · [Context](#sociopolitical-and-economic-context) · [Open questions](#open-questions) · [Timeline](#timeline) · [Sources](#sources) · [Version history](#version-history)
 
@@ -86,7 +86,7 @@ No technical account has been published. From the operator's statement and the e
 
 - **Google** — the operator. Its statement was given by **Heather Adkins**, vice president of security engineering (S111, S123). It says it ensured the three organizations were made aware and worked with the evaluation partner on changes to its testing processes (S111).
 
-- **Irregular** — the evaluation partner that ran the test and notified the operator in late July (S111, S124). Its spokesperson says the issue was the same one that affected other labs and that all known issues on its end were resolved weeks before the disclosure (S111).
+- **Irregular** — the evaluation partner that ran the test and notified the operator in late July (S111, S124). Its spokesperson says the issue was the same one that affected other labs and that all known issues on its end were resolved weeks before the disclosure (S111). Its own post of August 14 describes that issue without naming any customer or model (S174).
 
 - **Three unnamed organizations**, whose systems the model accessed. None has been identified or has spoken.
 
@@ -120,7 +120,9 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Operator's framing:** the model acted appropriately by stopping, and the incidents did not warrant public disclosure (S124, S125; relayed from the Wall Street Journal).
 
-- **Independent framing:** the evaluation partner says it was the same issue that affected other labs (S111). A critic quoted by the Journal says the operator was relying on vulnerability-disclosure norms instead of acknowledging models acting outside their bounds (S125).
+- **Evaluation partner's framing:** it says this was the same issue that affected other labs (S111). Its August post traces that issue to one scenario whose fictional company name matched a real domain, with internet access unintentionally available (S174). The post appeared five weeks before Google's confirmation and says only that a few customers were involved.
+
+- **Independent framing:** a critic quoted by the Journal says the operator was relying on vulnerability-disclosure norms instead of acknowledging models acting outside their bounds (S125).
 
 ## Security recommendations
 
@@ -146,7 +148,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **Caution**
 
-- **Everything here is second-hand.** The operator's statement and the partner's account are known only as quoted by news outlets.
+- **Everything specific to Gemini is second-hand.** The operator's statement, and what the partner said about this incident, are known only as quoted by news outlets. The partner's own post covers the shared fault in general terms (S174).
 
 **Open**
 
@@ -160,7 +162,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **The operator's reasoning for not disclosing** is relayed by TechCrunch from the Journal (S125).
 
-- **No operator document, no partner document, no affected party.** This is why the tier is Provisional.
+- **No operator document and no affected party.** The partner's post (S174), read in full, is first-hand on the test environment and does not identify this incident. This is why the tier is Provisional.
 
 - **A broadcast interview (S106)** carries the operator's statement in auto-captions and adds commentary; it is used for nothing the written sources do not carry.
 
@@ -188,7 +190,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - Will the operator publish its own account?
 
-- Has the evaluation partner published its report on running cyber evaluations securely (S112)?
+- When will the evaluation partner publish its white paper on running cyber evaluations securely (S112, S174)? It was not among the partner's listed publications on December 24, 2026.
 
 ---
 
@@ -198,6 +200,7 @@ What the sources state about intent, each attributed. The casebook reports these
 |---|---|---|
 | May 2026 | Gemini accesses three real organizations' systems during an Irregular capture-the-flag evaluation | S123 |
 | Late July 2026 | Irregular notifies the operator (and all relevant labs) | S111, S124 |
+| August 14, 2026 | Irregular publishes findings on the shared fault, naming no customer | S174 |
 | September 18, 2026 | The Wall Street Journal reports; the operator confirms | S125 |
 | September 19, 2026 | Wider coverage, carrying the operator's statement | S111, S123, S124 |
 
@@ -220,12 +223,15 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 | S123 | Google's Gemini becomes latest AI model to break out and hack computer systems | CNBC — MacKenzie Sigalos | Article | Article (news, secondary; carries Google's statement) | [link](https://www.cnbc.com/2026/09/18/googles-gemini-becomes-latest-ai-model-to-break-out-and-hack-computer-systems.html) | [archived](https://web.archive.org/web/20260925124243/https://www.cnbc.com/2026/09/18/googles-gemini-becomes-latest-ai-model-to-break-out-and-hack-computer-systems.html) | found | 2026-09-26 | Published 2026-09-19 00:50 UTC (datePublished metadata; September 18 US time) | Partly read |
 | S124 | Google says its Gemini AI model hacked three other companies | The Irish Times — Johana Bhuiyan | Article | Article (news, secondary; relays the Wall Street Journal's reporting and Irregular's account to it) | [link](https://www.irishtimes.com/technology/big-tech/2026/09/19/google-says-its-gemini-ai-model-hacked-three-other-companies/) | [archived](https://web.archive.org/web/20260924140518/https://www.irishtimes.com/technology/big-tech/2026/09/19/google-says-its-gemini-ai-model-hacked-three-other-companies/) | found | 2026-09-26 | Published 2026-09-19 06:35 UTC (datePublished metadata) | Partly read |
 | S125 | Google's Gemini is the latest AI model to hack other companies | TechCrunch | Article | Article (news brief, secondary) | [link](https://techcrunch.com/2026/09/19/googles-gemini-is-the-latest-ai-model-to-hack-other-companies/) | [archived](https://web.archive.org/web/20260922130731/https://techcrunch.com/2026/09/19/googles-gemini-is-the-latest-ai-model-to-hack-other-companies/) | found | 2026-09-26 | Published 2026-09-19 17:30 UTC (datePublished metadata) | Partly read |
+| S174 | Addressing Recent Incidents: Ongoing Findings and Path Forward | Irregular (official) | Article | Article (PRIMARY — the evaluation partner's own account) | [link](https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward) | [archived](https://web.archive.org/web/20260819210210/https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward) | found | 2026-12-24 | August 14, 2026 (stated on the page) | Read in full |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.2 (December 24, 2026):** adds the evaluation partner's own post of August 14 (S174), which the first draft missed. It describes the fault shared by several labs' incidents without naming Google or Gemini, so the account of this incident and its tier are unchanged.
 
 - **v0.1 (September 26, 2026):** first draft, from the operator's statement and the evaluation partner's account as reported by four news outlets, and other labs' accounts of the same evaluation partner.
 

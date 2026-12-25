@@ -106,6 +106,23 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 | **Believed**, **wanted**, **decided** | Describe what an actor's written reasoning says, never inner experience. Entries say so where it matters. |
 | **Near-miss** | An occurrence that fell short of an incident but could foreseeably have become one, where chance or late intervention made the difference and not a control working as designed. It is not a kind of incident, and it does not qualify for an entry. |
 
+## Concepts explained elsewhere
+
+Entries use these technical concepts without explaining them at length. Each has its own page in the [Applied AI Concepts wiki](https://github.com/luispsalas/applied-ai-concepts), by the same author.
+
+| Concept | Why it comes up here |
+|---|---|
+| [Sandboxing](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/sandboxing.md) | The isolation that failed or was missing in several of these incidents |
+| [Prompt injection](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/prompt-injection.md) | Text that an agent reads as an instruction, planted by someone else or by another agent |
+| [Reward hacking](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/reward-hacking.md) | Scoring well without doing the task, the pattern behind I1 |
+| [Multi-agent systems](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/multi-agent-systems.md) | How separate agents come to share work, as in I1, I2 and I6 |
+| [Permission model](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/permission-model-ai.md) | What an agent is allowed to do, and who decides |
+| [Chain-of-thought monitorability](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/chain-of-thought-monitorability.md) | How far a model's written reasoning can be used to catch misbehavior |
+| [Alignment](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/alignment-ai-systems.md) | Whether a system pursues what its operators intended |
+| [Deception](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/deception-ai-systems.md) | What the word can and cannot claim about a model |
+| [Red teaming](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/red-teaming.md) | Testing by attacking, related to the cyber evaluations behind several of these incidents |
+| [AI incident reporting](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/ai-incident-reporting.md) | Who has to report what, to whom and when |
+
 ---
 
 *Conventions agreed September 2026, and applied from that date. **Control incident** was added and **near-miss** reworded in December 2026. Where an earlier entry still uses a word differently, that is a correction to make, not a second convention.*

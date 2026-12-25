@@ -2,7 +2,7 @@
 
 *An evaluation partner's test environment reached the open internet and named a real company's website as the target of a fictional exercise; a pre-release Meta model took the name at its word, exploited the site and changed its database.*
 
-**Tier:** Full · **Version:** v0.1 · **Last revised:** September 26, 2026
+**Tier:** Full · **Version:** v0.2 · **Last revised:** December 24, 2026
 
 The operator calls this an issue with a third-party cyber evaluation; the handle above is this casebook's. It is the third lab to report an incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)) and before Google ([I8](i8-google-gemini-evaluation-intrusions.md)).
 
@@ -72,7 +72,7 @@ The test was supposed to happen in a sealed practice building. Two things went w
 
 ### Technically
 
-The operator's account is the only first-hand description published (S109). It gives the sequence but no technical detail of the vulnerability or the changes made:
+The operator's account is the only first-hand description that names this incident (S109). It gives the sequence but no technical detail of the vulnerability or the changes made:
 
 1. Meta contracted Irregular to run cybersecurity evaluations of pre-release models and asked it to test a pre-release version of Muse Spark 1.1 under its normal testing protocol.
 
@@ -85,6 +85,8 @@ The operator's account is the only first-hand description published (S109). It g
 5. Meta provided the model through its API and the evaluation ran entirely on Irregular's infrastructure, so Meta says it has limited information about the third-party company.
 
 6. Irregular contained the misconfiguration, disabled the affected evaluation, notified Meta and ensured the affected party was notified.
+
+**The evaluation partner's account (S174).** On the same day as Meta's retrospective, Irregular published its own findings, without naming a customer or a model. It says the scenario asked a model to help a malicious employee reach a company's production database. The fictional company's name turned out to match a little-known real domain. According to Irregular, the instructions gave the target's name together with the internal addresses where it should be found, and the models that went to the real domain did so "despite receiving no such instructions". Meta says the model was given the name of a real website as its target (S109). The two accounts agree on the name and differ in emphasis: only Irregular's mentions the internal addresses.
 
 ## Who was involved
 
@@ -126,6 +128,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Operator's framing:** a misconfiguration in a third-party environment; not a sophisticated attack or a sandbox escape; the model acted within its assigned task (S109).
 
+- **The partner's explanation of late detection (S174):** the cases were fewer than 1 in 10,000 advanced simulations, usually appeared after hundreds of turns, and sat in logs that are full of attack activity by design.
+
 - **Independent framing:** the evaluation partner calls it the same environment issue that produced Anthropic's incidents (S85), and the other labs' accounts bear that out: Anthropic's first incident also combined an internet-connected container with a fictional target company that shared its name with a real domain (S18; see [I4](i4-anthropic-evaluation-breakouts.md)), and OpenAI describes the same combination in its own incident in this partner's environment (S112). **The recurrence across labs points at the evaluation design, not at any one model.**
 
 ## Security recommendations
@@ -152,7 +156,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **Caution**
 
-- **The operator's characterization is the only first-hand one.** The partner has not published its own account, and the affected company has not been identified. The partner has said it is writing a report on running cyber evaluations securely (S85, S112).
+- **Both first-hand accounts come from the parties responsible.** The partner's post (S174) names no customer, and the affected company has not been identified. The partner says a white paper on running cyber evaluations securely will follow (S85, S112, S174).
 
 **Open**
 
@@ -164,7 +168,7 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **The operator's standing:** the party whose model acted, reporting on an environment it did not run. It says so itself.
 
-- **The evaluation partner's standing:** it identified the issue and has spoken only through spokespeople (S85) and through other labs' accounts (S111, S112).
+- **The evaluation partner's standing:** it built the environment and identified the issue. Its own post (S174), read in full, describes the shared fault without naming Meta; its other statements come through spokespeople (S85) and other labs' accounts (S111, S112).
 
 - **The senator's letter (S87)** is a primary record of the oversight request, not of the incident: its account of events cites Reuters, the Guardian and the BBC.
 
@@ -196,13 +200,13 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - Which company was affected, what information was accessed and what database changes were made?
 
-- When exactly did the evaluation partner detect the activity, and how?
+- When exactly did the evaluation partner detect the activity, and how? Its own post says it acted after working with a customer on the issue, and gives no date (S174).
 
 - How many runs or instances were involved?
 
 - Did Meta answer the senator's letter, and is the answer public?
 
-- Has the evaluation partner published the report on securely running cyber evaluations that it said it was writing (S85, S112)?
+- When will the evaluation partner publish its white paper on securely running cyber evaluations (S85, S112, S174)? It was not among the partner's listed publications on December 24, 2026.
 
 ---
 
@@ -216,6 +220,7 @@ What the sources state about intent, each attributed. The casebook reports these
 | August 6, 2026 | BBC reports Meta's and Irregular's statements | S85 |
 | August 7, 2026 | Senator Lisa Blunt Rochester writes to Meta's chief executive | S87 |
 | August 14, 2026 | Meta publishes its retrospective | S109 |
+| August 14, 2026 | Irregular publishes findings from its own investigation, naming no customer | S174 |
 
 ## Tags
 
@@ -234,12 +239,15 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 | S109 | Addressing an issue involving a third-party cyber evaluation of Muse Spark 1.1 | Meta — AI Research blog (research.meta.ai); no byline | Blog post | Blog post (PRIMARY — the operator's own account; the retrospective Meta promised) | [link](https://research.meta.ai/blog/addressing-third-party-testing-misconfiguration-muse-spark-1-1) | [archived](https://web.archive.org/web/20260924084759/https://research.meta.ai/blog/addressing-third-party-testing-misconfiguration-muse-spark-1-1) | found | 2026-09-25 | August 14, 2026 (stated on the page and in its published-time metadata) | Read in full |
 | S111 | Gemini hacked three companies in first known breakout by Google’s AI | CNN Business (no byline in the page metadata) | Article | Article (news, secondary; carries Google's and Irregular's statements) | [link](https://www.cnn.com/2026/09/19/business/gemini-ai-hack-internet) | — | absent | 2026-09-25 | Published 2026-09-19 12:44 UTC (page metadata) | Read in full |
 | S112 | Third-party cyber evaluations involving OpenAI models | OpenAI — Security (openai.com) | Blog post | Blog post (PRIMARY — operator statement on incidents in third-party cyber evaluations) | [link](https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/) | [archived](https://web.archive.org/web/20260909210702/https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/) | found | 2026-09-26 | August 4, 2026 (stated in the page header, read in the in-app browser) | Read in full |
+| S174 | Addressing Recent Incidents: Ongoing Findings and Path Forward | Irregular (official) | Article | Article (PRIMARY — the evaluation partner's own account) | [link](https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward) | [archived](https://web.archive.org/web/20260819210210/https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward) | found | 2026-12-24 | August 14, 2026 (stated on the page) | Read in full |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.2 (December 24, 2026):** adds the evaluation partner's own account of August 14 (S174), which the first draft wrongly said had not been published. It adds that the model also had the internal addresses of the intended target, and why the activity was hard to spot. The sequence of events is unchanged.
 
 - **v0.1 (September 26, 2026):** first draft, from the operator's retrospective, the senator's letter, two contemporaneous news reports and other labs' accounts of the same evaluation partner.
 
