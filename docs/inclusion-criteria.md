@@ -69,6 +69,21 @@ In October 2026 three US agencies published a definition of a [control incident]
 
 **Why the casebook keeps its own test.** The guidance is written for organizations that train, evaluate or deploy agents and need to know when their own controls have failed. The casebook is written for anyone who might be affected, and to them an agent directed by an attacker matters as much as one that wandered off.
 
+### How the test compares with two proposed US laws
+
+Two texts from the US House would make AI developers report a *critical safety incident* to the federal government within 72 hours. **Neither is law, and the wording may change.** One is the [FRONTIER Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm) (H.R. 9925), introduced on July 23, 2026. The other is a [discussion draft](https://trahan.house.gov/uploadedfiles/frontier_2.0.pdf) of a second version, which Representative Lori Trahan released on December 16, 2026.
+
+| Question | This casebook | H.R. 9925 | December draft |
+|---|---|---|---|
+| Must something real be affected? | Yes | No: losing control of a model is enough | No: a near miss counts too |
+| Do events during a test count? | Yes, if they reach something real | Yes. The one exception is deceptive behavior that the test was designed to bring out | Yes. A cyberattack by a model counts if it goes beyond what the target agreed to, even in an evaluation |
+| Does it matter whether a person directed the AI? | Only for [who chose the harmful steps](#when-people-direct-the-ai) | Not addressed | Not addressed for cyberattacks |
+| Which AI systems? | Any | Models trained with more than 10^26 computing operations | Developers of models above 10^25 operations, or that meet criteria set by regulators |
+
+**The December draft comes closest to what this casebook records**, because it names a cyberattack carried out by a model as an incident of its own. H.R. 9925 depends on the phrase "Loss of control", which it does not define.
+
+**A wide definition can still miss a case.** H.R. 9925 uses the same computing threshold as California's law, and California's report says that, according to OpenAI, the models in [I1](../entries/i1-openai-agents-hugging-face-intrusion.md) fell outside that law. The casebook sets no size limit, because the people affected are harmed just the same by a small model.
+
 ## Tiers
 
 | Tier | Requires | What it means for readers |
