@@ -16,6 +16,8 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 
 **Not used for:** a model's output being merely wrong or unhelpful, with no security consequence.
 
+**The OECD draws the line elsewhere.** Its [definition of an AI incident](https://www.oecd.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en.html) requires that harm has occurred, to health, critical infrastructure, rights, property, communities or the environment. An event that could plausibly lead to such harm is an *AI hazard*. Some of what this casebook calls an incident would be a hazard in those terms, and I6 is an example, since its operator identified no resulting real-world harm. The casebook keeps the security meaning because its entries reconstruct unauthorized actions, and whether harm followed is one of the things each entry reports.
+
 ## Control incident
 
 **Used for:** quoting or applying one definition, from [voluntary guidance](https://www.nist.gov/system/files/documents/2026/10/16/Key_Practices_for_Incident_Readiness_and_Response_in_Super_Intelligence%20_Training_and_Evaluation.pdf) that three US agencies (NIST CAISSI, NSA and CISA) published in October 2026. They define an "SI control incident", where SI stands for *super intelligence*, as an occurrence in which one or more agents "takes significant uninstructed actions that compromise explicit or implicit policies, controls, or security measures imposed by the operator to define the intended task scope or to ensure human oversight". *Uninstructed* means that neither the operator nor an adversary directed the action.
@@ -80,6 +82,8 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 
 **Distinguished from:** the **incident**, which is the occurrence; the **risk**, which is a hazard weighted by likelihood and consequence; and the **vulnerability**, which is a specific defect an actor can exploit. A hazard can sit in place for months and produce nothing, and its being uneventful is not evidence that it is safe.
 
+**Not the OECD's meaning.** The OECD uses *AI hazard* for an event that could plausibly lead to harm, while here a hazard is the condition that makes such an event possible. The [Incident](#incident) section compares the two.
+
 **Why entries name hazards:** the most transferable part of a case is usually the hazard, not the exploit. Another organization cannot reuse a model's specific route, but it can find the same hazard in its own setup.
 
 ## Failure
@@ -140,8 +144,8 @@ Entries use these technical concepts without explaining them at length. Each has
 | [Alignment](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/alignment-ai-systems.md) | Whether a system pursues what its operators intended |
 | [Deception](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/deception-ai-systems.md) | What the word can and cannot claim about a model |
 | [Red teaming](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/red-teaming.md) | Testing by attacking, related to the cyber evaluations behind several of these incidents |
-| [AI incident reporting](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/ai-incident-reporting.md) | Who has to report what, to whom and when |
+| [AI incident reporting](https://github.com/luispsalas/applied-ai-concepts/blob/main/concepts/ai-incident-reporting.md) | Who has to report what, to whom and when. That page uses the OECD's meanings of *incident* and *hazard*, [compared here](#incident) |
 
 ---
 
-*Conventions agreed September 2026, and applied from that date. **Control incident** and **failure** were added and **near-miss** reworded in December 2026. Where an earlier entry still uses a word differently, that is a correction to make, not a second convention.*
+*Conventions agreed September 2026, and applied from that date. **Control incident** and **failure** were added and **near-miss** reworded in December 2026, when the comparison with the OECD's terms was also added. Where an earlier entry still uses a word differently, that is a correction to make, not a second convention.*
