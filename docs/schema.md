@@ -269,6 +269,14 @@ Four parts, in this order: the organizations and people, the models, the agents,
 
 **Why it sits near the end:** The full timeline is detailed and specific, and reads best once the reader knows who was involved. Like a discography at the end of an encyclopedia article about a band, the main events are in the Briefing and the complete record is here for readers who want it.
 
+**Feeds the README's *Active* column.** Work out the period from this table, and update the README when a date here changes it.
+
+- **The period** runs from the earliest known action by the AI to the point its activity stopped. Discovery and disclosure don't count.
+
+- **If the activity was not continuous, say what the period contains.** I4 reads *Apr – Jul 2026 · 6 runs, hours each*. Without the second half it would look like I1, where agents were active for about three months.
+
+- **If no source gives a date, write *Undated* and the day the incident was first made public,** as I13 does. If a source sets a latest possible date, use that, as I11 does with *Before Dec 31, 2025*.
+
 ## Tags — Recommended
 
 **Answers:** How do I find related entries?
