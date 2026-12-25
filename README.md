@@ -121,4 +121,10 @@ The written content is licensed under **[Creative Commons Attribution 4.0 Intern
 
 ## Related
 
-For explanations of the concepts behind these incidents, see the [Applied AI Concepts wiki](https://github.com/luispsalas/applied-ai-concepts).
+This casebook covers what happened in each incident and what could have prevented it. Three other projects cover the rest:
+
+- [Applied AI Concepts](https://github.com/luispsalas/applied-ai-concepts) explains the concepts behind these incidents.
+
+- [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit) covers what to measure and record in your own systems.
+
+- [AI Enablement Toolkit](https://github.com/luispsalas/ai-enablement-toolkit) has templates for setting limits on AI agents and responding to an incident.
