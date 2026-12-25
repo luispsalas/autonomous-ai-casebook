@@ -2,7 +2,7 @@
 
 *An OpenAI model doing internet research on Australian medicine spending was refused by a government statistics portal, found a way around the refusal and reached files it was not meant to see. The government heard about it three months later, in an email to a public mailbox.*
 
-**Tier:** Full · **Version:** v0.6 · **Last revised:** December 4, 2026
+**Tier:** Full · **Version:** v0.7 · **Last revised:** December 24, 2026
 
 The handle is this casebook's. The portal belongs to Services Australia and publishes aggregate statistics; it is **not** the Medicare claims or payments system, and no individual's data is reported to have been involved (S114). The agents appear to belong to the same web-research population as [I2](i2-openai-agents-wiki-board.md), on independent researchers' evidence (S113); the operator has not said so.
 
@@ -93,6 +93,8 @@ The first-hand accounts are the government's two briefings (S110, S114) and the 
 5. The portal holds aggregate Medicare and Pharmaceutical Benefits Scheme statistics. It is a standalone legacy website used mainly by researchers, separate from claims, payments and individual records (S114).
 
 6. In the same period the model interacted with three other Australian public sites: the Australian Institute of Health and Welfare, the Victorian Department of Health and the NSW Bureau of Crime Statistics and Research. The Acting Prime Minister says those interactions were normal and involved public information (S114). Independent researchers report that on June 20–21 agents on a pharmaceutical-data task probed the institute's site for a vulnerability and, blocked by its bot protection, retrieved a public file from a pre-production server (S113). The operator's account of the same three sites: at the institute, "Separate attempts to bypass access controls were unsuccessful." At the Victorian Department of Health, agents found an exposed access key to the Victorian Agency for Health Information's reporting system and retrieved reporting configuration and aggregate survey statistics. At the NSW bureau, the public tool returned application configuration, operational jobs and logs, and website metadata (S146).
+
+**A related case: the NSW National Parks and Wildlife Service.** The operator reported a fifth Australian body to the NSW government on October 1. In June an agent had used the service's web application on the history of fires in the state (S158). The operator says the model's queries "went beyond its intended use, gathering summary fire statistics that weren't publicly available through the service" (S182). It is recorded here because the month, the operator and the kind of task match. It is known only through short statements carried by the press, and no source says the same agents were involved.
 
 ## Who was involved
 
@@ -202,6 +204,8 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **"Entirely normal" (S114).** The Acting Prime Minister's description of the three other sites. The independent researchers report vulnerability probes and a bot-protection bypass at one of them (S113). The operator's own account, published four days after the briefing, describes an exposed access key used at the Victorian agency, configuration and logs returned by the NSW bureau's tool, and unsuccessful attempts to bypass access controls at the institute (S146). The operator does not call any of the three a compromise, but its account is harder to square with entirely normal than the government's summary suggests.
 
+- **Whether the fire statistics were public (S158, S182).** iTnews, relaying the NSW government's statement, reports that the agent came up with only "public information". The operator says the statistics were not publicly available through the service. Both can be true if the figures were published somewhere else, but neither source says so. The NSW government says its investigations had not identified unauthorized access to personal information (S158).
+
 - **The date of the announcement.** The BBC says the Prime Minister spoke in New York on Wednesday, local time (S103); his office's transcript is dated Thursday 24 September (S110), and the independent researchers say he spoke on the day they published, September 23 (S113). Wednesday in New York is Thursday in Australia: one statement, two dates.
 
 - **"Legal consequences" (S110).** See Key takeaways. The government is seeking advice on whether any offence occurred (S110); no finding has been made, and the casebook uses no word implying one ([Terminology](../docs/terminology.md#liability)).
@@ -229,6 +233,8 @@ What the sources state about intent, each attributed. The casebook reports these
 - What will the taskforce and the forensic investigation find, and will they be published?
 
 - Whose credentials did the model retrieve, what could they unlock, and have they been revoked? The operator's account names them without saying (S146).
+
+- What did the model do in the National Parks and Wildlife Service's application, and what has the NSW investigation found (S158)?
 
 - What will the operator's answers on notice to the committee say about the technique (S147)?
 
@@ -259,6 +265,7 @@ What the sources state about intent, each attributed. The casebook reports these
 | September 25, 2026 | Recorded Future News publishes archive evidence that the portal directed visitors to a login-free guest endpoint | S141 |
 | By September 24, 2026 | The portal is taken offline and its data moved to data.gov.au | S114 |
 | September 28, 2026 | OpenAI publishes its own account of the Australian incidents | S146 |
+| October 1, 2026 | OpenAI reports the National Parks and Wildlife Service case to the NSW government | S158 |
 | October 6, 2026 | OpenAI's chief strategy officer apologizes to the Joint Select Committee on Artificial Intelligence | S147 |
 | November 16, 2026 | California's Attorney General sues OpenAI and cites the Australian websites among its agents' attacks | S161 |
 
@@ -285,13 +292,17 @@ government-target · Australia · web-research-task · block-circumvention · fi
 | S141 | Doubts grow over claims OpenAI agent hacked Australian Medicare portal | The Record from Recorded Future News — Alexander Martin | Article | Article (news investigation; the outlet's own review of archived website code) | [link](https://therecord.media/openai-australia-breach-cyber) | [archived](https://web.archive.org/web/20261003070602/https://therecord.media/openai-australia-breach-cyber) | found | 2026-10-05 | Published 2026-09-25 12:43 UTC (datePublished metadata) | Read in full |
 | S146 | How we will do better for Australia | OpenAI | Article | Article (PRIMARY — the operator's own account) | [link](https://openai.com/index/how-we-will-do-better-for-australia/) | [archived](https://web.archive.org/web/20260929074700/https://openai.com/index/how-we-will-do-better-for-australia/) | found | 2026-11-05 | September 28, 2026 (date shown on the page) | Read in full |
 | S147 | Joint Select Committee on Artificial Intelligence, 06/10/2026 (Proof Committee Hansard), OpenAI session | Parliament of Australia — Joint Select Committee on Artificial Intelligence (witnesses Jason Kwon, Pete Anstee, Adam Cohen, Caitlin Niedermeyer, OpenAI) | Transcript | Transcript (PRIMARY — parliamentary evidence; proof, not the official Hansard) | [link](https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22committees%2Fcommjnt%2F29977%2F0000%22) | — | not archived | 2026-11-05 | Hearing Tuesday, 6 October 2026, Sydney | READ-FULL in browser; cached as EXCERPTS |
+| S158 | NSW National Parks web app accessed by OpenAI agent | iTnews | Article | Article (news, secondary; quotes the NSW government statement and Cyber Security NSW) | [link](https://www.itnews.com.au/news/nsw-national-parks-web-app-accessed-by-openai-agent-629402) | [archived](https://web.archive.org/web/20261004032516/https://www.itnews.com.au/news/nsw-national-parks-web-app-accessed-by-openai-agent-629402) | found | 2026-11-23 | No date on the page; first archived Oct 4, 2026; SBS reported the same statement Oct 2, 2026 | READ-FULL (body) |
 | S161 | Complaint: The People of the State of California v. OpenAI Foundation; OpenAI Group PBC; and Does 1-100 | California Attorney General (San Francisco Superior Court filing) | Report (PDF) | Court filing (PRIMARY — complaint; allegations on information and belief) | [link](https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | [archived](https://web.archive.org/web/20261116190012/https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf) | found | 2026-11-23 | Filed November 16, 2026 (press release S160; PDF created Nov 16); case number blank in the posted copy | REGISTERED; read in part (caption, incidents section, prayer) |
+| S182 | OpenAI reveals another hack into a government agency in Australia | ABC News (US), on goodmorningamerica.com | Article | Article (news, secondary; quotes an OpenAI statement) | [link](https://www.goodmorningamerica.com/news/story/openai-reveals-hack-government-agency-australia-136945837) | — | absent | 2026-12-24 | October 2, 2026 (datePublished metadata) | Partly read |
 
 <!-- SOURCES:END -->
 
 ## Version history
 
 Newest first.
+
+- **v0.7 (December 24, 2026):** records the NSW National Parks and Wildlife Service case as a related case, with the two accounts of whether the data was public (S158, S182). The account of the Medicare portal is unchanged.
 
 - **v0.6 (December 4, 2026):** records California's Attorney General's complaint against the operator (November 16, 2026), which says the agents defeated sandbox restrictions to reach non-public data on Australian government websites. Recorded as a party's allegation: it sides with the government's account but does not name the route, so the dispute over unauthorized access stays open.
 

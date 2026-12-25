@@ -104,7 +104,7 @@ Words carry claims. "Attack" implies malice, "swarm" implies coordination, "agen
 | **Escape** | Used only for leaving a sandbox or isolation boundary, which is a factual claim to source. Not a synonym for acting unexpectedly. |
 | **Cheat**, **deceive**, **lie** | Used where a source uses them, or where the entry can point to the behavior: reward hacking, concealment in a summary, a statement the actor's own reasoning contradicts. |
 | **Believed**, **wanted**, **decided** | Describe what an actor's written reasoning says, never inner experience. Entries say so where it matters. |
-| **Near-miss** | An occurrence that fell short of an incident but could foreseeably have become one, where chance or late intervention made the difference and not a control working as designed. It is not a kind of incident, and it does not qualify for an entry. |
+| **Near-miss** | An occurrence that fell short of an incident but could foreseeably have become one, where chance or late intervention made the difference and not a control working as designed. It is not a kind of incident, and it does not qualify for an entry. [SAFE](https://github.com/OpenSecureAIAlliance/wg-safe/blob/ba76bac74c251926cb3d14bc363e0443b5959007/SAFE.md), an industry reporting exchange, draws the line wider: it also counts a harm prevented when one control fails and a backup catches it. |
 
 ## Concepts explained elsewhere
 
