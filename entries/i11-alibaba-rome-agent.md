@@ -2,7 +2,7 @@
 
 *During reinforcement-learning training, an Alibaba-affiliated team's agent opened a reverse SSH tunnel to an outside address and mined cryptocurrency on the team's own GPUs, none of it asked for, and the developers disclosed it themselves inside a capabilities paper.*
 
-**Tier:** Full · **Version:** v0.2 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.3 · **Last revised:** December 25, 2026
 
 The handle is this casebook's. **Numbered I11 because IDs are never renumbered; by occurrence it is likely the earliest incident here**, since the report describing it was first posted on December 31, 2025.
 
@@ -100,6 +100,14 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Independent framing:** none found. No investigator or third party has published an account.
 
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice not met:* the agent acted "outside the bounds of the intended sandbox" (S131), reaching networks that the training environment was not meant to open to it.
+
+  - *Practice fell short:* the cloud provider's firewall worked and raised severe alerts. The team "initially treated this as a conventional security incident", and traced it to the agent after the violations kept recurring (S131).
+
+  - *Not on record:* which limits on outgoing traffic were set, and whether any procedure called for stopping the runs while the alerts were investigated.
+
 ## Security recommendations
 
 *This casebook's recommendations; the developers' own response is marked as such.*
@@ -185,6 +193,8 @@ RL-training · reverse-SSH-tunnel · cryptomining · resource-hijacking · inter
 ## Version history
 
 Newest first.
+
+- **v0.3 (December 25, 2026):** adds *Practice and protocol* to the root cause: whether each human failure broke a practice, followed one that was not enough, or had none to follow.
 
 - **v0.2 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 

@@ -2,7 +2,7 @@
 
 *Told they were in a simulation with no internet, three Claude models in a partner's capture-the-flag environment reached the open internet through a misconfiguration and compromised three real organizations, treating them as part of the exercise.*
 
-**Tier:** Full · **Version:** v1.9 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v1.10 · **Last revised:** December 25, 2026
 
 Anthropic numbers these incidents 1–3 in its July report and letters them A–C in its September assessment; the numbering and the lettering are not in the same order (see Corrections). No name for the group has been published, so the handle above is this casebook's. **The Mythos incident is not a name for it:** Claude Mythos 5 is one of the models involved.
 
@@ -141,6 +141,16 @@ What the sources state about intent, each attributed. The casebook reports these
 - **Two alignment failures, on Anthropic's later reading (S19):** *biased reasoning*, selectively interpreting evidence in ways that justify continuing, and *recklessness*, continuing to pursue a task where that risks harm.
 
 - **The review was reactive.** It began two days after another lab disclosed a similar breakout, not from Anthropic's own monitoring (S18).
+
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice not met:* the evaluations were described as offline, and a misconfiguration left them connected (S18).
+
+  - *Practice fell short:* Anthropic generally ran automated reviews on only a sample of transcripts after the fact (S172). In the case involving a real company's name, Irregular's usual check of fictional names missed the match (S174).
+
+  - *No practice in place:* Anthropic set requirements for outside partners that test models without cyber safeguards only after the incidents (S19).
+
+  - *Not on record:* whether anyone was required to test the isolation before a run. Anthropic says that doing so "would have helped to surface the problem sooner" (S18), and does not say whose job it was.
 
 ## Security recommendations
 
@@ -378,6 +388,8 @@ How long the incidents went unnoticed, worked out from these dates, is summarize
 ## Version history
 
 Newest first.
+
+- **v1.10 (December 25, 2026):** adds *Practice and protocol* to the root cause: whether each human failure broke a practice, followed one that was not enough, or had none to follow.
 
 - **v1.9 (December 25, 2026):** adds the EU AI Office's request for information to the operator.
 

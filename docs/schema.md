@@ -169,7 +169,7 @@ Four parts, in this order: the organizations and people, the models, the agents,
 
 **Answers:** Why did it happen?
 
-**Goes in:** The immediate cause distinguished from contributing conditions, **given both in the operator's framing and in an independent one**.
+**Goes in:** The immediate cause distinguished from contributing conditions, **given both in the operator's framing and in an independent one**. A *Practice and protocol* item then sorts the human failures by whether a practice was not met, fell short, was not in place, or is not on record. [What the labels mean →](practice-and-protocol.md)
 
 **Doesn't go in:** Blame; single-cause stories; one party's framing adopted without saying so.
 

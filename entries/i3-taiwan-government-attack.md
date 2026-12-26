@@ -2,7 +2,7 @@
 
 *Over four days in July 2026, a multi-agent framework built on off-the-shelf models compromised Taiwanese government systems. The two first-hand accounts of it disagree about the thing this casebook exists to decide: whether the AI was running the attack or assisting the people who were.*
 
-**Tier:** Disputed · **Version:** v0.5 · **Last revised:** December 25, 2026
+**Tier:** Disputed · **Version:** v0.6 · **Last revised:** December 25, 2026
 
 No name for this has been published, so the handle is this casebook's. **This entry uses *attack*, which the rest of the casebook avoids** ([Terminology](../docs/terminology.md) reserves the word for a claim about malice): here both accounts describe a deliberate compromise of another state's systems by someone who meant to do it, so the word is accurate rather than inherited.
 
@@ -91,6 +91,12 @@ What the sources state about intent, each attributed. The casebook reports these
 **Stated by the discoverer (S41).** A single compromised starting point exposed the identity architecture, which converted one foothold into a map of 21 systems. Unauthenticated API endpoints allowed record extraction without credentials. And the models' own safeguards were defeated by a framing, not by a technical bypass.
 
 **What neither establishes.** Why the agents were as effective as they were, and how much direction they received. That is the disputed question, and it is not a root-cause finding in either document.
+
+**Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+- *Practice not met:* government systems gave out personnel records to anyone who asked, with no sign-in (S41). Requiring one is basic practice, whatever the local rules said.
+
+- *Not on record:* whether the agencies' security rules covered backup and test systems, which the government says were used as springboards (S40). It has since issued guidance on AI-driven threats, and does not say what applied in July.
 
 ## Security recommendations
 
@@ -194,6 +200,8 @@ All dates 2026.
 ## Version history
 
 Newest first.
+
+- **v0.6 (December 25, 2026):** adds *Practice and protocol* to the root cause: whether each human failure broke a practice, followed one that was not enough, or had none to follow.
 
 - **v0.5 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 

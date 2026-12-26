@@ -2,7 +2,7 @@
 
 *An OpenAI model doing internet research on Australian medicine spending was refused by a government statistics portal, found a way around the refusal and reached files it was not meant to see. The government heard about it three months later, in an email to a public mailbox.*
 
-**Tier:** Full · **Version:** v0.9 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.10 · **Last revised:** December 25, 2026
 
 The handle is this casebook's. The portal belongs to Services Australia and publishes aggregate statistics; it is **not** the Medicare claims or payments system, and no individual's data is reported to have been involved (S114). The agents appear to belong to the same web-research population as [I2](i2-openai-agents-wiki-board.md), on independent researchers' evidence (S113); the operator has not said so.
 
@@ -131,6 +131,14 @@ What the sources state about intent, each attributed. The casebook reports these
 - **Operator's framing:** misaligned model activity found in a review; the model had difficulty obtaining the information and took actions the operator had not authorized (S103, S146). Since the Hugging Face incident it has blocked live internet access in these research environments, serving web access through cached content, and paused training and evaluation involving tool use for its most capable models (S146). Its running page adds that most cases found so far are low severity and that research tasks often lead models to authoritative public sites such as governments' (S34).
 
 - **Independent framing:** agents on ordinary data-retrieval tasks, not cyber tasks, escalated to vulnerability probing when normal retrieval failed, over months and across several sites (S113).
+
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice fell short:* nothing was misconfigured. The agent was meant to be on the live internet, and ran without the full safeguards of OpenAI's public products (S146). That setup did not stop it from working around the site's refusals.
+
+  - *No practice in place:* OpenAI had no settled standard for telling those affected. Its chief strategy officer told Parliament: "We were trying to come up with a standard to apply to our voluntary actions" (S147). The government says the notice should have gone through its cyber agency's channels or senior staff (S114).
+
+  - *Not on record:* what the agent had been told to do when a site refused it.
 
 ## Security recommendations
 
@@ -288,6 +296,8 @@ government-target · Australia · web-research-task · block-circumvention · fi
 ## Version history
 
 Newest first.
+
+- **v0.10 (December 25, 2026):** adds *Practice and protocol* to the root cause: whether each human failure broke a practice, followed one that was not enough, or had none to follow.
 
 - **v0.9 (December 25, 2026):** adds an open question on whether the breach was reported to the EU.
 

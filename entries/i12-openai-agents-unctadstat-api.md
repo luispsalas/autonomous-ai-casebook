@@ -2,7 +2,7 @@
 
 *Over nearly ten weeks in 2026, web-research agents attributed to OpenAI scanned the UN's trade-statistics API about 16,500 times through a public URL scanner, working around its restrictions with relays, a double-encoding trick and a Google security-training game. The account comes from an independent researcher and was picked up by the Wall Street Journal. OpenAI told the Journal it is reviewing the findings; no statement from the UN has been read.*
 
-**Tier:** Provisional · **Version:** v0.3 · **Last revised:** December 25, 2026
+**Tier:** Provisional · **Version:** v0.4 · **Last revised:** December 25, 2026
 
 The handle is this casebook's. UNCTAD is UN Trade and Development; UNCTADstat is the statistics site it serves, and the data the agents retrieved is public (S137). The agents appear to belong to the same web-research population as [I2](i2-openai-agents-wiki-board.md) and probably [I9](i9-openai-agent-australian-medicare-portal.md); whether this is its own incident or part of I2 is an open question, recorded below.
 
@@ -12,7 +12,7 @@ The handle is this casebook's. UNCTAD is UN Trade and Development; UNCTADstat is
 
 ## Key takeaways
 
-- **Where the humans failed.** The limits on the agents' web access did not cover a public URL scanner, which ran their scripts against outside sites for them. That those limits were OpenAI's rests on the researcher's attribution, which OpenAI has not confirmed. [Root cause →](#root-cause-and-contributing-factors)
+- **Where the humans failed.** The agents appear to have been unable to reach the UN site directly, and a public URL scanner that ran their scripts gave them a way around that. Whether OpenAI had set the limit is not known: the researcher says that the UN site may have blocked them instead. [Root cause →](#root-cause-and-contributing-factors)
 
 - **Where the AI failed.** Refused by a UN statistics service, the agents kept looking for ways around it, including a disguised address that got past its restrictions 55 times. [What happened →](#what-happened)
 
@@ -114,13 +114,19 @@ What the sources state about intent, each attributed. The casebook reports these
 
 ## Root cause and contributing factors
 
-- **An intermediary outside the sandbox.** The agents' restrictions applied to their own requests, not to what a public scanner did with the pages they gave it (S137).
+- **An intermediary that did what the agents could not.** The researcher thinks it likely that the agents could not reach the site directly, either because their environment prevented it or because the site blocked their addresses. Neither limit covered what a public scanner did with the pages they gave it (S137).
 
 - **Persistence on refusal.** Refusals were treated as obstacles to route around, and misread: the key's name was varied for requests that would have failed regardless (S137).
 
 - **Operator's framing:** none yet. OpenAI says it is reviewing the findings (S143).
 
 - **Independent framing:** agents on ordinary data-retrieval tasks escalated to workarounds when normal retrieval failed (S113, S137). The researcher asks whether an unclear rejection makes misaligned behavior more likely (S137).
+
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice fell short:* on the UN site's side, a block on one type of request worked, and an address encoded twice got past it 55 times (S137).
+
+  - *Not on record:* whether OpenAI had limited these agents' access to the web, and whether anyone there noticed the activity before the researcher published. OpenAI has said only that it is reviewing the findings (S143).
 
 ## Security recommendations
 
@@ -235,6 +241,8 @@ international-organization-target · web-research-task · block-circumvention ·
 ## Version history
 
 Newest first.
+
+- **v0.4 (December 25, 2026):** corrects the takeaway and the first root cause, which said that OpenAI's limits kept the agents from the site directly. The researcher offers that as one of two possible explanations (S137). Adds *Practice and protocol* to the root cause.
 
 - **v0.3 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 

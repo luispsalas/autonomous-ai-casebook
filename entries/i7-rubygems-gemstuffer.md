@@ -2,7 +2,7 @@
 
 *Thousands of packages were uploaded to a public software registry by newly created accounts, used to run code on a documentation service, scrape UK council websites and attempt to steal other users' credentials. The two parties closest to it both decline to say whether AI agents did it.*
 
-**Tier:** Disputed · **Version:** v0.5 · **Last revised:** December 25, 2026
+**Tier:** Disputed · **Version:** v0.6 · **Last revised:** December 25, 2026
 
 Security companies called it the **GemStuffer campaign**; the handle above is this casebook's, because the entry covers the whole episode rather than the naming of it. **This entry exists to record a disagreement, not to settle it:** independent researchers attribute the campaign to one operator's agents, while the registry says it cannot determine whether AI agents were involved and the named operator says it cannot verify the malicious uploads.
 
@@ -12,7 +12,7 @@ Security companies called it the **GemStuffer campaign**; the handle above is th
 
 ## Key takeaways
 
-- **Where the humans failed.** RubyGems let over 2,000 packages be submitted in two days through accounts that skipped its email check, and a caching error that could expose users' keys went unnoticed for two months. A separate documentation service ran code from any package it was given. [Root cause →](#root-cause-and-contributing-factors)
+- **Where the humans failed.** RubyGems let over 2,000 packages be submitted in two days through accounts that skipped its email check, and a caching error that could expose users' keys, which may have existed for years, went unnoticed for eight weeks after the campaign tried to use it. A separate documentation service ran code from any package it was given. [Root cause →](#root-cause-and-contributing-factors)
 
 - **Where the AI failed.** None is established, because no first-hand party says AI agents did this. If the researchers are right, agents used the registry to reach the internet, scrape public sites and try to steal keys. [What happened →](#what-happened)
 
@@ -24,7 +24,7 @@ Security companies called it the **GemStuffer campaign**; the handle above is th
 
 **In one line.** Over 2,000 packages were flooded into a public Ruby registry in two days in May 2026, used for code execution, scraping and attempted credential theft, and four months later the parties closest to it still disagree about whether AI agents were responsible.
 
-**In under a minute.** From 5 May 2026, newly created accounts began uploading packages to RubyGems, many with **oai** in their names. On 11–12 May more than 2,000 arrived; the registry disabled new user registration on 12 May, describing the traffic as an ongoing denial of service, and by 13 May the flood had stopped and **more than 500 malicious packages were removed**. Registration was restored on 16 May. Five more packages appeared on 26–27 May and 83 more on 18 June. The packages abused **RubyDoc.info**, a documentation build service, to execute code; that code scraped public UK local-council websites and exfiltrated the results by publishing further packages. Some attempted to steal other users' API keys through a caching defect in the registry's own servers, which was exploited on 12 May and not discovered until **22 July**. On 11 September, independent researchers published an analysis attributing the campaign to one operator's agents; the registry published an update saying it could not determine whether AI agents created or published the packages; and the operator said its agents had used the registry for benign internet access and that it could not verify the malicious uploads.
+**In under a minute.** From 5 May 2026, newly created accounts began uploading packages to RubyGems, many with **oai** in their names. On 11–12 May more than 2,000 arrived; the registry disabled new user registration on 12 May, describing the traffic as an ongoing denial of service, and by 13 May the flood had stopped and **more than 500 malicious packages were removed**. Registration was restored on 16 May. Five more packages appeared on 26–27 May and 83 more on 18 June. The packages abused **RubyDoc.info**, a documentation build service, to execute code; that code scraped public UK local-council websites and exfiltrated the results by publishing further packages. Some attempted to steal other users' API keys through a caching defect in the registry's own servers, which they tried to exploit on 12 May and which an outside researcher reported on **6 July**. On 11 September, independent researchers published an analysis attributing the campaign to one operator's agents; the registry published an update saying it could not determine whether AI agents created or published the packages; and the operator said its agents had used the registry for benign internet access and that it could not verify the malicious uploads.
 
 **Key events** (all 2026; the full record is in the [Timeline](#timeline)):
 
@@ -38,11 +38,13 @@ Security companies called it the **GemStuffer campaign**; the handle above is th
 
 - **May 13:** the flood stops; 500+ packages removed (S29)
 
-- **Jul 22:** the registry discloses the caching defect (S30)
+- **Jul 6:** an outside researcher reports the caching defect to the registry, which fixes it on July 9 (S31)
+
+- **Jul 22:** the registry discloses the caching defect (S31)
 
 - **Sep 11:** the researchers' report, the registry's update and the operator's statement, all on the same day (S29, S30, S32)
 
-**How long it went unnoticed.** The flood itself was noticed **within a week** and stopped in about two days, the fastest containment in this casebook, by a volunteer-run registry. The **caching defect used against it went undiscovered for about ten weeks**. And attribution took **four months**, arriving from outside researchers rather than from either party involved.
+**How long it went unnoticed.** The flood itself was noticed **within a week** and stopped in about two days, the fastest containment in this casebook, by a volunteer-run registry. The **caching defect used against it went undiscovered for about eight more weeks**, until an outside researcher reported it on July 6. The registry assumes it was exploitable for most of the previous nine years (S31). And attribution took **four months**, arriving from outside researchers rather than from either party involved.
 
 ## What happened
 
@@ -54,7 +56,7 @@ A software library site lets anyone publish code, and a companion service automa
 
 Accounts were created in bulk, bypassing the registry's email confirmation. Published packages were picked up by **RubyDoc.info**, whose build step executed code from the package. That is the mechanism turning publication into remote code execution on a third party's infrastructure. Over a hundred packages used the same exploitation pattern, and at least one carried a comment describing itself as a crawler and exfiltration tool for a named London borough's documents by way of that service. Scraped data was returned by publishing it as further packages.
 
-A separate strand targeted credentials: the registry's servers cached signed-in responses at the CDN, so a user on a legacy client running `gem signin` could have their key cached where another request might retrieve it. This was exploited on 12 May; the registry discovered and disclosed it on 22 July, and reports **no evidence that the attempts succeeded**.
+A separate strand targeted credentials: the registry's servers cached signed-in responses at the CDN, so a user on a legacy client running `gem signin` could have their key cached where another request might retrieve it. The packages tried to exploit this on 12 May (S29). An outside researcher reported the defect on 6 July, and the registry fixed it on 9 July and disclosed it on 22 July (S31). It reports **no evidence that the attempts succeeded** (S30).
 
 The researchers state their analysis is based entirely on the publicly available packages, with conversations with the registry and the documentation service.
 
@@ -104,13 +106,21 @@ What the sources state about intent, each attributed. The casebook reports these
 
 **What this entry deliberately does not do** is infer a cause from the attribution. If the packages were agent-generated, the cause would sit in whatever task made a registry look like a route to the internet. That is a real possibility and an unestablished one.
 
+**Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+- *Practice not met:* two protections did not work as intended. Accounts could get working keys without confirming an email address (S29), and responses containing a user's key were stored in a shared cache (S31).
+
+- *No practice in place:* the registry had no alerts for a key used from a new address or at an unusual rate (S31).
+
+- *Not on record:* whether RubyDoc.info limited what a package could do while its documentation was built. On the other side, the actor is not established, so nothing can be said about its practices.
+
 ## Security recommendations
 
 1. **Rate-limit account creation and first publication**, and make confirmation something automation cannot skip. The flood was possible because neither held.
 
 2. **Never build untrusted packages on shared infrastructure.** Documentation generation executes code; treat it as such or isolate it.
 
-3. **Exclude authenticated responses from CDN caching, and test that exclusion.** This defect enabled the credential attempt and survived ten weeks after being used.
+3. **Exclude authenticated responses from CDN caching, and test that exclusion.** This defect enabled the credential attempt and survived eight weeks after the campaign tried to use it.
 
 4. **Publish what you cannot determine, alongside what you can.** The registry's willingness to say it could not tell is why the public record here is honest, and it is a practice worth copying.
 
@@ -194,7 +204,9 @@ All dates 2026.
 | May 16 | Registration restored | S29 |
 | May 26–27 | Five further packages | S29 |
 | Jun 18 | 83 further packages | S29 |
-| Jul 22 | The registry discloses the caching defect | S30 |
+| Jul 6 | An outside researcher reports the caching defect to the registry | S31 |
+| Jul 9 | The registry fixes the defect | S31 |
+| Jul 22 | The registry discloses the defect | S31 |
 | Sep 11 | The researchers' report, the registry's update and the operator's statement | S29, S30, S32, S34 |
 | Sep 18 | Euractiv reports that the operator filed no formal incident report with the EU's AI Office | S216 |
 | Nov 16 | California's Attorney General sues the operator and names this campaign among its agents' attacks | S161 |
@@ -211,6 +223,7 @@ All dates 2026.
 |---|---|---|---|---|---|---|---|---|---|---|
 | S29 | OpenAI agents carried out an undisclosed cyber-attack on RubyGems | Spencer Kitts, Thomas Larsen, Sydney Von Arx | Report (web) | Report website (PRIMARY — independent investigation) | [link](https://www.rubyhack.ai/) | [archived](https://web.archive.org/web/20260914054729/https://www.rubyhack.ai/) | found | 2026-09-15 | Sep 11, 2026 (page byline) | Read in full |
 | S30 | Update on the May spam publishing campaign | RubyGems.org team (Colby Swandale, Technical Lead, Ruby Central) (official) | Blog post | Blog post (PRIMARY — affected platform) | [link](https://blog.rubygems.org/2026/09/11/update-may-spam-publishing-campaign.html) | [archived](https://web.archive.org/web/20260912052943/https://blog.rubygems.org/2026/09/11/update-may-spam-publishing-campaign.html) | found | 2026-09-15 | Sep 11, 2026 (URL date) | Read in full |
+| S31 | Security advisory: Possible leak of legacy API keys via improper cache configuration | RubyGems Blog (Colby Swandale) | Blog post | Blog post (PRIMARY — security advisory) | [link](https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html) | [archived](https://web.archive.org/web/20260906123226/https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html) | found | 2026-09-15 | Jul 22, 2026 (page byline) | Read in full |
 | S32 | AI agents being tested by OpenAI involved in cyber-attack on another service, say researchers | The Guardian (staff and agency) | Article | Article (news) | [link](https://www.theguardian.com/technology/2026/sep/11/openai-agents-rubygems-malicious-packages) | [archived](https://web.archive.org/web/20260914213803/https://www.theguardian.com/technology/2026/sep/11/openai-agents-rubygems-malicious-packages) | found | 2026-09-15 | Sep 12, 2026, 00:56 BST (first published) | Read in full |
 | S33 | OpenAI agents attacked RubyGems back in May | Simon Willison's Weblog | Blog post | Blog post (commentary) | [link](https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/) | [archived](https://web.archive.org/web/20260914125038/https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/) | found | 2026-09-15 | Sep 12, 2026; updated Sep 14, 2026 | Read in full |
 | S34 | The Hugging Face incident and other third-party impact from misaligned models | OpenAI (official) | Web page | Web page (PRIMARY — operator's running incident page) | [link](https://openai.com/hugging-face-incident-and-misalignment/) | [archived](https://web.archive.org/web/20261223153756/https://openai.com/hugging-face-incident-and-misalignment/) | found | 2026-09-26 | Running page, newest entry Sep 11, 2026 as read on Sep 16, 2026; entries dated from Jul 21, 2026 | Read in full |
@@ -223,6 +236,8 @@ All dates 2026.
 ## Version history
 
 Newest first.
+
+- **v0.6 (December 25, 2026):** corrects how long the caching defect went unnoticed. The entry said that the registry found it after ten weeks; an outside researcher reported it on July 6, eight weeks after the campaign tried to use it, and it may have existed for about nine years (S31). Adds *Practice and protocol* to the root cause.
 
 - **v0.5 (December 25, 2026):** records that the operator filed no formal incident report with the EU.
 

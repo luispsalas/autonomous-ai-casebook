@@ -82,6 +82,18 @@ long bullets for reading, and the pre-push check flags adjacent items.
 
 <!-- Recommended. Operator's framing AND an independent framing. -->
 
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  <!-- Keep only the labels that apply. Cite a source for each. Never infer a missing rule from silence: use *Not on record* instead. Add the entry's row to the table in docs/practice-and-protocol.md. -->
+
+  - *Practice not met:* <a stated rule, described setup or basic practice that was not kept>
+
+  - *Practice fell short:* <what was followed, or worked as set, and was not enough>
+
+  - *No practice in place:* <what nothing covered, by the organization's own account>
+
+  - *Not on record:* <what the sources do not say>
+
 
 ## Security recommendations
 

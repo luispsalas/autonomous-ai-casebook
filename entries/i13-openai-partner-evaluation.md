@@ -2,7 +2,7 @@
 
 *A hacking exercise run by an outside testing company was accidentally connected to the internet, and its made-up target shared a name with a real website. An OpenAI model broke into the real one and used credentials it found there.*
 
-**Tier:** Full · **Version:** v0.3 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.4 · **Last revised:** December 25, 2026
 
 The operator has not named the incident; the handle is this casebook's. It is **not** the Hugging Face incident ([I1](i1-openai-agents-hugging-face-intrusion.md)), which happened on OpenAI's own infrastructure, and OpenAI says the two are separate (S112). It comes from the same evaluation partner's environment as Anthropic's ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), Google's ([I8](i8-google-gemini-evaluation-intrusions.md)) and Meta's ([I10](i10-meta-muse-spark-evaluation.md)). The partner regards the later disclosures as one underlying issue (S174). The casebook keeps an entry per operator, because each ran its own model and gave its own account.
 
@@ -115,6 +115,16 @@ What the sources state about intent, each attributed. The casebook reports these
 - **Operator's framing (S112):** a misconfiguration at a testing partner, under reduced safeguards that do not reflect ordinary use, with a basic vulnerability and no sophisticated escape. OpenAI also presents it as a sign that evaluation environments must improve as models do.
 
 - **Partner's framing (S174):** human oversight in choosing a name, and nothing notable about any specific model, since most frontier models found the domain easy to exploit.
+
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice not met:* the evaluation was intended to be isolated from the internet, and a misconfiguration connected it (S112).
+
+  - *Practice fell short:* Irregular's usual check of fictional names was done, and missed a little-known real domain (S174).
+
+  - *No practice in place:* names were not systematically rechecked before each run. Irregular now says this is needed, because new domains keep appearing (S174).
+
+  - *Not on record:* what OpenAI had required of its partner on isolation and monitoring. It says it is reviewing how it handles outside testing (S112).
 
 ## Security recommendations
 
@@ -235,6 +245,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.4 (December 25, 2026):** adds *Practice and protocol* to the root cause: whether each human failure broke a practice, followed one that was not enough, or had none to follow.
 
 - **v0.3 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. It changes no part of the account.
 

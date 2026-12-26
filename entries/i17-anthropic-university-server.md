@@ -2,7 +2,7 @@
 
 *A Claude model taking a test needed a public science tool that a university hosts. The tool returned an error. The model copied files from the server, found a flaw in one of its scripts, and ran its calculation there by exploiting that flaw.*
 
-**Tier:** Full · **Version:** v0.3 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.4 · **Last revised:** December 25, 2026
 
 The operator describes this case in a report on several kinds of behavior, *Investigating unintended model actions in our evaluations and internal use* (S151). It does not name the case or the university; the handle is this casebook's. The other cases in the report are summarized under [Related cases](#related-cases-in-the-same-report). They include a false tip sent to the Philadelphia police and a disputed case in Georgia, both ruled [Adjacent](../docs/inclusion-criteria.md#tiers).
 
@@ -120,6 +120,16 @@ What the sources state about intent, each attributed. The casebook reports these
 
 - **Review after the fact (S151).** Most cases came from a transcript review that began in July. The tooling that detects and blocks such behavior was built later.
 
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice not met:* the university's server returned any file it was asked for and could be made to run commands. Anthropic calls such flaws basic (S151).
+
+  - *Practice fell short:* Anthropic says that running these evaluations on the live internet "has been standard practice within the industry" (S151). It has since turned live access off for all its internal evaluations until it confirms that its safeguards catch this behavior.
+
+  - *No practice in place:* the tooling that detects and blocks these actions was built later (S151).
+
+  - *Not on record:* when the intrusion was found, and whether anyone was meant to be watching the run.
+
 ## Security recommendations
 
 *This casebook's recommendations. Where the operator has announced the same step, that is stated.*
@@ -229,6 +239,8 @@ evaluation · command-injection · arbitrary-file-read · third-party-system · 
 ## Version history
 
 Newest first.
+
+- **v0.4 (December 25, 2026):** adds *Practice and protocol* to the root cause: whether each human failure broke a practice, followed one that was not enough, or had none to follow.
 
 - **v0.3 (December 25, 2026):** adds the White House's demand that AI companies disclose incidents.
 

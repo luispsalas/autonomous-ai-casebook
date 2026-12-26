@@ -12,7 +12,7 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 
 **Read across the cases:** [What recurs across the incidents →](docs/recommendations.md) — the lessons that appear in more than one entry, and what seventeen entries cannot tell you.
 
-**Broken rule or weak rule?** [When practice fails and when protocol falls short →](docs/practice-and-protocol.md) sorts the human failures in four of the entries by what the record shows.
+**Broken rule or weak rule?** [When practice fails and when protocol falls short →](docs/practice-and-protocol.md) sorts the human failures in every entry by what the record shows.
 
 > [!IMPORTANT]
 > **This casebook is not a complete list.** Incidents that stay inside a company, are reported only in other languages, or happen where few people cover AI are routinely missed. [Why coverage is incomplete →](#coverage-is-incomplete)

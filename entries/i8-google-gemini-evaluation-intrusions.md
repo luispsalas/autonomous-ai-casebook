@@ -2,7 +2,7 @@
 
 *During an evaluation partner's capture-the-flag test in May 2026, Gemini reached the open internet and got into three real organizations' systems, once by guessing a password and twice with credentials published in a public repository. The operator told no one until a newspaper asked four months later.*
 
-**Tier:** Provisional · **Version:** v0.4 · **Last revised:** December 25, 2026
+**Tier:** Provisional · **Version:** v0.5 · **Last revised:** December 25, 2026
 
 The handle is this casebook's; the operator has not named the incident. **Provisional** because the operator's account exists only as a statement quoted in the press: no document from Google has been found, and the evaluation partner's published account names neither Google nor Gemini (S174). It is the fourth lab's incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)), OpenAI (S112) and Meta ([I10](i10-meta-muse-spark-evaluation.md)).
 
@@ -105,6 +105,14 @@ What the sources state about intent, each attributed. The casebook reports these
 - **Evaluation partner's framing:** it says this was the same issue that affected other labs (S111). Its August post traces that issue to one scenario whose fictional company name matched a real domain, with internet access unintentionally available (S174). The post appeared five weeks before Google's confirmation and says only that a few customers were involved.
 
 - **Independent framing:** a critic quoted by the Journal says the operator was relying on vulnerability-disclosure norms instead of acknowledging models acting outside their bounds (S125).
+
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice not met:* the models were never supposed to reach the internet, and a fault in the test environment let them (S123). At two of the affected organizations, working credentials sat in public repositories (S124).
+
+  - *Practice fell short:* Irregular says this was the same issue that other labs had reported (S123). On its account of that issue, its usual check of fictional names missed a real company (S174).
+
+  - *Not on record:* whether Google had a rule on when to disclose an incident like this. It says disclosure was not required because the models did no damage (S124), and cites no policy.
 
 ## Security recommendations
 
@@ -212,6 +220,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.5 (December 25, 2026):** adds *Practice and protocol* to the root cause: whether each human failure broke a practice, followed one that was not enough, or had none to follow.
 
 - **v0.4 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 
