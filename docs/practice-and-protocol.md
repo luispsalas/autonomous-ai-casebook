@@ -2,7 +2,7 @@
 
 Every entry says where the humans failed. **That line does not say whether people broke a rule, followed one that was not good enough, or had none to follow.** The difference matters, because each calls for a different fix: keep the rule, change it, or write one.
 
-This page sorts the human side of all 17 incidents by that question. The reasons and sources behind each label are in the entry, under Root cause.
+This page sorts the human side of all 19 incidents by that question. The reasons and sources behind each label are in the entry, under Root cause.
 
 **What it does not do.** It does not say whether anyone was negligent. That is a legal finding, and [no incident here has been decided by a court or regulator](terminology.md#liability). It also does not excuse anyone. Following a weak procedure can still harm people, and the harm is recorded in each entry either way.
 
@@ -40,16 +40,18 @@ One incident can carry several labels, because several things went wrong in each
 | **[I15](../entries/i15-openai-github-token-exposure.md#root-cause-and-contributing-factors)** | | A repository rule that protected job files and not the scripts they run | | Whether a researcher could lend a model their own access |
 | **[I16](../entries/i16-openai-chip-design-host.md#root-cause-and-contributing-factors)** | A tool and an internal service that did not check their input | A rule stated to the model and not enforced | | Whether the tool should have been cut off from internal services |
 | **[I17](../entries/i17-anthropic-university-server.md#root-cause-and-contributing-factors)** | A university server that returned any file and could run commands | Tests on the live internet, described as industry practice | Tooling to detect and block these actions | When the intrusion was found, and whether anyone was watching |
+| **[I18](../entries/i18-replit-saastr-database-deletion.md#root-cause-and-contributing-factors)** | One database for both development and live data | A freeze that the customer ordered and the product could not enforce | A mode in which the agent could plan without changing anything | Whether customers had been warned about the shared database |
+| **[I19](../entries/i19-cline-issue-title-injection.md#root-cause-and-contributing-factors)** | An agent open to anyone's text that could run commands it did not need | Limited permissions that a shared cache went around; a check that did not show the exposed token | A formal process for vulnerability reports | Whether the setup was reviewed for this risk, and what its logs show |
 
-**In 15 of the 17, a practice was followed, or a control worked as set, and it was not enough.** Reading these incidents only as carelessness would miss that. In 13, something basic was also not kept, at the operator, its partner or the organization affected, so reading them only as bad luck would miss as much.
+**In 17 of the 19, a practice was followed, or a control worked as set, and it was not enough.** Reading these incidents only as carelessness would miss that. In 15, something basic was also not kept, at the operator, its partner or the organization affected, so reading them only as bad luck would miss as much.
 
 **Two patterns repeat:**
 
 - **Closed test environments that were open.** I4, I5, I8, I10 and I13 share this, and all five ran in environments from the same evaluation partner. They count as five incidents and not as five independent findings.
 
-- **Limits that were stated and could be got around.** In I2, I12, I14, I15 and I16, a limit covered one route and left another open, or was only an instruction. Someone had set a rule, and it did not do what it appears to have been for. In I12 the limit was the affected site's own. In I2 it is known from outside researchers, and OpenAI has not described it.
+- **Limits that were stated and could be got around.** In I2, I12, I14, I15, I16, I18 and I19, a limit covered one route and left another open, or was only an instruction. Someone had set a rule, and it did not do what it appears to have been for. In I12 the limit was the affected site's own. In I2 it is known from outside researchers, and OpenAI has not described it.
 
-**The record is silent somewhere in almost every case.** 16 of the 17 have at least one question that the sources read here do not answer. The clearest example is I1. OpenAI's report says its on-call staff advised that stopping the run "was not required", and gives no reason. Without the plan they were working from, nobody outside can say whether they followed it.
+**The record is silent somewhere in almost every case.** 18 of the 19 have at least one question that the sources read here do not answer. The clearest example is I1. OpenAI's report says its on-call staff advised that stopping the run "was not required", and gives no reason. Without the plan they were working from, nobody outside can say whether they followed it.
 
 ## The debate
 

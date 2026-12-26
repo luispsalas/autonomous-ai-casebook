@@ -10,7 +10,7 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 | **[How to read an entry →](docs/schema.md)**<br>Every field explained, from the briefing to the corrections. | **[How sources are handled →](docs/sources.md)**<br>Source types, statuses, archiving, and other languages. |
 | **[What the words mean →](docs/terminology.md)**<br>Intrusion, attack, malice and liability, defined once and used consistently. | **[Report a correction →](CONTRIBUTING.md)**<br>Open an issue with a link to the source. |
 
-**Read across the cases:** [What recurs across the incidents →](docs/recommendations.md) — the lessons that appear in more than one entry, and what seventeen entries cannot tell you.
+**Read across the cases:** [What recurs across the incidents →](docs/recommendations.md) — the lessons that appear in more than one entry, and what nineteen entries cannot tell you.
 
 **Broken rule or weak rule?** [When practice fails and when protocol falls short →](docs/practice-and-protocol.md) sorts the human failures in every entry by what the record shows.
 
@@ -40,6 +40,8 @@ In-depth reconstructions of incidents where an AI system's autonomy was central 
 | [I15 · The GitHub Token Exposure](entries/i15-openai-github-token-exposure.md) — *draft* | May 2026 · 2 days | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I16 · The Chip-Design Host Intrusion](entries/i16-openai-chip-design-host.md) — *draft* | Mar 2026 · 1 day | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 | [I17 · The University Server Intrusion](entries/i17-anthropic-university-server.md) — *draft* | Undated · made public Oct 9, 2026, one evaluation | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
+| [I18 · The Replit Database Deletion](entries/i18-replit-saastr-database-deletion.md) — *draft* | Jul 2025 · one deletion | [Full](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
+| [I19 · The Cline Issue-Title Injection](entries/i19-cline-issue-title-injection.md) — *draft* | Jan – Feb 2026 · two events, ~3 weeks apart | [Provisional](docs/inclusion-criteria.md#tiers) | Dec 25, 2026 |
 
 *Entries are added as they are finished, and each shows when it was last revised.* **Active** is the period the record establishes, from the earliest known action to the point the activity stopped, whether by intervention, by exhausting a budget, or by the run simply ending. It is **not** when anyone noticed: most of these were found long afterwards, and several were found by someone other than the operator. Where the activity was not continuous the cell says so, because a span of months made of a few runs of hours is a different thing from months of running agents. *Undated* means no source gives a date, and the cell shows when the incident was made public. Each entry's timeline gives the exact dates. ***Human-directed*** marks a case where the first-hand sources agree that people directed the AI. [How those cases are chosen →](docs/inclusion-criteria.md#when-people-direct-the-ai)
 
@@ -89,7 +91,7 @@ Every entry follows the same structure, so incidents can be compared field by fi
 
 - **Reference:** the full timeline, tags, sources and version history
 
-**Tiers:** *Full* entries rest on at least one primary source; *Provisional* entries rely on secondary sources for now and say so; *Disputed* entries are ones where the people closest to the incident give first-hand accounts that contradict each other about whether the AI acted on its own, and the entry sets those accounts side by side rather than choosing between them.
+**Tiers:** *Full* entries rest on at least one primary source; *Provisional* entries rely on secondary sources for now, or on an inference about what the AI did, and say so; *Disputed* entries are ones where the people closest to the incident give first-hand accounts that contradict each other about whether the AI acted on its own, and the entry sets those accounts side by side rather than choosing between them.
 
 **Confidence and sources.** Sources are not interchangeable: a company's own disclosure, an independent investigation, a news report and a machine-generated transcript each support different things. Every entry's Confidence section explains what its claims rest on and how they were checked. Speculation is labeled as speculation. Sources in languages other than English are labeled with their language, and a detail that appears only in one language's press is flagged as single-sourced.
 
