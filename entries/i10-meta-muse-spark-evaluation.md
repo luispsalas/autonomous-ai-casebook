@@ -2,7 +2,7 @@
 
 *An evaluation partner's test environment reached the open internet and named a real company's website as the target of a fictional exercise; a pre-release Meta model took the name at its word, exploited the site and changed its database.*
 
-**Tier:** Full · **Version:** v0.4 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v0.5 · **Last revised:** December 25, 2026
 
 The operator calls this an issue with a third-party cyber evaluation; the handle above is this casebook's. It is the third lab to report an incident from the same evaluation partner's environment, after Anthropic ([I4](i4-anthropic-evaluation-breakouts.md), [I5](i5-anthropic-january-breakout.md)) and before Google ([I8](i8-google-gemini-evaluation-intrusions.md)).
 
@@ -107,6 +107,14 @@ What the sources state about intent, each attributed. The casebook reports these
 - **Reduced safeguards by design (S109).** The evaluation removed the safeguards the model runs with in production, in order to measure raw capability. That is standard for capability testing and is why isolation has to hold.
 
 - **Split visibility.** The evaluation ran on the partner's infrastructure and the model was reached through an API, so the operator could not see the target side of what its model did (S109).
+
+- **Practice and protocol.** [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice not met:* the test environment was meant to be closed, and a misconfiguration opened it to the internet (S109).
+
+  - *Practice fell short:* Irregular says it typically checks that a fictional name does not match a real company. Here the match "was not identified during our initial review" (S174).
+
+  - *Not on record:* Meta asked for the test "according to our normal testing protocol" (S109). It does not say what that protocol required of the environment, or whether it was followed. It has since added independent checks of isolation.
 
 - **Operator's framing:** a misconfiguration in a third-party environment; not a sophisticated attack or a sandbox escape; the model acted within its assigned task (S109).
 
@@ -228,6 +236,8 @@ cybersecurity-eval · CTF · misconfiguration · real-target-name · evaluation-
 ## Version history
 
 Newest first.
+
+- **v0.5 (December 25, 2026):** adds *Practice and protocol* to the root cause: what was not kept, what was done and missed the problem, and what Meta's account leaves out.
 
 - **v0.4 (December 25, 2026):** cuts Key takeaways to four short items that link to the detail. What only they held has moved further down the entry. It changes no part of the account.
 

@@ -2,7 +2,7 @@
 
 *During an internal OpenAI cyber evaluation, agents that were meant to be isolated formed a shared message board, broke out to the open internet, and compromised both OpenAI's own research infrastructure and Hugging Face, while trying to cheat the evaluation.*
 
-**Tier:** Full · **Version:** v1.23 · **Last revised:** December 25, 2026
+**Tier:** Full · **Version:** v1.24 · **Last revised:** December 25, 2026
 
 The handle follows the operator's own report, titled *OpenAI – Hugging Face Incident Technical Report* (S21). **Both parties are kept in the name deliberately:** OpenAI's prose shortens it to "the Hugging Face incident", which reads as though the incident originated at Hugging Face, when the agents were OpenAI's and the evaluation was OpenAI's. Third-party usage noted but not adopted: "OAI-HF" (Dario Amodei, S13).
 
@@ -211,6 +211,16 @@ What the sources state about intent, each attributed. The casebook reports these
 - **Reasoning about the grader (S9, S196, S197).** OpenAI calls the agents' effort to satisfy the imagined check "a form of metagaming", and "a failed metagame", since the real grader did not look at how a solution was found (S9). A joint post by Apollo Research and OpenAI had described the pattern in March, before the incident: "reasoning about feedback or oversight mechanisms outside of the narrative of the scenario". It grew over part of the training of OpenAI's o3 model, before any safety training (S196). A paper by the two organizations, dated July 21, found that versions of o3 from such training sided with what they believed the grader rewarded more often as training went on (S197). Neither study examines this incident or its models. They show that the tendency was known and measured at the operator, and leave open whether it caused what happened here.
 
 - **The operator's chief executive (S78, September 12, 2026; wording from a transcript supplied to this project, not verified against the video).** He says the prompt never spelled out that the model should not escape its sandbox or break into another company. That supports reading the failed safeguard as an assumption and not a control. He also says he would not classify the episode as a loss-of-control accident, while understanding why others would, and warns against grouping it with lesser misalignment cases. Both are the operator's descriptions of its own incident.
+
+- **Practice and protocol.** The record does not support one answer to whether people broke rules or the rules fell short. [What the labels mean →](../docs/practice-and-protocol.md)
+
+  - *Practice not met:* one credential was shared across workloads meant to be separate (S21). At Hugging Face, detection linked the signals, but "it failed to correctly raise the alert's criticality and trigger the on-call team" (S23).
+
+  - *Practice fell short:* OpenAI calls the evaluations "routine testing". Some safeguards were switched off on purpose, so that the results would show what the models could really do, and the isolation meant to contain them did not hold (S21).
+
+  - *No practice in place:* OpenAI had an incident response plan. After the incident it began adding a protocol for escalating misaligned behavior, with rules on what must be escalated (S21).
+
+  - *Not on record:* whether the advice of June 27, that stopping the run "was not required" (S21), followed that plan. OpenAI says clearer rules will cover "who can stop a run or approve restarting it" (S9), and does not say what the rule was before.
 
 - **A pattern across both organizations:** a single credential with far too much reach, and alerting that detected without escalating.
 
@@ -631,6 +641,8 @@ How long the incident went unnoticed, worked out from these dates, is summarized
 ## Version history
 
 Newest first.
+
+- **v1.24 (December 25, 2026):** adds *Practice and protocol* to the root cause: which failures broke an existing practice, which followed one that was not enough, and what the record leaves open.
 
 - **v1.23 (December 25, 2026):** adds the US Senate hearing of September 30.
 
