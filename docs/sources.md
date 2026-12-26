@@ -25,7 +25,7 @@ Each source has an ID (for example `S41`) that stays the same everywhere it is c
 | **ID** | The source's permanent identifier |
 | **Title** | As published. Where a title can't be shown exactly, the table says why |
 | **Outlet / creator** | Who published it, and the author where one is named |
-| **Format** | Article, blog post, report (PDF or web), video, podcast, transcript, forum post, web page, or encyclopedia |
+| **Format** | Article, blog post, report (PDF or web), video, podcast, transcript, forum post, web page, document (such as an official letter, bill or executive order), or encyclopedia |
 | **Type** | What the source is: primary, news, commentary, and its language if not English |
 | **Link** | Where it was published |
 | **Archived copy** | A Wayback Machine capture, where one exists |
